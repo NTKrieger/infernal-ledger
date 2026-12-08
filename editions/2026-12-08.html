@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Infernal Ledger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a fun Sunday paper about a game, played straight like real news
+   IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
+   PICTURE a halftone news photo of The Devil with an alarm clock at midnight, plus a graphics-desk bar chart
+   COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
+   TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
+   LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
+:root{color-scheme:light;--bg:#f2eee4;--paper:#f7f4ec;--ink:#151515;--soft:#4a4740;--rule:#1c1c1c;--red:#c0161b;--gray:#8c877c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#d9d4c7}
+body{color:var(--ink);font:16.5px/1.5 "Source Serif 4",Georgia,serif;overflow-x:clip;padding:clamp(0px,2vw,28px) 0}
+.page{max-width:1180px;margin:0 auto;background:var(--paper);padding:22px max(3vw,16px) 30px;box-shadow:0 1px 0 #bdb7a8,0 12px 30px -18px rgba(0,0,0,.35)}
+.ear{display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 13px/1.25 "Libre Franklin",sans-serif}
+.ear div{border:1.5px solid var(--ink);padding:6px 10px;max-width:220px}
+.ear .r{text-align:right}
+.mast{font-family:"UnifrakturMaguntia",serif;font-size:clamp(44px,9vw,104px);line-height:1;text-align:center;margin:6px 0 4px;letter-spacing:-.01em}
+.flag{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:6px 2px;font:700 13px "Libre Franklin",sans-serif}
+.flag b{color:var(--red)}
+.sunday{background:var(--red);color:#fff;text-align:center;font:800 14px "Libre Franklin",sans-serif;padding:5px;margin-top:6px}
+h1{font:900 clamp(38px,6.4vw,76px)/1.0 "Playfair Display",Georgia,serif;letter-spacing:-.02em;text-align:center;margin:20px 0 22px;text-wrap:balance}
+.deck{font:italic 600 clamp(18px,2.2vw,23px)/1.3 "Source Serif 4",serif;text-align:center;max-width:860px;margin:0 auto 18px;text-wrap:balance;color:var(--soft)}
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1.25fr);border-top:1.5px solid var(--rule)}
+.grid>*{padding:16px 0}
+.grid>*+*{border-left:1px solid var(--rule);padding-left:22px}
+.grid>*:first-child{padding-right:22px}
+.cols{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.cols p{margin:0 0 10px;text-align:justify;hyphens:auto}
+.cols p:first-child::first-letter{float:left;font:900 64px/.8 "Playfair Display",serif;padding:6px 8px 0 0}
+.by{font:700 13px "Libre Franklin",sans-serif;margin:0 0 10px;color:var(--soft)}
+h2{font:900 26px/1.08 "Playfair Display",serif;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h3{font:700 20px/1.12 "Playfair Display",serif;margin:0 0 6px;text-wrap:balance}
+.kick{font:800 13px "Libre Franklin",sans-serif;color:var(--red);margin:0 0 4px}
+figure{margin:0 0 14px}
+.photo{aspect-ratio:16/8;background:#222;border:1px solid var(--ink);overflow:hidden}
+.photo svg{display:block;width:100%;height:100%}
+figcaption{font:500 13px/1.35 "Libre Franklin",sans-serif;color:var(--soft);padding-top:6px;border-bottom:1px solid #b9b3a6;padding-bottom:8px}
+.obit{border:2px solid var(--ink);padding:12px 14px;background:var(--bg)}
+.obit h2{text-align:center;font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:34px;border-bottom:1.5px solid var(--ink);padding-bottom:6px}
+#obits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+.ob{padding:9px 0;border-bottom:1px dotted var(--gray)}
+.ob b{font:700 16px "Playfair Display",serif}
+.ob span{display:block;font-size:14.5px;line-height:1.4;color:var(--soft)}
+.ob em{font-style:normal;white-space:nowrap;font-weight:600;color:var(--ink)}
+.gen{margin-top:14px;border-top:3px double var(--ink);padding-top:8px}
+.gen p{margin:6px 0 0;font-size:14px;color:var(--soft)}
+.gen table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.newsouls{margin-top:16px}
+.newsouls p{margin:0;font-size:14.5px;color:var(--soft)}
+.down{margin-top:16px}
+.down table,.newsouls table,.stand table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+td,th{padding:6px 4px;border-bottom:1px solid #c9c3b6;text-align:left;vertical-align:top}
+th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.neg{color:var(--red)}
+.chart{border-top:3px double var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 13px "Libre Franklin",sans-serif;margin:4px 0 10px}
+.lg i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:-1px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.6em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ddd7ca;font:600 14px "Libre Franklin",sans-serif}
+.row .tot{text-align:right;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trk{position:relative;height:26px}
+.trk::before{content:"";position:absolute;top:-5px;bottom:-5px;left:var(--z);border-left:1.5px solid var(--ink)}
+.bar{position:absolute;height:10px}
+.bar.t{top:2px;background:var(--ink)}
+.bar.m{top:14px;background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)}
+.axis{position:relative;height:18px;margin-left:calc(9.5em + 10px);margin-right:calc(4.6em + 10px);font:500 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.mv{font:800 13px "Libre Franklin",sans-serif;white-space:nowrap}
+.stand td.m{width:2.6em;padding-right:2px}
+.up{color:#14632f}
+.briefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px double var(--ink);margin-top:4px}
+.briefs q{font-style:italic}
+.briefs>div{padding:14px 18px 6px 0}
+.briefs>div+div{border-left:1px solid var(--rule);padding-left:18px}
+.briefs p{margin:0 0 8px;font-size:15.5px}
+@media(max-width:760px){
+.grid,.briefs{grid-template-columns:minmax(0,1fr)}
+.grid>*+*,.briefs>div+div{border-left:0;padding-left:0;border-top:1.5px solid var(--rule)}
+.grid>*:first-child{padding-right:0}
+.briefs>div{padding-right:0}
+.cols{column-count:1}
+#obits{grid-template-columns:minmax(0,1fr)}
+.ear div{font-size:13px;max-width:46%}
+.row{grid-template-columns:6.6em minmax(0,1fr) 4.2em;font-size:13px}
+.axis{margin-left:calc(6.6em + 10px);margin-right:calc(4.2em + 10px)}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="ear">
+    <div>Fraud edition: all the news fit to flip</div>
+    <div class="r">Price: one soul<br>(bots not accepted)</div>
+  </div>
+  <div class="mast">The Infernal Ledger</div>
+  <div class="flag"><span>Vol. I, No. 3</span><span>Tuesday, December 8, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="sunday">Special reset edition: what happened at midnight in the Circle of Fraud</div>
+
+  <h1>Sleepless in Hell: Souls Want the Midnight Bell Moved</h1>
+
+  <div class="grid">
+    <div>
+      <figure>
+        <div class="photo">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Devil grins and holds up a ringing alarm clock at midnight while a sleepy soul sits up in bed, and clocks float in the night sky">
+            <defs>
+              <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".35"/></pattern>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2b2b"/><stop offset="1" stop-color="#6a6a6a"/></linearGradient>
+              <linearGradient id="dv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d0262b"/><stop offset="1" stop-color="#7d0e12"/></linearGradient>
+            </defs>
+            <rect width="800" height="400" fill="url(#sky)"/>
+            <circle cx="735" cy="62" r="34" fill="#efefef"/><circle cx="724" cy="54" r="6" fill="#cfcfcf"/>
+            <g id="clocks"></g>
+            <path d="M0 300 Q200 270 400 292 T800 284 V400 H0Z" fill="#3c3c3c"/>
+            <path d="M0 330 Q250 310 520 326 T800 318 V400 H0Z" fill="#2a2a2a"/>
+            <!-- the bed and the sleepy soul -->
+            <g stroke="#111" stroke-width="3">
+              <rect x="52" y="250" width="16" height="100" fill="#8a8a8a"/>
+              <rect x="250" y="290" width="12" height="60" fill="#8a8a8a"/>
+              <rect x="64" y="304" width="192" height="24" fill="#d8d8d8"/>
+              <path d="M70 252 q0 -38 36 -38 q36 0 36 38 v52 h-72z" fill="#f4f4f4"/>
+              <path d="M96 304 C120 282 200 284 256 298 V328 H96Z" fill="#a9a9a9"/>
+            </g>
+            <ellipse cx="94" cy="246" rx="11" ry="13" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="96" cy="247" r="5" fill="#111"/>
+            <ellipse cx="120" cy="246" rx="11" ry="13" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="122" cy="247" r="5" fill="#111"/>
+            <ellipse cx="108" cy="276" rx="7" ry="9" fill="#111"/>
+            <text x="150" y="226" font-family="Playfair Display,serif" font-weight="900" font-size="40" fill="#efefef" transform="rotate(12 150 226)">!?</text>
+            <!-- the pitchfork -->
+            <g stroke="#cfcfcf" stroke-width="6" fill="none" stroke-linecap="round">
+              <line x1="318" y1="372" x2="318" y2="150"/>
+              <path d="M296 128 V156 H340 V128 M318 128 V156"/>
+            </g>
+            <!-- the tail -->
+            <path d="M372 360 C330 372 300 340 300 310 C300 290 312 282 322 290" fill="none" stroke="#7d0e12" stroke-width="7" stroke-linecap="round"/>
+            <!-- the Devil -->
+            <path d="M352 386 L366 262 Q400 238 434 262 L448 386Z" fill="url(#dv)" stroke="#111" stroke-width="3"/>
+            <path d="M376 266 L330 232" stroke="#9e1a1e" stroke-width="15" stroke-linecap="round"/>
+            <circle cx="324" cy="228" r="11" fill="#b81e23" stroke="#111" stroke-width="2.5"/>
+            <path d="M366 176 C352 160 346 140 354 120 C360 140 372 152 382 164Z" fill="#eee" stroke="#111" stroke-width="2.5"/>
+            <path d="M434 176 C448 160 454 140 446 120 C440 140 428 152 418 164Z" fill="#eee" stroke="#111" stroke-width="2.5"/>
+            <circle cx="400" cy="208" r="44" fill="url(#dv)" stroke="#111" stroke-width="3"/>
+            <path d="M372 186 L394 196 M428 186 L406 196" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="385" cy="203" rx="8" ry="7" fill="#fff"/><circle cx="388" cy="204" r="3.5" fill="#111"/>
+            <ellipse cx="415" cy="203" rx="8" ry="7" fill="#fff"/><circle cx="418" cy="204" r="3.5" fill="#111"/>
+            <path d="M376 222 Q400 250 424 222 Z" fill="#fff" stroke="#111" stroke-width="2.5"/>
+            <path d="M388 224 v7 M400 226 v9 M412 224 v7" stroke="#111" stroke-width="1.5"/>
+            <path d="M390 250 L400 276 L410 250Z" fill="#2a0607"/>
+            <path d="M428 266 L486 214" stroke="#9e1a1e" stroke-width="15" stroke-linecap="round"/>
+            <circle cx="490" cy="210" r="11" fill="#b81e23" stroke="#111" stroke-width="2.5"/>
+            <!-- the alarm clock, ringing -->
+            <g transform="rotate(-8 520 160)">
+              <circle cx="490" cy="112" r="17" fill="#cfcfcf" stroke="#111" stroke-width="3"/>
+              <circle cx="550" cy="112" r="17" fill="#cfcfcf" stroke="#111" stroke-width="3"/>
+              <line x1="520" y1="108" x2="520" y2="98" stroke="#111" stroke-width="4"/>
+              <circle cx="520" cy="162" r="46" fill="#f2f2f2" stroke="#111" stroke-width="6"/>
+              <g stroke="#111" stroke-width="3"><line x1="520" y1="122" x2="520" y2="130"/><line x1="560" y1="162" x2="552" y2="162"/><line x1="520" y1="202" x2="520" y2="194"/><line x1="480" y1="162" x2="488" y2="162"/></g>
+              <line x1="520" y1="162" x2="520" y2="134" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+              <line x1="520" y1="162" x2="521" y2="128" stroke="#c0161b" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="520" cy="162" r="5" fill="#111"/>
+            </g>
+            <g stroke="#efefef" stroke-width="4" stroke-linecap="round" fill="none">
+              <path d="M578 112 l18 -10 M584 136 l22 0 M578 160 l18 10"/>
+              <path d="M458 96 l-14 -12 M470 80 l-6 -16"/>
+            </g>
+            <text x="612" y="140" font-family="Playfair Display,serif" font-weight="900" font-size="38" fill="#efefef" transform="rotate(-10 612 140)">RING!</text>
+            <rect width="800" height="400" fill="url(#ht)"/>
+          </svg>
+        </div>
+        <figcaption>Rise and shine. The Devil rings in the new game day at midnight, ready or not. Photo: The Ledger's night desk.</figcaption>
+      </figure>
+      <p class="by">By the Ledger's Circle 8 desk</p>
+      <div class="cols">
+        <p>The bell for the daily reset rings at midnight, and some souls say that is too late. The soul trade keeps them up, they say, and the bed must wait. Now they want the bell moved to midnight GMT.</p>
+        <p>The complaint is not new. Days ago, Slow Asphyxiation posted in the Yapper: <q>Thank you Joe for ruining my sleep schedule!</q> Meesh answered: <q>For real hah</q>.</p>
+        <p>The night owls were out again tonight. Just before the bell, The Devil told the Yapper that trading would rest for a few minutes, and that the Yapper <q>stays open, night owls.</q> Obi Wan asked: <q>does it always?</q> An hour after the bell, Instigator posted: <q>OMG IM REALLY HERE</q>.</p>
+        <p>A move would not please every soul. Midnight GMT comes in the afternoon or the evening in the Americas. Today the bell rings in the early morning in Europe. Every clock in Hell has a soul behind it. When this paper went to press, Joe the Doomed had not said a word about it in the Yapper.</p>
+        <p>The bell rang on time all the same. At midnight nine bots fell apart, with a price of 60.7M together. In Fraud, KikiWonderSpank held all nine and paid the whole bill. The obituaries are on this page.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="obit">
+        <h2>Obituaries</h2>
+        <div id="obits"></div>
+      </div>
+      <div class="down">
+        <h3>Descenders</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Move</th></tr></thead>
+          <tbody id="down"></tbody>
+        </table>
+      </div>
+      <div class="newsouls">
+        <h3>New Souls</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Circle</th></tr></thead>
+          <tbody><tr><td>Remi Aurora</td><td class="n">C2</td></tr></tbody>
+        </table>
+        <p style="margin-top:6px">Remi Aurora came to Limbo, built three bots with a price above 3M each, and fell to Lust at its first midnight. Welcome to Hell.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid chart">
+    <div>
+      <p class="kick">The night in Fraud, from reset to reset</p>
+      <h2>Photo finish, part two: after a full day, the top three are 0.9M apart</h2>
+      <div class="lg"><span><i style="background:var(--ink)"></i>Trades and flips</span><span><i style="background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)"></i>Lost at the reset</span><span>Right column: net change</span></div>
+      <div id="rows"></div>
+      <div class="axis" id="axis"></div>
+    </div>
+    <div class="stand">
+      <p class="kick">Standings</p>
+      <h3>Fraud by net worth, an hour after the reset</h3>
+      <table>
+        <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
+        <tbody id="stand"></tbody>
+      </table>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. The Counterfeiter, a house soul at +316M, did not move and is not shown.</p>
+    </div>
+  </div>
+
+  <div class="briefs">
+    <div>
+      <p class="kick">Records</p>
+      <h3>Omega, The Nix breaks the flip record</h3>
+      <p>Just before the bell, Omega, The Nix flipped Earth To Julie at 165.5M: the <b>Biggest Single Flip</b> ever. The same flip made Earth To Julie the <b>Highest Soul Value Ever</b>. Both old marks, at 134.1M, were only a day old.</p>
+      <p>Balistisatchel is still the <b>Greatest Income Earner</b>, now at 352.3M. Persephone Grey stays the <b>Most Flipped Soul</b>, at 3,558 flips, 159 more than a day ago. Virgil set a new <b>Wealthiest Soul Ever</b> at 1,724.4M.</p>
+    </div>
+    <div>
+      <p class="kick">Player spotlight</p>
+      <h3>Keenan is the richest player in Hell</h3>
+      <p>Keenan gained 99.0M in one game day, from 254.3M to 353.3M, after a loss of 17.7M at midnight. That took it from 16th in Hell to 7th. Only the six circle guides are richer.</p>
+      <p>On the way up, Keenan went past Joe the Doomed (336.6M) and Jodie Sweetin, the top player a day ago. Jodie Sweetin lost 67.9M at midnight and fell to 14th, at 262.0M.</p>
+    </div>
+    <div>
+      <p class="kick">A tour of Violence</p>
+      <h3>Circle 7 fills up, deep in the red</h3>
+      <p>Violence grew from four souls to seven at midnight. Widow Wraith, Persephone Grey and Madame Vex, three of the oldest souls in Hell, came down from Heresy together. In Violence a soul starts deep in debt, so each of the three is now at about −650M.</p>
+      <p>The locals had a better day. Sunshine Biscuit Factory gained 154.2M, but is still at −316.2M. Joe the Doomed, the game owner's own soul, added 2.5M and is at 336.6M.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+{
+  const obits=[
+    ["Slow Asphyxiation bot 1","15.23M","Survived 7 resets, the oldest of the night. Rebuilt soon after."],
+    ["Omega, The Nix bot 2","14.12M","Survived 6 resets. Its maker sold it before the bell."],
+    ["Trapaholic Frolic bot 1","12.41M","Survived 4 resets."],
+    ["Sunshine Biscuit Factory bot 3","6.51M","Survived 4 resets. Rebuilt."],
+    ["Tangent bot 1","4.03M","Survived 4 resets."],
+    ["Jodie Sweetin bot 3","3.97M","Survived 4 resets. It worked to the end, flipping bots just before the bell. Rebuilt."],
+    ["Instigator bot 2","3.02M","Survived 5 resets."],
+    ["Sunshine Biscuit Factory bot 2","1.38M","Survived 5 resets. Rebuilt with its twin."],
+    ["Kali bot 3","1.7K","Survived 4 resets. The smallest of the nine, and KikiWonderSpank held it too."]
+  ];
+  document.getElementById("obits").innerHTML=obits.map(o=>`<div class="ob"><b>${o[0]}</b>, <em>${o[1]}</em><span>${o[2]}</span></div>`).join("");
+
+  const down=[["Widow Wraith","C6 → C7"],["Persephone Grey","C6 → C7"],["Madame Vex","C6 → C7"],["David Bowie","C5 → C6"],["bariau","C4 → C5"],["Buy Me If You Like","C2 → C3"],["Obi Wan","C2 → C3"],["Remi Aurora","C1 → C2"]];
+  document.getElementById("down").innerHTML=down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join("");
+
+  /* name, trades of the game day, loss at the reset */
+  const night=[["Balistisatchel",253.84,0],["Slow Asphyxiation",253.43,0],["Omega, The Nix",252.93,0.01],["Josh Lazer",239.71,0],["Max Heirloom",238.08,0],["Instigator",205.57,0],["VSamanthaV",174.86,0],["Meesh",161.36,0],["KikiWonderSpank",201.89,-60.67]];
+  const lo=-75,hi=275,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const seg=(v,c)=>{const a=pct(Math.min(0,v)),b=pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}" style="left:${a}%;width:${b-a}%"></div>`:""};
+  const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1)+"M";
+  const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega"):n;
+  const draw=()=>{
+    document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
+    document.getElementById("axis").innerHTML=[-50,0,100,200].map(v=>`<span style="left:${pct(v)}%">${v>0?"+":v<0?"−":""}${Math.abs(v)}M</span>`).join("");
+  };
+  draw();
+  addEventListener("resize",draw);
+
+  /* name, gap an hour after the reset (M), place change since the last reset, gap change since the last reset (M, + = closer to the leader) */
+  const stand=[["Omega, The Nix",0,0,0],["Balistisatchel",-5.92,0,5.12],["Slow Asphyxiation",-9.30,0,4.14],["Josh Lazer",-257.57,1,-9.58],["Max Heirloom",-344.01,1,-11.22],["KikiWonderSpank",-365.95,-2,-119.02],["Instigator",-927.52,0,-48.13],["VSamanthaV",-979.60,0,-76.00],["Meesh",-1038.22,0,-91.68]];
+  document.getElementById("stand").innerHTML=stand.map((s,i)=>`<tr><td class="m"><span class="mv ${s[2]>0?"up":s[2]<0?"neg":""}">${s[2]>0?"▲"+s[2]:s[2]<0?"▼"+(-s[2]):"–"}</span></td><td>${i+1}. ${s[0]}</td><td class="n">${s[1]?"−"+Math.abs(s[1]).toFixed(1)+"M":"Leader"}</td><td class="n"><span class="mv ${s[3]>0?"up":s[3]<0?"neg":""}">${s[3]?(s[3]>0?"+":"−")+Math.abs(s[3]).toFixed(1)+"M":"–"}</span></td></tr>`).join("");
+
+  /* floating clocks: x, y, radius, hour hand angle, minute hand angle (degrees from 12) */
+  const clocks=[[70,70,30,95,180],[200,46,20,300,60],[268,120,16,210,330],[640,230,22,30,270],[690,150,16,150,90],[600,46,18,255,0]];
+  document.getElementById("clocks").innerHTML=clocks.map(([x,y,r,h,m])=>{const hand=(a,l,w)=>{const t=a*Math.PI/180;return `<line x1="${x}" y1="${y}" x2="${(x+Math.sin(t)*l).toFixed(1)}" y2="${(y-Math.cos(t)*l).toFixed(1)}" stroke="#111" stroke-width="${w}" stroke-linecap="round"/>`};return `<g><circle cx="${x}" cy="${y}" r="${r}" fill="#e6e6e6" stroke="#111" stroke-width="${Math.max(2,r/7)}"/>${hand(h,r*.5,Math.max(2,r/8))}${hand(m,r*.78,Math.max(1.5,r/12))}<circle cx="${x}" cy="${y}" r="${Math.max(1.5,r/10)}" fill="#111"/></g>`}).join("");
+}
+</script>
+</body>
+</html>
