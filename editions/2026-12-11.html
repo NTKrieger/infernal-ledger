@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Infernal Ledger</title>
+<meta name="claude:search" content="A mock Sunday newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. It reports that a flip is not the sell-and-buy that the rules describe, a one-line change to the flip and sell percentages, what Damned University found when it tested them, a question about the Hall of Fame, a box on the six bots that fell apart at the daily reset, a record flip, a team that fell toward the Ninth Circle, a bar chart of the game day and the standings. Black-letter masthead, halftone photo of the Devil at a griddle, flipping a percent sign with a spatula, newsprint colours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a fun Sunday paper about a game, played straight like real news
+   IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
+   PICTURE a halftone news photo of The Devil at a griddle, flipping a percent sign, beside a chalkboard of crossed-out sums, plus a graphics-desk bar chart
+   COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
+   TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
+   LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
+:root{color-scheme:light;--bg:#f2eee4;--paper:#f7f4ec;--ink:#151515;--soft:#4a4740;--rule:#1c1c1c;--red:#c0161b;--gray:#8c877c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#d9d4c7}
+body{color:var(--ink);font:16.5px/1.5 "Source Serif 4",Georgia,serif;overflow-x:clip;padding:clamp(0px,2vw,28px) 0}
+.page{max-width:1180px;margin:0 auto;background:var(--paper);padding:22px max(3vw,16px) 30px;box-shadow:0 1px 0 #bdb7a8,0 12px 30px -18px rgba(0,0,0,.35)}
+.ear{display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 13px/1.25 "Libre Franklin",sans-serif}
+.ear div{border:1.5px solid var(--ink);padding:6px 10px;max-width:220px}
+.ear .r{text-align:right}
+.mast{font-family:"UnifrakturMaguntia",serif;font-size:clamp(44px,9vw,104px);line-height:1;text-align:center;margin:6px 0 4px;letter-spacing:-.01em}
+.flag{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:6px 2px;font:700 13px "Libre Franklin",sans-serif}
+.flag b{color:var(--red)}
+.sunday{background:var(--red);color:#fff;text-align:center;font:800 14px "Libre Franklin",sans-serif;padding:5px;margin-top:6px}
+h1{font:900 clamp(38px,6.4vw,76px)/1.0 "Playfair Display",Georgia,serif;letter-spacing:-.02em;text-align:center;margin:20px 0 22px;text-wrap:balance}
+.deck{font:italic 600 clamp(18px,2.2vw,23px)/1.3 "Source Serif 4",serif;text-align:center;max-width:860px;margin:0 auto 18px;text-wrap:balance;color:var(--soft)}
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1.25fr);border-top:1.5px solid var(--rule)}
+.grid>*{padding:16px 0}
+.grid>*+*{border-left:1px solid var(--rule);padding-left:22px}
+.grid>*:first-child{padding-right:22px}
+.cols{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.cols p{margin:0 0 10px;text-align:justify;hyphens:auto}
+.cols p:first-child::first-letter{float:left;font:900 64px/.8 "Playfair Display",serif;padding:6px 8px 0 0}
+.by{font:700 13px "Libre Franklin",sans-serif;margin:0 0 10px;color:var(--soft)}
+h2{font:900 26px/1.08 "Playfair Display",serif;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h3{font:700 20px/1.12 "Playfair Display",serif;margin:0 0 6px;text-wrap:balance}
+.kick{font:800 13px "Libre Franklin",sans-serif;color:var(--red);margin:0 0 4px}
+figure{margin:0 0 14px}
+.photo{aspect-ratio:16/8;background:#222;border:1px solid var(--ink);overflow:hidden}
+.photo svg{display:block;width:100%;height:100%}
+figcaption{font:500 13px/1.35 "Libre Franklin",sans-serif;color:var(--soft);padding-top:6px;border-bottom:1px solid #b9b3a6;padding-bottom:8px}
+.obit{border:2px solid var(--ink);padding:12px 14px;background:var(--bg)}
+.obit h2{text-align:center;font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:34px;border-bottom:1.5px solid var(--ink);padding-bottom:6px}
+#obits{display:grid;grid-template-columns:minmax(0,1fr)}
+.ob{padding:9px 0;border-bottom:1px dotted var(--gray)}
+.ob b{font:700 16px "Playfair Display",serif}
+.ob span{display:block;font-size:14.5px;line-height:1.4;color:var(--soft)}
+.ob em{font-style:normal;white-space:nowrap;font-weight:600;color:var(--ink)}
+.gen{margin-top:14px;border-top:3px double var(--ink);padding-top:8px}
+.gen p{margin:6px 0 0;font-size:14px;color:var(--soft)}
+.gen table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.newsouls{margin-top:16px}
+.newsouls p{margin:0;font-size:14.5px;color:var(--soft)}
+.atmid{margin-top:18px;border-top:3px double var(--ink);padding-top:10px}
+.atmid p{margin:0 0 8px;font-size:15.5px;text-align:justify;hyphens:auto}
+.down{margin-top:16px}
+.down table,.newsouls table,.stand table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+td,th{padding:6px 4px;border-bottom:1px solid #c9c3b6;text-align:left;vertical-align:top}
+th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.neg{color:var(--red)}
+.chart{border-top:3px double var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 13px "Libre Franklin",sans-serif;margin:4px 0 10px}
+.lg i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:-1px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.6em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ddd7ca;font:600 14px "Libre Franklin",sans-serif}
+.row .tot{text-align:right;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trk{position:relative;height:26px}
+.trk::before{content:"";position:absolute;top:-5px;bottom:-5px;left:var(--z);border-left:1.5px solid var(--ink)}
+.bar{position:absolute;height:10px}
+.bar.t{top:2px;background:var(--ink)}
+.bar.m{top:14px;background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)}
+.axis{position:relative;height:18px;margin-left:calc(9.5em + 10px);margin-right:calc(4.6em + 10px);font:500 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.mv{font:800 13px "Libre Franklin",sans-serif;white-space:nowrap}
+.stand td.m{width:2.6em;padding-right:2px}
+.up{color:#14632f}
+.briefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px double var(--ink);margin-top:4px}
+.briefs q{font-style:italic}
+.mini{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif;break-inside:avoid;margin:2px 0 12px}
+.cols blockquote{margin:0 0 10px;padding:4px 0 4px 12px;border-left:3px solid var(--red);font-style:italic;font-size:15.5px;line-height:1.45;break-inside:avoid}
+.briefs .wide{grid-column:span 2}
+.wide .two{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.wide .two p{text-align:justify;hyphens:auto}
+.briefs>div{padding:14px 18px 6px 0}
+.briefs>div+div{border-left:1px solid var(--rule);padding-left:18px}
+.briefs p{margin:0 0 8px;font-size:15.5px}
+@media(max-width:760px){
+.grid,.briefs{grid-template-columns:minmax(0,1fr)}
+.grid>*+*,.briefs>div+div{border-left:0;padding-left:0;border-top:1.5px solid var(--rule)}
+.grid>*:first-child{padding-right:0}
+.briefs>div{padding-right:0}
+.cols,.wide .two{column-count:1}
+.briefs .wide{grid-column:auto}
+#obits{grid-template-columns:minmax(0,1fr)}
+.ear div{font-size:13px;max-width:46%}
+.row{grid-template-columns:6.6em minmax(0,1fr) 4.2em;font-size:13px}
+.axis{margin-left:calc(6.6em + 10px);margin-right:calc(4.2em + 10px)}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="ear">
+    <div>Fraud edition: all the news fit to flip</div>
+    <div class="r">Price: one soul<br>(bots not accepted)</div>
+  </div>
+  <div class="mast">The Infernal Ledger</div>
+  <div class="flag"><span>Vol. I, No. 6</span><span>Friday, December 11, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="sunday">Special reset edition: what happened at midnight in the Circle of Fraud</div>
+
+  <h1>What the Flippin’ Hell?</h1>
+
+  <div class="grid">
+    <div>
+      <figure>
+        <div class="photo">
+<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Devil stands at a griddle and flips a big percent sign into the air with a spatula, beside a chalkboard of crossed-out sums stamped FIXED">
+  <defs>
+    <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".35"/></pattern>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262626"/><stop offset="1" stop-color="#5e5e5e"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdbdbd"/><stop offset="1" stop-color="#6d6d6d"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy="1" r=".8"><stop offset="0" stop-color="#c0161b" stop-opacity=".55"/><stop offset="1" stop-color="#c0161b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#sky)"/>
+  <rect y="200" width="800" height="200" fill="url(#glow)"/>
+  <!-- chalkboard of sums -->
+  <g font-family="Libre Franklin,sans-serif" font-weight="800">
+    <rect x="40" y="40" width="250" height="190" fill="#1d2b22" stroke="#6b4a2a" stroke-width="10"/>
+    <g fill="#e8e8e8" font-size="19">
+      <text x="62" y="78">BUY + SELL = ?</text>
+      <text x="62" y="110">FLIP % = 2 × ?</text>
+      <text x="62" y="142">SELL × 10 = ??</text>
+      <text x="62" y="174">6 + 6 = 6:66</text>
+    </g>
+    <g stroke="#e8e8e8" stroke-width="3"><line x1="58" y1="72" x2="210" y2="72"/><line x1="58" y1="104" x2="200" y2="104"/><line x1="58" y1="136" x2="215" y2="136"/></g>
+    <g transform="rotate(-12 170 200)">
+      <rect x="104" y="180" width="140" height="38" fill="none" stroke="#c0161b" stroke-width="4"/>
+      <text x="174" y="208" font-size="24" fill="#c0161b" text-anchor="middle">FIXED</text>
+    </g>
+  </g>
+  <!-- the flying percent sign, with motion arcs -->
+  <g>
+    <path d="M520 190 Q470 120 470 60" fill="none" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="6 8" opacity=".8"/>
+    <g transform="rotate(-25 450 70)">
+      <circle cx="430" cy="48" r="15" fill="none" stroke="#f0f0f0" stroke-width="9"/>
+      <circle cx="470" cy="94" r="15" fill="none" stroke="#f0f0f0" stroke-width="9"/>
+      <line x1="472" y1="36" x2="428" y2="106" stroke="#f0f0f0" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- griddle -->
+  <rect x="420" y="268" width="250" height="22" rx="4" fill="url(#steel)" stroke="#111" stroke-width="3"/>
+  <rect x="440" y="290" width="14" height="60" fill="#444" stroke="#111" stroke-width="3"/><rect x="636" y="290" width="14" height="60" fill="#444" stroke="#111" stroke-width="3"/>
+  <g fill="#c0161b" opacity=".9"><path d="M470 290 Q480 310 490 296 Q500 316 510 290Z"/><path d="M570 290 Q580 312 592 296 Q602 314 612 290Z"/></g>
+  <!-- The Devil with a spatula -->
+  <g>
+    <path d="M690 350 L698 240 Q725 222 752 240 L760 350Z" fill="#c0161b" stroke="#111" stroke-width="3"/>
+    <path d="M702 252 Q640 240 600 230" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round"/>
+    <path d="M702 252 Q640 240 600 230" fill="none" stroke="#c0161b" stroke-width="6" stroke-linecap="round"/>
+    <line x1="600" y1="230" x2="548" y2="214" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+    <rect x="508" y="198" width="42" height="26" rx="3" fill="#bdbdbd" stroke="#111" stroke-width="3" transform="rotate(-18 529 211)"/>
+    <circle cx="725" cy="206" r="24" fill="#c0161b" stroke="#111" stroke-width="3"/>
+    <path d="M708 190 L700 160 L718 186Z" fill="#111"/><path d="M742 190 L750 160 L732 186Z" fill="#111"/>
+    <path d="M712 200 L722 204 M738 200 L728 204" stroke="#111" stroke-width="3"/>
+    <path d="M712 216 Q725 228 738 216" fill="none" stroke="#111" stroke-width="3"/>
+    <path d="M719 228 L725 242 L731 228Z" fill="#111"/>
+    <path d="M758 330 Q790 330 782 300 Q778 286 792 284" fill="none" stroke="#111" stroke-width="4"/>
+  </g>
+  <path d="M0 350 Q250 338 520 346 T800 340 V400 H0Z" fill="#2a2a2a"/>
+  <rect width="800" height="400" fill="url(#ht)"/>
+</svg>
+        </div>
+        <figcaption>Order up. The Devil checks the new math the only way Hell knows: one flip at a time. Photo: The Ledger's night desk.</figcaption>
+      </figure>
+      <p class="by">By the Ledger's Circle 8 desk</p>
+      <div class="cols">
+        <p>Hell's own rule book is clear about the flip. Its How to Play page says a flip <q>sells your holding and buys it straight back in one move.</q> Damned University says that is not what happens.</p>
+        <p>The scandal came to light when the math of the flip changed yesterday. Hell got one line of notice.</p>
+        <blockquote>Sell and flip percentages now fixed for accurate calculations. That is all.</blockquote>
+        <p>The post came from XxRkRxX. On the trading floor, many souls suspect that XxRkRxX is Joe the Doomed in a mask. The Ledger cannot confirm it. The Ledger also cannot find anyone who has seen the two of them in the same room.</p>
+        <p>Joe has done this before. Two days ago he changed the rules of descent with one post. That post at least said what would happen. This one did not say which percentages were wrong, what was wrong with them, or what the new numbers are.</p>
+        <p>So Hell's traders had to learn it the old way: one flip at a time, with a pencil. Researchers at the Infernal Economics Institute at Damned University did the pencil work. Here is what they found.</p>
+        <p><b>The buyer's circle sets the rate.</b> A buy adds value to the buyer at the rate of the buyer's own circle. The circle of the soul that it buys no longer matters. A soul in Limbo gets 2.5% of the price on each buy. A soul in Fraud gets 0.2%.</p>
+        <p><b>The sell lost its ×10.</b> A sell with a profit adds the seller's rate times the profit. Before the change, a sell got ten times the rate: in Fraud it was 2%, and now it is 0.2%. The old cap on a sell, 5% of the seller's value, also seems to be gone. The University saw that only in Limbo.</p>
+        <p><b>A flip is not a sell and a buy.</b> A real sell with a profit pays out the profit and adds the seller's rate times the profit. A flip does neither. It adds only the buy part. The profit goes up in smoke.</p>
+        <p>So the rule book says one thing, and the books of Hell say another. Dante put the falsifiers in the last ditch of Malebolge, deep in the Eighth Circle. In this Hell, it seems, the fraud starts at the front desk.</p>
+        <p>"Accurate calculations," said the post. Accurate, says Damned University, but not generous. And that was not all.</p>
+        <p>Before the afternoon was over, Meesh tagged both Joe the Doomed and XxRkRxX in one post about the Hall of Fame. Only XxRkRxX answered. Joe stayed quiet. The rumor did not.</p>
+        <p>That leaves one more question for Hell. Meesh thinks the Hall of Fame now ranks souls by price, not by net worth. Is the price the new scoreboard?</p>
+        <p>At the top, it changes everything. In the old Hall of Fame, Omega, The Nix was first, on the strength of a bigger pile of cash. Count by price alone, and Balistisatchel sits at #1, with Omega second. Nobody has said which list keeps the real score. In Hell, only uncertainty is certain.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="obit">
+        <h2>Obituaries</h2>
+        <div id="obits"></div>
+      </div>
+      <div class="down">
+        <h3>Descenders</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Move</th></tr></thead>
+          <tbody id="down"></tbody>
+        </table>
+      </div>
+      <div class="newsouls">
+        <h3>New Souls</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Circle</th></tr></thead>
+          <tbody><tr><td>Luxhry</td><td class="n">C1 · Limbo</td></tr></tbody>
+        </table>
+      </div>
+      <div class="atmid">
+        <p class="kick">At midnight</p>
+        <h3>Six bots fall apart, and Kiki pays again</h3>
+        <p>At the bell, six bots fell apart. Together they had a price of 77.5M, almost twice the bill of the night before.</p>
+        <p>In Fraud, KikiWonderSpank held five of the six and lost 54.3M. That is the fourth night in a row that it held the bots that fell apart. Dante's barrators sit in boiling pitch, and the demons of Malebolge push them down each time they come up. KikiWonderSpank made 220.7M in trades during the day. Then midnight pushed it down again.</p>
+        <p>The top three of Fraud held none of the six. Slow Asphyxiation, Balistisatchel and Omega, The Nix went through the bell with a small gain.</p>
+        <p>Meesh bot 1 was rebuilt at the bell itself. VSamanthaV bot 2 and PRINCESS DONUT THE QUEEN ANNE CHONK bot 2 came back soon after. Bariau bot 1 and two WmsDadSpaceCadet bots stay in pieces.</p>
+        <p>No soul changed circle at midnight.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid chart">
+    <div>
+      <p class="kick">The night in Fraud, from reset to reset</p>
+      <h2>Slow Asphyxiation takes the day by 1.2M, and Omega’s run ends</h2>
+      <div class="lg"><span><i style="background:var(--ink)"></i>Trades and flips</span><span><i style="background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)"></i>Lost at the reset</span><span>Right column: net change</span></div>
+      <div id="rows"></div>
+      <div class="axis" id="axis"></div>
+    </div>
+    <div class="stand">
+      <p class="kick">Standings</p>
+      <h3>Fraud by net worth, an hour after the reset</h3>
+      <table>
+        <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
+        <tbody id="stand"></tbody>
+      </table>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. The Counterfeiter, a house soul at +316M, did not move and is not shown.</p>
+    </div>
+  </div>
+
+  <div class="briefs">
+    <div>
+      <p class="kick">Records</p>
+      <h3>The flip record falls for the third night in a row</h3>
+      <p>Just before the bell, Balistisatchel flipped Earth To Julie at 223.0M. That is the new Biggest Single Flip. The old record, 205.7M, was one night old. The record before it, 180.8M, also lasted one night.</p>
+      <p>Balistisatchel also broke two of its own records: Highest Soul Value Ever, now 249.9M, and Greatest Income Earner, now 442.3M. In Hell, a record is a short lease.</p>
+    </div>
+    <div>
+      <p class="kick">Teams</p>
+      <h3>Ninth Circle Syndicate gets closer to the Ninth Circle</h3>
+      <p>The team has the name of the deepest circle, and yesterday it went down to meet it. Baron Cinder and The Taxman fell from Heresy into Violence. AuthorPa fell into Wrath. The team was worth 304.1M at the start of the day and −1,829.1M at the end.</p>
+      <p>Uncle Avarice and Mama Midnight fell into Violence too. Violence went from 15 souls to 19. Captain Jack also fell, from Wrath into Heresy, and had two words for it: <q>Dastardly and churlish.</q></p>
+    </div>
+    <div>
+      <p class="kick">The arcade</p>
+      <h3>Seven perfect tens in the Hall of Fame</h3>
+      <p>Two days ago, MOD scored the first +10 in the Hall of Fame. Now there are seven. JFL, MPS, XMC and DOG got theirs in Boulder of the Damned, MPS again in Wrath Rage Smash, and CPJ in Heresy The Forbidden Bellows.</p>
+      <p>MPS holds three of the ten places. MSH holds two at +9, one of them in Three Cups of Fraud, the only game of the Eighth Circle on the board. Sisyphus pushed his boulder forever for nothing. In this Hell, the boulder pays.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+{
+  const obits=[
+    ["VSamanthaV bot 2","23.30M","Survived 8 resets. The richest of the night. Rebuilt soon after."],
+    ["PRINCESS DONUT THE QUEEN ANNE CHONK bot 2","19.42M","Survived 4 resets. Its maker had warned that robot donuts are haunted. Rebuilt soon after."],
+    ["Meesh bot 1","18.16M","Survived 5 resets. Rebuilt at the bell itself."],
+    ["WmsDadSpaceCadet bot 2","16.53M","Survived 10 resets, the oldest of the night."],
+    ["bariau bot 1","140.8K","Survived 4 resets. It went down a circle with its maker during the day, then fell apart at midnight."],
+    ["WmsDadSpaceCadet bot 3","2.0K","Survived 5 resets. The cheapest of the six. WmsDadSpaceCadet has one bot left."]
+  ];
+  document.getElementById("obits").innerHTML=obits.map(o=>`<div class="ob"><b>${o[0]}</b>, <em>${o[1]}</em><span>${o[2]}</span></div>`).join("");
+
+  const down=[["AuthorPa","C4 → C5"],["Captain Jack","C5 → C6"],["Uncle Avarice","C6 → C7"],["Mama Midnight","C6 → C7"],["Baron Cinder","C6 → C7"],["The Taxman","C6 → C7"],["Lady Darkgangrel","C4 → C5"],["bariau","C5 → C6"]];
+  document.getElementById("down").innerHTML=down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join("");
+
+  /* name, trades of the game day, loss at the reset */
+  const night=[["Slow Asphyxiation",261.55,0.03],["Balistisatchel",260.36,0.03],["Omega, The Nix",259.01,0.03],["Josh Lazer",253.08,0],["Max Heirloom",248.09,0],["Meesh",245.30,0],["Instigator",243.95,0],["VSamanthaV",239.20,0.03],["KikiWonderSpank",220.70,-54.25],["Sunshine Biscuit Factory",31.32,0]];
+  const lo=-60,hi=300,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const seg=(v,c)=>{const a=pct(Math.min(0,v)),b=pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}" style="left:${a}%;width:${b-a}%"></div>`:""};
+  const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1)+"M";
+  const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F."):n;
+  const draw=()=>{
+    document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
+    document.getElementById("axis").innerHTML=[0,100,200,300].map(v=>`<span style="left:${pct(v)}%">${v>0?"+":v<0?"−":""}${Math.abs(v)}M</span>`).join("");
+  };
+  draw();
+  addEventListener("resize",draw);
+
+  /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
+  const stand=[["Omega, The Nix",0,0,0],["Balistisatchel",-25.10,0,1.78],["Slow Asphyxiation",-42.66,0,3.01],["Josh Lazer",-301.88,0,-5.47],["Max Heirloom",-396.10,0,-10.40],["KikiWonderSpank",-728.93,0,-106.35],["Instigator",-1013.64,0,-28.37],["VSamanthaV",-1095.05,0,-18.77],["Meesh",-1190.00,0,-25.14],["Sunshine Biscuit Factory",-2360.29,0,-241.47]];
+  const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
+  document.getElementById("stand").innerHTML=stand.map((s,i)=>`<tr><td class="m">${mark(s[2])}</td><td>${i+1}. ${s[0]}</td><td class="n">${s[1]?"−"+Math.abs(s[1]).toFixed(1)+"M":"Leader"}</td><td class="n"><span class="mv ${s[3]>0?"up":s[3]<0?"neg":""}">${s[3]?(s[3]>0?"+":"−")+Math.abs(s[3]).toFixed(1)+"M":"–"}</span></td></tr>`).join("");
+
+}
+</script>
+</body>
+</html>

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Infernal Ledger</title>
-<meta name="claude:search" content="A mock Sunday newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. It reports the first day of descents at the cap, a new soul in Fraud, the bots that fell apart at the daily reset, a bar chart of the game day and the standings. Black-letter masthead, halftone photo of the Devil opening a trapdoor, newsprint colours.">
+<meta name="claude:search" content="A mock Sunday newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. It reports that a flip is not the sell-and-buy that the rules describe, a one-line change to the flip and sell percentages, what Damned University found when it tested them, a question about the Hall of Fame, a box on the six bots that fell apart at the daily reset, a record flip, a team that fell toward the Ninth Circle, a bar chart of the game day and the standings. Black-letter masthead, halftone photo of the Devil at a griddle, flipping a percent sign with a spatula, newsprint colours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a fun Sunday paper about a game, played straight like real news
    IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
-   PICTURE a halftone news photo of The Devil at a trapdoor lever, a soul falling from Violence to Fraud, plus a graphics-desk bar chart
+   PICTURE a halftone news photo of The Devil at a griddle, flipping a percent sign, beside a chalkboard of crossed-out sums, plus a graphics-desk bar chart
    COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
    TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
    LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
@@ -46,7 +46,7 @@ figure{margin:0 0 14px}
 figcaption{font:500 13px/1.35 "Libre Franklin",sans-serif;color:var(--soft);padding-top:6px;border-bottom:1px solid #b9b3a6;padding-bottom:8px}
 .obit{border:2px solid var(--ink);padding:12px 14px;background:var(--bg)}
 .obit h2{text-align:center;font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:34px;border-bottom:1.5px solid var(--ink);padding-bottom:6px}
-#obits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+#obits{display:grid;grid-template-columns:minmax(0,1fr)}
 .ob{padding:9px 0;border-bottom:1px dotted var(--gray)}
 .ob b{font:700 16px "Playfair Display",serif}
 .ob span{display:block;font-size:14.5px;line-height:1.4;color:var(--soft)}
@@ -56,6 +56,8 @@ figcaption{font:500 13px/1.35 "Libre Franklin",sans-serif;color:var(--soft);padd
 .gen table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
 .newsouls{margin-top:16px}
 .newsouls p{margin:0;font-size:14.5px;color:var(--soft)}
+.atmid{margin-top:18px;border-top:3px double var(--ink);padding-top:10px}
+.atmid p{margin:0 0 8px;font-size:15.5px;text-align:justify;hyphens:auto}
 .down{margin-top:16px}
 .down table,.newsouls table,.stand table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
 td,th{padding:6px 4px;border-bottom:1px solid #c9c3b6;text-align:left;vertical-align:top}
@@ -108,117 +110,88 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
     <div class="r">Price: one soul<br>(bots not accepted)</div>
   </div>
   <div class="mast">The Infernal Ledger</div>
-  <div class="flag"><span>Vol. I, No. 5</span><span>Thursday, December 10, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="flag"><span>Vol. I, No. 6</span><span>Friday, December 11, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
   <div class="sunday">Special reset edition: what happened at midnight in the Circle of Fraud</div>
 
-  <h1>Hell Stops Waiting for Midnight</h1>
+  <h1>What the Flippin’ Hell?</h1>
 
   <div class="grid">
     <div>
       <figure>
         <div class="photo">
-<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Devil pulls a lever that opens a trapdoor in the floor of Violence, and a soul with a briefcase falls through to a floor marked Fraud, where a welcome mat waits">
+<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Devil stands at a griddle and flips a big percent sign into the air with a spatula, beside a chalkboard of crossed-out sums stamped FIXED">
   <defs>
     <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".35"/></pattern>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262626"/><stop offset="1" stop-color="#5e5e5e"/></linearGradient>
-    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdbdbd"/><stop offset="1" stop-color="#7d7d7d"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdbdbd"/><stop offset="1" stop-color="#6d6d6d"/></linearGradient>
     <radialGradient id="glow" cx=".5" cy="1" r=".8"><stop offset="0" stop-color="#c0161b" stop-opacity=".55"/><stop offset="1" stop-color="#c0161b" stop-opacity="0"/></radialGradient>
   </defs>
   <rect width="800" height="400" fill="url(#sky)"/>
   <rect y="200" width="800" height="200" fill="url(#glow)"/>
-
-  <!-- upper floor: Violence, with a hole for the trapdoor -->
-  <path d="M0 150 H330 V176 H0Z" fill="url(#stone)" stroke="#111" stroke-width="3"/>
-  <path d="M470 150 H800 V176 H470Z" fill="url(#stone)" stroke="#111" stroke-width="3"/>
-  <g stroke="#555" stroke-width="2"><line x1="80" y1="150" x2="80" y2="176"/><line x1="190" y1="150" x2="190" y2="176"/><line x1="290" y1="150" x2="290" y2="176"/><line x1="560" y1="150" x2="560" y2="176"/><line x1="680" y1="150" x2="680" y2="176"/></g>
-  <!-- the trapdoor flap, hanging open -->
-  <path d="M330 176 L338 176 L326 262 L318 260Z" fill="#8a8a8a" stroke="#111" stroke-width="3"/>
-  <path d="M470 176 L462 176 L474 262 L482 260Z" fill="#8a8a8a" stroke="#111" stroke-width="3"/>
-  <!-- sign on the upper floor -->
-  <g font-family="Libre Franklin,sans-serif" font-weight="800" text-anchor="middle">
-    <rect x="96" y="92" width="150" height="40" fill="#e8e8e8" stroke="#111" stroke-width="3"/>
-    <line x1="171" y1="132" x2="171" y2="150" stroke="#111" stroke-width="5"/>
-    <text x="171" y="119" font-size="20" fill="#111">VIOLENCE</text>
+  <!-- chalkboard of sums -->
+  <g font-family="Libre Franklin,sans-serif" font-weight="800">
+    <rect x="40" y="40" width="250" height="190" fill="#1d2b22" stroke="#6b4a2a" stroke-width="10"/>
+    <g fill="#e8e8e8" font-size="19">
+      <text x="62" y="78">BUY + SELL = ?</text>
+      <text x="62" y="110">FLIP % = 2 × ?</text>
+      <text x="62" y="142">SELL × 10 = ??</text>
+      <text x="62" y="174">6 + 6 = 6:66</text>
+    </g>
+    <g stroke="#e8e8e8" stroke-width="3"><line x1="58" y1="72" x2="210" y2="72"/><line x1="58" y1="104" x2="200" y2="104"/><line x1="58" y1="136" x2="215" y2="136"/></g>
+    <g transform="rotate(-12 170 200)">
+      <rect x="104" y="180" width="140" height="38" fill="none" stroke="#c0161b" stroke-width="4"/>
+      <text x="174" y="208" font-size="24" fill="#c0161b" text-anchor="middle">FIXED</text>
+    </g>
   </g>
-
-  <!-- the stopwatch on the wall: time is up -->
+  <!-- the flying percent sign, with motion arcs -->
   <g>
-    <rect x="36" y="20" width="16" height="12" fill="#111"/>
-    <circle cx="44" cy="66" r="34" fill="#f0f0f0" stroke="#111" stroke-width="5"/>
-    <line x1="44" y1="66" x2="44" y2="40" stroke="#c0161b" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="44" cy="66" r="4" fill="#111"/>
-    <text x="44" y="90" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="11" text-anchor="middle" fill="#c0161b">TIME</text>
+    <path d="M520 190 Q470 120 470 60" fill="none" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="6 8" opacity=".8"/>
+    <g transform="rotate(-25 450 70)">
+      <circle cx="430" cy="48" r="15" fill="none" stroke="#f0f0f0" stroke-width="9"/>
+      <circle cx="470" cy="94" r="15" fill="none" stroke="#f0f0f0" stroke-width="9"/>
+      <line x1="472" y1="36" x2="428" y2="106" stroke="#f0f0f0" stroke-width="10" stroke-linecap="round"/>
+    </g>
   </g>
-
-  <!-- The Devil and his lever -->
+  <!-- griddle -->
+  <rect x="420" y="268" width="250" height="22" rx="4" fill="url(#steel)" stroke="#111" stroke-width="3"/>
+  <rect x="440" y="290" width="14" height="60" fill="#444" stroke="#111" stroke-width="3"/><rect x="636" y="290" width="14" height="60" fill="#444" stroke="#111" stroke-width="3"/>
+  <g fill="#c0161b" opacity=".9"><path d="M470 290 Q480 310 490 296 Q500 316 510 290Z"/><path d="M570 290 Q580 312 592 296 Q602 314 612 290Z"/></g>
+  <!-- The Devil with a spatula -->
   <g>
-    <rect x="600" y="118" width="36" height="32" fill="#4a4a4a" stroke="#111" stroke-width="3"/>
-    <line x1="618" y1="120" x2="582" y2="72" stroke="#111" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="582" cy="70" r="9" fill="#c0161b" stroke="#111" stroke-width="3"/>
-    <!-- body -->
-    <path d="M660 150 L666 92 Q690 78 714 92 L720 150Z" fill="#c0161b" stroke="#111" stroke-width="3"/>
-    <!-- arm to the lever -->
-    <path d="M670 100 Q630 86 590 74" fill="none" stroke="#111" stroke-width="9" stroke-linecap="round"/>
-    <path d="M670 100 Q630 86 590 74" fill="none" stroke="#c0161b" stroke-width="5" stroke-linecap="round"/>
-    <!-- head -->
-    <circle cx="690" cy="66" r="22" fill="#c0161b" stroke="#111" stroke-width="3"/>
-    <path d="M674 50 L666 22 L684 46Z" fill="#111"/><path d="M706 50 L714 22 L696 46Z" fill="#111"/>
-    <path d="M678 62 L688 66 M702 62 L692 66" stroke="#111" stroke-width="3"/>
-    <path d="M678 76 Q690 86 702 76" fill="none" stroke="#111" stroke-width="3"/>
-    <path d="M684 86 L690 100 L696 86Z" fill="#111"/>
-    <!-- tail -->
-    <path d="M718 140 Q760 140 750 110 Q746 96 760 94" fill="none" stroke="#111" stroke-width="4"/>
-    <path d="M756 88 L770 92 L758 102Z" fill="#111"/>
+    <path d="M690 350 L698 240 Q725 222 752 240 L760 350Z" fill="#c0161b" stroke="#111" stroke-width="3"/>
+    <path d="M702 252 Q640 240 600 230" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round"/>
+    <path d="M702 252 Q640 240 600 230" fill="none" stroke="#c0161b" stroke-width="6" stroke-linecap="round"/>
+    <line x1="600" y1="230" x2="548" y2="214" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+    <rect x="508" y="198" width="42" height="26" rx="3" fill="#bdbdbd" stroke="#111" stroke-width="3" transform="rotate(-18 529 211)"/>
+    <circle cx="725" cy="206" r="24" fill="#c0161b" stroke="#111" stroke-width="3"/>
+    <path d="M708 190 L700 160 L718 186Z" fill="#111"/><path d="M742 190 L750 160 L732 186Z" fill="#111"/>
+    <path d="M712 200 L722 204 M738 200 L728 204" stroke="#111" stroke-width="3"/>
+    <path d="M712 216 Q725 228 738 216" fill="none" stroke="#111" stroke-width="3"/>
+    <path d="M719 228 L725 242 L731 228Z" fill="#111"/>
+    <path d="M758 330 Q790 330 782 300 Q778 286 792 284" fill="none" stroke="#111" stroke-width="4"/>
   </g>
-
-  <!-- the falling soul, with briefcase and motion lines -->
-  <g>
-    <g stroke="#d8d8d8" stroke-width="3" stroke-linecap="round" opacity=".8"><line x1="372" y1="160" x2="372" y2="198"/><line x1="400" y1="150" x2="400" y2="196"/><line x1="428" y1="160" x2="428" y2="198"/></g>
-    <circle cx="400" cy="214" r="15" fill="#efefef" stroke="#111" stroke-width="3"/>
-    <path d="M393 210 h3 M404 210 h3" stroke="#111" stroke-width="3"/>
-    <ellipse cx="400" cy="221" rx="4" ry="5" fill="#111"/>
-    <path d="M400 229 V268" stroke="#efefef" stroke-width="8" stroke-linecap="round"/>
-    <path d="M400 229 V268" stroke="#111" stroke-width="2"/>
-    <path d="M400 238 L378 214 M400 238 L424 212" stroke="#efefef" stroke-width="6" stroke-linecap="round"/>
-    <path d="M400 268 L384 292 M400 268 L418 290" stroke="#efefef" stroke-width="6" stroke-linecap="round"/>
-    <rect x="416" y="196" width="26" height="18" rx="2" fill="#5a5a5a" stroke="#111" stroke-width="3"/>
-    <path d="M424 196 v-5 h10 v5" fill="none" stroke="#111" stroke-width="3"/>
-    <!-- loose bills -->
-    <rect x="352" y="250" width="20" height="10" fill="#cfcfcf" stroke="#111" stroke-width="2" transform="rotate(-20 362 255)"/>
-    <rect x="444" y="268" width="20" height="10" fill="#cfcfcf" stroke="#111" stroke-width="2" transform="rotate(25 454 273)"/>
-  </g>
-
-  <!-- lower floor: Fraud, with its welcome mat -->
-  <path d="M0 330 Q250 318 520 326 T800 320 V400 H0Z" fill="#2a2a2a"/>
-  <rect x="352" y="322" width="96" height="14" rx="2" fill="#c0161b" stroke="#111" stroke-width="2"/>
-  <text x="400" y="333" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="10" text-anchor="middle" fill="#f0f0f0">WELCOME</text>
-  <g font-family="Libre Franklin,sans-serif" font-weight="800" text-anchor="middle">
-    <line x1="560" y1="324" x2="560" y2="282" stroke="#111" stroke-width="6"/>
-    <rect x="510" y="256" width="100" height="32" fill="#e8e8e8" stroke="#111" stroke-width="3"/>
-    <text x="560" y="279" font-size="20" fill="#111">FRAUD</text>
-  </g>
-  <!-- small flames along the edge -->
-  <g fill="#c0161b" opacity=".85">
-    <path d="M30 400 Q40 360 52 378 Q58 350 70 400Z"/><path d="M120 400 Q130 368 140 384 Q148 356 160 400Z"/>
-    <path d="M660 400 Q670 362 682 380 Q690 352 702 400Z"/><path d="M740 400 Q752 366 762 382 Q770 358 782 400Z"/>
-  </g>
+  <path d="M0 350 Q250 338 520 346 T800 340 V400 H0Z" fill="#2a2a2a"/>
   <rect width="800" height="400" fill="url(#ht)"/>
 </svg>
-
         </div>
-        <figcaption>Mind the gap. The Devil works the lever, and Fraud gets a new neighbor. Photo: The Ledger's night desk.</figcaption>
+        <figcaption>Order up. The Devil checks the new math the only way Hell knows: one flip at a time. Photo: The Ledger's night desk.</figcaption>
       </figure>
       <p class="by">By the Ledger's Circle 8 desk</p>
       <div class="cols">
-        <p>For as long as Hell has kept books, the fall came at midnight. Yesterday, Hell stopped waiting.</p>
-        <p>It was the first full day of the new rule. A soul that hits the cap of its circle now goes down a few minutes later, not at the bell. Eight souls went down during the day. At midnight, not one soul changed circle.</p>
-        <p>Dante rode down to the Eighth Circle on the back of Geryon, the monster of fraud. Sunshine Biscuit Factory took the trapdoor. It fell from Violence into Fraud, the first new soul in the Eighth Circle since The Ledger began to print.</p>
-        <p>Just before the floor opened, it was in the Yapper with a theory about the cap of Violence. A moment later it wrote: <q>oops, sorry, I descended.</q></p>
-        <p>Fraud is not cheap to enter. A new soul starts deep in the red. Sunshine Biscuit Factory now sits at −9,972.2M, last of the eleven souls in the circle.</p>
-        <p>Four souls fell from Heresy into Violence: The Collector, Old Scratch, ThaJokerWild and Lilith Marlowe. All four landed on the same spot, at about −666M. In Violence, the books open on the number of the beast.</p>
-        <p>Higher up, Robot Ron went from Wrath to Heresy. Buy Me If You Like and Obi Wan went from Gluttony to Greed. Bots go down with their makers: nine bots changed circle with them.</p>
-        <p>The falls shook the leaderboard. The Collector, ThaJokerWild and Old Scratch dropped out of the top 15 on the leaderboard of Hell. That is what happens when a net worth starts with a minus sign.</p>
-        <p>Midnight still had work to do. Seven bots fell apart, with a price of 39.8M together. Earth To Julie bot 2 was the big one, at 24.1M. In Fraud, KikiWonderSpank held six of the seven and lost 15.7M. That is the third night in a row that it paid the bill. No bot was rebuilt by the time this paper went to press. The obituaries are on this page.</p>
+        <p>Hell's own rule book is clear about the flip. Its How to Play page says a flip <q>sells your holding and buys it straight back in one move.</q> Damned University says that is not what happens.</p>
+        <p>The scandal came to light when the math of the flip changed yesterday. Hell got one line of notice.</p>
+        <blockquote>Sell and flip percentages now fixed for accurate calculations. That is all.</blockquote>
+        <p>The post came from XxRkRxX. On the trading floor, many souls suspect that XxRkRxX is Joe the Doomed in a mask. The Ledger cannot confirm it. The Ledger also cannot find anyone who has seen the two of them in the same room.</p>
+        <p>Joe has done this before. Two days ago he changed the rules of descent with one post. That post at least said what would happen. This one did not say which percentages were wrong, what was wrong with them, or what the new numbers are.</p>
+        <p>So Hell's traders had to learn it the old way: one flip at a time, with a pencil. Researchers at the Infernal Economics Institute at Damned University did the pencil work. Here is what they found.</p>
+        <p><b>The buyer's circle sets the rate.</b> A buy adds value to the buyer at the rate of the buyer's own circle. The circle of the soul that it buys no longer matters. A soul in Limbo gets 2.5% of the price on each buy. A soul in Fraud gets 0.2%.</p>
+        <p><b>The sell lost its ×10.</b> A sell with a profit adds the seller's rate times the profit. Before the change, a sell got ten times the rate: in Fraud it was 2%, and now it is 0.2%. The old cap on a sell, 5% of the seller's value, also seems to be gone. The University saw that only in Limbo.</p>
+        <p><b>A flip is not a sell and a buy.</b> A real sell with a profit pays out the profit and adds the seller's rate times the profit. A flip does neither. It adds only the buy part. The profit goes up in smoke.</p>
+        <p>So the rule book says one thing, and the books of Hell say another. Dante put the falsifiers in the last ditch of Malebolge, deep in the Eighth Circle. In this Hell, it seems, the fraud starts at the front desk.</p>
+        <p>"Accurate calculations," said the post. Accurate, says Damned University, but not generous. And that was not all.</p>
+        <p>Before the afternoon was over, Meesh tagged both Joe the Doomed and XxRkRxX in one post about the Hall of Fame. Only XxRkRxX answered. Joe stayed quiet. The rumor did not.</p>
+        <p>That leaves one more question for Hell. Meesh thinks the Hall of Fame now ranks souls by price, not by net worth. Is the price the new scoreboard?</p>
+        <p>At the top, it changes everything. In the old Hall of Fame, Omega, The Nix was first, on the strength of a bigger pile of cash. Count by price alone, and Balistisatchel sits at #1, with Omega second. Nobody has said which list keeps the real score. In Hell, only uncertainty is certain.</p>
       </div>
     </div>
 
@@ -236,7 +209,19 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
       </div>
       <div class="newsouls">
         <h3>New Souls</h3>
-        <p>No new souls came to Hell today. The last new player, Remi Aurora, came three days ago.</p>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Circle</th></tr></thead>
+          <tbody><tr><td>Luxhry</td><td class="n">C1 · Limbo</td></tr></tbody>
+        </table>
+      </div>
+      <div class="atmid">
+        <p class="kick">At midnight</p>
+        <h3>Six bots fall apart, and Kiki pays again</h3>
+        <p>At the bell, six bots fell apart. Together they had a price of 77.5M, almost twice the bill of the night before.</p>
+        <p>In Fraud, KikiWonderSpank held five of the six and lost 54.3M. That is the fourth night in a row that it held the bots that fell apart. Dante's barrators sit in boiling pitch, and the demons of Malebolge push them down each time they come up. KikiWonderSpank made 220.7M in trades during the day. Then midnight pushed it down again.</p>
+        <p>The top three of Fraud held none of the six. Slow Asphyxiation, Balistisatchel and Omega, The Nix went through the bell with a small gain.</p>
+        <p>Meesh bot 1 was rebuilt at the bell itself. VSamanthaV bot 2 and PRINCESS DONUT THE QUEEN ANNE CHONK bot 2 came back soon after. Bariau bot 1 and two WmsDadSpaceCadet bots stay in pieces.</p>
+        <p>No soul changed circle at midnight.</p>
       </div>
     </div>
   </div>
@@ -244,7 +229,7 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
   <div class="grid chart">
     <div>
       <p class="kick">The night in Fraud, from reset to reset</p>
-      <h2>Omega, The Nix takes the day again, 8.8M ahead of Balistisatchel</h2>
+      <h2>Slow Asphyxiation takes the day by 1.2M, and Omega’s run ends</h2>
       <div class="lg"><span><i style="background:var(--ink)"></i>Trades and flips</span><span><i style="background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)"></i>Lost at the reset</span><span>Right column: net change</span></div>
       <div id="rows"></div>
       <div class="axis" id="axis"></div>
@@ -256,28 +241,28 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
         <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
         <tbody id="stand"></tbody>
       </table>
-      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. Sunshine Biscuit Factory is new in Fraud. The Counterfeiter, a house soul at +316M, did not move and is not shown.</p>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. The Counterfeiter, a house soul at +316M, did not move and is not shown.</p>
     </div>
   </div>
 
   <div class="briefs">
     <div>
-      <p class="kick">Gluttony</p>
-      <h3>Lunch gets eaten</h3>
-      <p>The Third Circle is the home of gluttony, where Cerberus chews on the damned in a cold rain. At midnight it was Lunch's turn.</p>
-      <p>Lunch held Earth To Julie bot 2 and Tangent bot 3, and both fell apart. Lunch went into the reset at 28.2M. It came out with 60.1K. That is 99.8% gone in one bite.</p>
+      <p class="kick">Records</p>
+      <h3>The flip record falls for the third night in a row</h3>
+      <p>Just before the bell, Balistisatchel flipped Earth To Julie at 223.0M. That is the new Biggest Single Flip. The old record, 205.7M, was one night old. The record before it, 180.8M, also lasted one night.</p>
+      <p>Balistisatchel also broke two of its own records: Highest Soul Value Ever, now 249.9M, and Greatest Income Earner, now 442.3M. In Hell, a record is a short lease.</p>
     </div>
     <div>
-      <p class="kick">Records</p>
-      <h3>A record flip, and a record that lasted one night</h3>
-      <p>Balistisatchel set two all-time records during the day: Highest Soul Value Ever, at 232.2M, and Greatest Income Earner, at 424.6M.</p>
-      <p>Just before the bell, Max Heirloom flipped Trapaholic Frolic at 205.7M, the Biggest Single Flip ever. The old record, 180.8M, was only one night old. At midnight, Trapaholic Frolic bot 3 fell apart. Hell gives records freely. Bots, less so.</p>
+      <p class="kick">Teams</p>
+      <h3>Ninth Circle Syndicate gets closer to the Ninth Circle</h3>
+      <p>The team has the name of the deepest circle, and yesterday it went down to meet it. Baron Cinder and The Taxman fell from Heresy into Violence. AuthorPa fell into Wrath. The team was worth 304.1M at the start of the day and −1,829.1M at the end.</p>
+      <p>Uncle Avarice and Mama Midnight fell into Violence too. Violence went from 15 souls to 19. Captain Jack also fell, from Wrath into Heresy, and had two words for it: <q>Dastardly and churlish.</q></p>
     </div>
     <div>
       <p class="kick">The arcade</p>
-      <h3>A perfect ten in Wrath</h3>
-      <p>A Mini Game pays out from −10 to +10. MOD found the top: +10 in Wrath Rage Smash, the game of the Fifth Circle. It is the first +10 in the Hall of Fame, and it takes the #1 place.</p>
-      <p>Dante put the wrathful in the swamp of the Styx, where they hit each other forever. MOD hit something and got paid. Boulder of the Damned holds seven of the ten places. Every other place is at +9.</p>
+      <h3>Seven perfect tens in the Hall of Fame</h3>
+      <p>Two days ago, MOD scored the first +10 in the Hall of Fame. Now there are seven. JFL, MPS, XMC and DOG got theirs in Boulder of the Damned, MPS again in Wrath Rage Smash, and CPJ in Heresy The Forbidden Bellows.</p>
+      <p>MPS holds three of the ten places. MSH holds two at +9, one of them in Three Cups of Fraud, the only game of the Eighth Circle on the board. Sisyphus pushed his boulder forever for nothing. In this Hell, the boulder pays.</p>
     </div>
   </div>
 
@@ -286,25 +271,24 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
 <script>
 {
   const obits=[
-    ["Earth To Julie bot 2","24.08M","Survived 5 resets. The richest of the night by far."],
-    ["Tangent bot 3","4.06M","Survived 5 resets. Went down with its sibling."],
-    ["Trapaholic Frolic bot 3","4.00M","Survived 4 resets. Its maker was flipped for a record price just before the bell. The bot got none of it."],
-    ["Max Heirloom bot 2","3.91M","Survived 6 resets, the oldest of the night."],
-    ["Tangent bot 2","3.76M","Survived 4 resets. Tangent lost two of its three bots."],
-    ["AuthorPa bot 2","1.9K","Survived 4 resets. Its sibling, bot 1, fell apart the night before."],
-    ["Captain Jack bot 1","1.9K","Survived 4 resets. The cheapest of the seven, and KikiWonderSpank held it too."]
+    ["VSamanthaV bot 2","23.30M","Survived 8 resets. The richest of the night. Rebuilt soon after."],
+    ["PRINCESS DONUT THE QUEEN ANNE CHONK bot 2","19.42M","Survived 4 resets. Its maker had warned that robot donuts are haunted. Rebuilt soon after."],
+    ["Meesh bot 1","18.16M","Survived 5 resets. Rebuilt at the bell itself."],
+    ["WmsDadSpaceCadet bot 2","16.53M","Survived 10 resets, the oldest of the night."],
+    ["bariau bot 1","140.8K","Survived 4 resets. It went down a circle with its maker during the day, then fell apart at midnight."],
+    ["WmsDadSpaceCadet bot 3","2.0K","Survived 5 resets. The cheapest of the six. WmsDadSpaceCadet has one bot left."]
   ];
   document.getElementById("obits").innerHTML=obits.map(o=>`<div class="ob"><b>${o[0]}</b>, <em>${o[1]}</em><span>${o[2]}</span></div>`).join("");
 
-  const down=[["Buy Me If You Like","C3 → C4"],["Obi Wan","C3 → C4"],["The Collector","C6 → C7"],["Robot Ron","C5 → C6"],["Old Scratch","C6 → C7"],["Sunshine Biscuit Factory","C7 → C8"],["ThaJokerWild","C6 → C7"],["Lilith Marlowe","C6 → C7"]];
+  const down=[["AuthorPa","C4 → C5"],["Captain Jack","C5 → C6"],["Uncle Avarice","C6 → C7"],["Mama Midnight","C6 → C7"],["Baron Cinder","C6 → C7"],["The Taxman","C6 → C7"],["Lady Darkgangrel","C4 → C5"],["bariau","C5 → C6"]];
   document.getElementById("down").innerHTML=down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join("");
 
   /* name, trades of the game day, loss at the reset */
-  const night=[["Omega, The Nix",263.48,0.03],["Balistisatchel",254.71,0.03],["Slow Asphyxiation",245.96,0.06],["Instigator",242.28,0],["Josh Lazer",239.30,0],["Max Heirloom",238.60,0],["VSamanthaV",215.60,0],["Meesh",193.16,0],["KikiWonderSpank",167.21,-15.73]];
-  const lo=-40,hi=300,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const night=[["Slow Asphyxiation",261.55,0.03],["Balistisatchel",260.36,0.03],["Omega, The Nix",259.01,0.03],["Josh Lazer",253.08,0],["Max Heirloom",248.09,0],["Meesh",245.30,0],["Instigator",243.95,0],["VSamanthaV",239.20,0.03],["KikiWonderSpank",220.70,-54.25],["Sunshine Biscuit Factory",31.32,0]];
+  const lo=-60,hi=300,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
   const seg=(v,c)=>{const a=pct(Math.min(0,v)),b=pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}" style="left:${a}%;width:${b-a}%"></div>`:""};
   const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1)+"M";
-  const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega"):n;
+  const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F."):n;
   const draw=()=>{
     document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
     document.getElementById("axis").innerHTML=[0,100,200,300].map(v=>`<span style="left:${pct(v)}%">${v>0?"+":v<0?"−":""}${Math.abs(v)}M</span>`).join("");
@@ -313,7 +297,7 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
   addEventListener("resize",draw);
 
   /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
-  const stand=[["Omega, The Nix",0,0,0],["Balistisatchel",-24.84,0,-6.72],["Slow Asphyxiation",-43.44,0,-15.25],["Josh Lazer",-292.93,0,-20.73],["Max Heirloom",-383.17,0,-22.39],["KikiWonderSpank",-639.39,0,-128.84],["Instigator",-999.73,0,-35.69],["VSamanthaV",-1073.78,0,-45.42],["Meesh",-1173.39,0,-78.88],["Sunshine Biscuit Factory",-2136.62,"new",0]];
+  const stand=[["Omega, The Nix",0,0,0],["Balistisatchel",-25.10,0,1.78],["Slow Asphyxiation",-42.66,0,3.01],["Josh Lazer",-301.88,0,-5.47],["Max Heirloom",-396.10,0,-10.40],["KikiWonderSpank",-728.93,0,-106.35],["Instigator",-1013.64,0,-28.37],["VSamanthaV",-1095.05,0,-18.77],["Meesh",-1190.00,0,-25.14],["Sunshine Biscuit Factory",-2360.29,0,-241.47]];
   const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
   document.getElementById("stand").innerHTML=stand.map((s,i)=>`<tr><td class="m">${mark(s[2])}</td><td>${i+1}. ${s[0]}</td><td class="n">${s[1]?"−"+Math.abs(s[1]).toFixed(1)+"M":"Leader"}</td><td class="n"><span class="mv ${s[3]>0?"up":s[3]<0?"neg":""}">${s[3]?(s[3]>0?"+":"−")+Math.abs(s[3]).toFixed(1)+"M":"–"}</span></td></tr>`).join("");
 
