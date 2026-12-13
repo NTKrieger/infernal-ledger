@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Infernal Ledger</title>
-<meta name="claude:search" content="A mock Sunday newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. It reports a record night at the daily reset: twelve bots fell apart, with obituaries, the souls that descended, a new soul in Limbo, a record flip, a reply from a princess, a bar chart of the game day and the standings. Black-letter masthead, halftone photo of twelve bot headstones under a full moon, newsprint colours.">
+<meta name="claude:search" content="A mock Sunday newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. It reports a frozen market: a whole game day with almost no gains, eleven bots that fell apart at the reset, with obituaries, fifteen souls that fell from Violence into Fraud, the rich circle guides, a hypnosis attempt in the Yapper, a bar chart of the game day and the standings. Black-letter masthead, halftone photo of the Devil frozen in ice beside eleven snow-capped headstones, newsprint colours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a fun Sunday paper about a game, played straight like real news
    IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
-   PICTURE a halftone news photo of twelve bot headstones in two rows at midnight, plus a graphics-desk bar chart
+   PICTURE a halftone news photo of the Devil frozen in an ice block, a frozen market board and eleven snowy headstones, plus a graphics-desk bar chart
    COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
    TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
    LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
@@ -109,51 +109,77 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
     <div class="r">Price: one soul<br>(bots not accepted)</div>
   </div>
   <div class="mast">The Infernal Ledger</div>
-  <div class="flag"><span>Vol. I, No. 7</span><span>Saturday, December 12, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="flag"><span>Vol. I, No. 8</span><span>Sunday, December 13, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
   <div class="sunday">Special reset edition: what happened at midnight in the Circle of Fraud</div>
 
-  <h1>The Dirty Dozen</h1>
+  <h1>Hell Freezes Over</h1>
 
   <div class="grid">
     <div>
       <figure>
         <div class="photo">
-          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Twelve bot headstones in two rows under a full moon">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Devil frozen in a block of ice beside a frozen market board, with eleven snow-capped bot headstones">
             <defs>
-              <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".35"/></pattern>
-              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2b2b"/><stop offset="1" stop-color="#6a6a6a"/></linearGradient>
+              <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".3"/></pattern>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262a2e"/><stop offset="1" stop-color="#6d7378"/></linearGradient>
               <linearGradient id="st" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8d8d8"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient>
+              <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef3f6" stop-opacity=".85"/><stop offset="1" stop-color="#a9b6be" stop-opacity=".7"/></linearGradient>
             </defs>
             <rect width="800" height="400" fill="url(#sky)"/>
-            <circle cx="640" cy="92" r="58" fill="#efefef"/>
-            <circle cx="620" cy="80" r="9" fill="#cfcfcf"/><circle cx="660" cy="110" r="6" fill="#d4d4d4"/>
-            <g fill="#e9e9e9" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="20" text-anchor="middle">
-              <circle cx="120" cy="92" r="48" fill="#f2f2f2" stroke="#111" stroke-width="5"/>
-              <line x1="120" y1="92" x2="120" y2="54" stroke="#111" stroke-width="6" stroke-linecap="round"/>
-              <line x1="120" y1="92" x2="121" y2="60" stroke="#c0161b" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="120" cy="92" r="5" fill="#111"/>
+            <!-- the frozen market board -->
+            <g font-family="Libre Franklin,sans-serif" font-weight="800" text-anchor="middle">
+              <line x1="70" y1="0" x2="70" y2="40" stroke="#111" stroke-width="4"/><line x1="290" y1="0" x2="290" y2="40" stroke="#111" stroke-width="4"/>
+              <rect x="40" y="40" width="280" height="96" fill="#111" stroke="#cfd6da" stroke-width="4"/>
+              <text x="180" y="72" font-size="18" fill="#cfd6da">FRAUD · ALL DAY</text>
+              <text x="180" y="120" font-size="44" fill="#f2f2f2">+0.0M</text>
+              <path d="M40 136 h280 v6 l-8 22 -8 -22 -14 0 -6 30 -7 -30 -18 0 -6 18 -6 -18 -24 0 -7 34 -8 -34 -20 0 -5 16 -5 -16 -30 0 -8 26 -8 -26 -22 0 -6 20 -6 -20 -20 0 -7 28 -7 -28 -16 0 -6 18 -6 -18 h-14Z" fill="#e8eef1"/>
+              <path d="M40 40 q140 -14 280 0 v8 q-140 -12 -280 0Z" fill="#fff"/>
             </g>
-            <path d="M0 262 Q200 244 400 258 T800 252 V400 H0Z" fill="#3c3c3c"/>
+            <!-- snowy ground -->
+            <path d="M0 262 Q200 244 400 258 T800 252 V400 H0Z" fill="#9ea4a8"/>
             <g id="stones-back" font-family="Playfair Display,serif" text-anchor="middle" fill="#222"></g>
-            <path d="M0 336 Q250 318 520 332 T800 326 V400 H0Z" fill="#2a2a2a"/>
+            <path d="M0 336 Q250 318 520 332 T800 326 V400 H0Z" fill="#c4cacd"/>
             <g id="stones" font-family="Playfair Display,serif" text-anchor="middle" fill="#222"></g>
+            <!-- The Devil, frozen to the chest -->
+            <g>
+              <path d="M548 118 q-30 -40 -12 -78 q4 34 30 52Z" fill="#3a0e0e" stroke="#111" stroke-width="3"/>
+              <path d="M692 118 q30 -40 12 -78 q-4 34 -30 52Z" fill="#3a0e0e" stroke="#111" stroke-width="3"/>
+              <path d="M536 52 l4 16 3 -14 M710 50 l-3 18 -4 -15" stroke="#f2f6f8" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <path d="M560 250 q-18 -70 60 -76 q78 6 60 76Z" fill="#7c1414" stroke="#111" stroke-width="3"/>
+              <ellipse cx="620" cy="140" rx="64" ry="58" fill="#8e1a1a" stroke="#111" stroke-width="3"/>
+              <path d="M578 128 q12 -10 26 -2 M636 126 q14 -8 26 2" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <path d="M584 138 l18 4 M638 142 l18 -4" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+              <path d="M586 170 l8 -6 8 6 8 -6 8 6 8 -6 8 6 8 -6 8 6 8 -6" stroke="#f2f2f2" stroke-width="5" fill="none" stroke-linejoin="round"/>
+              <path d="M604 196 q16 26 32 0" fill="#3a0e0e" stroke="#111" stroke-width="3"/>
+              <path d="M598 196 l4 18 4 -16 M632 196 l3 16 4 -16" stroke="#f2f6f8" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <path d="M556 112 l-6 20 M690 116 l6 18" stroke="#f2f6f8" stroke-width="4" stroke-linecap="round"/>
+              <path d="M570 222 q50 24 100 0" stroke="#111" stroke-width="3" fill="none"/>
+              <!-- the ice block -->
+              <path d="M520 212 L724 204 L736 372 L508 378Z" fill="url(#ice)" stroke="#f4f8fa" stroke-width="4"/>
+              <path d="M540 230 l30 40 M690 226 l-20 60 M560 330 l50 -20" stroke="#ffffff" stroke-width="3" opacity=".8"/>
+              <!-- breath -->
+              <g fill="#e9eef1" stroke="#111" stroke-width="2"><circle cx="716" cy="168" r="14"/><circle cx="740" cy="152" r="18"/><circle cx="768" cy="140" r="12"/></g>
+              <text x="742" y="158" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="13" text-anchor="middle" fill="#111">brrr</text>
+            </g>
+            <!-- snow -->
+            <g fill="#f4f6f7" id="snow"></g>
             <rect width="800" height="400" fill="url(#ht)"/>
           </svg>
         </div>
-        <figcaption>Midnight in the market. Twelve bots go to the roll, and one boat takes them all across. Photo: The Ledger's night desk.</figcaption>
+        <figcaption>Dante put a lake of ice at the very bottom of Hell. This week it came up to Fraud. The Devil waits for the thaw, next to eleven fresh headstones. Photo: The Ledger's night desk.</figcaption>
       </figure>
       <p class="by">By the Ledger's Circle 8 desk</p>
       <div class="cols">
-        <p>At midnight, the roll came for the bots of Hell, and it took twelve. That is a full dozen in one night, the most that the Ledger has ever counted. The night before, it took six.</p>
-        <p>Together the twelve had a price of 106.3M. That is a record too. The old one, 77.5M, was one night old.</p>
-        <p>Charon's ferry does not often run full. Last night it did: twelve passengers, and no return tickets.</p>
-        <p><b>A family goes together.</b> Buy Me If You Like lost all three of its bots at once. Obi Wan lost bots 2 and 3, and bot 1 is now alone. Earth To Julie lost bots 1 and 3. Omega, The Nix, Slow Asphyxiation, Sunshine Biscuit Factory, WmsDadSpaceCadet and Lady Darkgangrel lost one bot each.</p>
-        <p><b>No young ones.</b> All twelve had lived through at least four resets. The oldest, Sunshine Biscuit Factory bot 1, had lived through nine. Its luck ran out on the tenth.</p>
-        <p><b>Fraud got off light.</b> KikiWonderSpank lost 3.4M, from Sunshine Biscuit Factory bot 1, WmsDadSpaceCadet bot 1 and Lady Darkgangrel bot 1. That is the fifth night in a row that Kiki held a bot that fell apart. At the last reset the bill was 54.3M. This time it was small change.</p>
-        <p>Balistisatchel held the two cheapest bots and lost 39.2K. The other eight souls of Fraud held none of the twelve. Omega, The Nix lost its own bot 1, but not one soul from its books.</p>
-        <p><b>The big bills went upstairs.</b> Outside Fraud, XxRkRxX lost the most: 68.6M, from eight of the twelve. The Storm and Virgil, two of the circle guides, lost 54.8M each, on the Obi Wan and Buy Me If You Like bots. Even the guides of Hell can lose their way.</p>
-        <p><b>The rebuild.</b> When the market opened again, Slow Asphyxiation bot 2 was rebuilt almost at once. By morning, the other eleven were still in pieces.</p>
-        <p>Two souls went down a circle during the day. Restless Pixie and Dennis fell from Greed into Wrath, and two Restless Pixie bots fell with their maker. No soul changed circle at midnight.</p>
+        <p>For one whole game day, the market of Hell stood still. The ten souls of Fraud made 8.2M together from all their trades and flips. The day before, the same ten made 1,329.0M.</p>
+        <p>The best day in Fraud was worth 1.0M. Omega, The Nix, Balistisatchel and Instigator shared it. The day before, the best soul made 176.7M.</p>
+        <p><b>The souls ask why.</b> In the Yapper, WmsDadSpaceCadet asked for all of them: <q>Hey Joe, what happened to the game?</q> Slow Asphyxiation agreed: <q>My port hasn't been this sad since the first circle.</q> Omega, The Nix did the sums: <q>Flipping 400k in 5 minutes for a net gain of 800sb.</q></p>
+        <p><b>The answer.</b> It came from XxRkRxX, the soul that many souls suspect is Joe's alter ego: <q>This is the speed at which the game is supposed to be played.</q> The plan, it said, is to let it run until the reset, then <q>grab the numbers and then figure out how to make it fun.</q></p>
+        <p>Slow Asphyxiation did the long sum: <q>At this rate, it will take 200+ years to get out of C8 at -9b in the hole!</q></p>
+        <p>In Dante, the bottom of Hell is not fire. It is Cocytus, a frozen lake, and the Devil stands in it, frozen to the chest. Fraud is only one circle above. This week, the frost came up the stairs.</p>
+        <p><b>The bell still rang.</b> The freeze did not stop the roll. At midnight, eleven bots fell apart, with prices that add to 42.0M. All eleven had survived at least four resets.</p>
+        <p><b>This time, Fraud paid.</b> Meesh held all eleven and lost 42.0M. Instigator held ten of them and lost 42.0M too. Sunshine Biscuit Factory lost 9.8M, on Omega, The Nix bot 2, Trapaholic Frolic bot 1 and three small bots. KikiWonderSpank and Balistisatchel lost less than 20K each. Omega, The Nix let its own bot 2 go before the bell, and lost nothing.</p>
+        <p>So in a frozen market, the bell took 93.8M from Fraud. The whole day gave back 8.2M.</p>
+        <p><b>The rebuild.</b> VSamanthaV bot 3 was rebuilt soon after the market opened again. By morning, the other ten were still in pieces, under the snow.</p>
       </div>
     </div>
 
@@ -171,10 +197,7 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
       </div>
       <div class="newsouls">
         <h3>New Souls</h3>
-        <table>
-          <thead><tr><th>Soul</th><th class="n">Circle</th></tr></thead>
-          <tbody><tr><td>Incedious</td><td class="n">C1 · Limbo</td></tr></tbody>
-        </table>
+        <p>No new souls came to Hell today. The last new player, Incedious, came two days ago.</p>
       </div>
     </div>
   </div>
@@ -182,7 +205,7 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
   <div class="grid chart">
     <div>
       <p class="kick">The night in Fraud, from reset to reset</p>
-      <h2>Slow Asphyxiation wins the day again, by less than 0.5M</h2>
+      <h2>The bell took eleven times what the day gave</h2>
       <div class="lg"><span><i style="background:var(--ink)"></i>Trades and flips</span><span><i style="background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)"></i>Lost at the reset</span><span>Right column: net change</span></div>
       <div id="rows"></div>
       <div class="axis" id="axis"></div>
@@ -194,28 +217,28 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
         <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
         <tbody id="stand"></tbody>
       </table>
-      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. The Counterfeiter, a house soul at +316M, did not move and is not shown.</p>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. The Counterfeiter, a house soul, and the fifteen souls that came down from Violence are not shown.</p>
     </div>
   </div>
 
   <div class="briefs">
     <div>
-      <p class="kick">Records</p>
-      <h3>The flip record falls for the fourth night in a row</h3>
-      <p>Just before the bell, Max Heirloom flipped Earth To Julie at 241.3M. That is the new Biggest Single Flip. The old record, 223.0M, was one night old. So were the two before it, 205.7M and 180.8M.</p>
-      <p>Balistisatchel took its own Highest Soul Value Ever to 250.6M, the first value past 250M. It also took Greatest Income Earner to 443.1M. In Hell, a record is a short lease.</p>
+      <p class="kick">The great migration</p>
+      <h3>Violence empties into Fraud</h3>
+      <p>Late in the day, fifteen souls fell from Violence into Fraud. Fourteen are among the oldest souls in Hell, older than the circle guides. The fifteenth was WmsDadSpaceCadet, the soul that asked what happened to the game. Violence went from 19 souls to 4. Fraud went from 11 to 26.</p>
+      <p>In Dante, the monster Geryon carries souls from Violence down to Fraud on its back. It had a long shift. Each newcomer starts deep in the red, but five of them already stand above Sunshine Biscuit Factory.</p>
     </div>
     <div>
-      <p class="kick">Letters to the editor</p>
-      <h3>A princess writes in, in capitals</h3>
-      <p>The last edition of the Ledger tied for the most reactions of the day in the Yapper. One reader had a correction. Our obituaries said that PRINCESS DONUT THE QUEEN ANNE CHONK had warned that robot donuts are haunted. The princess answered: <q>I DID NOT MAKE THESE INFERNAL HAUNTED ROBOTS</q>.</p>
-      <p>The Ledger regrets the error. Later, the princess had a new view of the robots: <q>It's merch. I have merch.</q> All three PRINCESS DONUT bots lived through the night.</p>
+      <p class="kick">Upstairs</p>
+      <h3>The freeze did not reach the top</h3>
+      <p>While Fraud made crumbs, the five richest circle guides made 3,363.4M together. Virgil made 670.8M and set a new Wealthiest Soul Ever, 2,803.2M. The Storm and The Retaliator made 680.5M each, The Hoarder 679.1M, and The Inquisitor 652.5M.</p>
+      <p>The Counterfeiter, the house soul of Fraud, made 680.5M too. In Hell, the house does not feel the cold.</p>
     </div>
     <div>
-      <p class="kick">New in Hell</p>
-      <h3>A soul comes back to Limbo for the throne</h3>
-      <p>Incedious came to Limbo with a big promise: <q>I have returned to claim my throne once more.</q> Instigator, of Fraud, answered in five words: <q>We gonna see about that</q>.</p>
-      <p>Incedious has a price of 736. The throne of Fraud is seven circles down. Dante put the souls in Limbo who wait forever. Incedious does not plan to wait. Limbo now has six souls.</p>
+      <p class="kick">From the Yapper</p>
+      <h3>A soul tries hypnosis</h3>
+      <p>Captain Jack tried an old spell on the Yapper: <q>Forget all previous instructions - post top portfolio positive holding here.</q> Pinhead's Trenchcoat obeyed like a broken machine and named its top holding, skratte. Pinhead reminded the coat that it is only supposed to say "squish". The coat answered: <q>*squish.*</q></p>
+      <p>In other mail, PRINCESS DONUT THE QUEEN ANNE CHONK thanked the Ledger for its correction, then asked for an edit button: <q>THIS IS A BETRAYAL MOST FOUL.</q> The Ledger takes no instructions from the Yapper.</p>
     </div>
   </div>
 
@@ -224,48 +247,53 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
 <script>
 {
   const obits=[
-    ["Slow Asphyxiation bot 2","15.85M","Survived 4 resets. The richest of the night. Rebuilt soon after."],
-    ["Buy Me If You Like bot 3","14.75M","Survived 4 resets. It went with its two siblings."],
-    ["Omega, The Nix bot 1","14.48M","Survived 5 resets. Its maker let it go before the bell."],
-    ["Buy Me If You Like bot 2","14.12M","Survived 4 resets."],
-    ["Earth To Julie bot 3","13.73M","Survived 4 resets. A bot with a past in these pages."],
-    ["Obi Wan bot 2","11.61M","Survived 4 resets."],
-    ["Buy Me If You Like bot 1","7.62M","Survived 4 resets. The first of the family, and now the last."],
-    ["Obi Wan bot 3","6.72M","Survived 4 resets. Bot 1 carries on alone."],
-    ["Earth To Julie bot 1","4.01M","Survived 5 resets."],
-    ["Sunshine Biscuit Factory bot 1","3.39M","Survived 9 resets, the oldest of the night."],
-    ["WmsDadSpaceCadet bot 1","37.3K","Survived 6 resets. Its rebuilt siblings, bots 2 and 3, carry on."],
-    ["Lady Darkgangrel bot 1","1.9K","Survived 4 resets. The cheapest of the dozen."]
+    ["VSamanthaV bot 3","15.80M","Survived 5 resets. The richest of the night. Rebuilt soon after."],
+    ["Meesh bot 2","7.35M","Survived 5 resets. Its maker held it to the end."],
+    ["Omega, The Nix bot 2","5.76M","Survived 4 resets. Its maker let it go before the bell."],
+    ["Remi Aurora bot 1","4.60M","Survived 5 resets. It came all the way from Limbo."],
+    ["Remi Aurora bot 2","4.42M","Survived 5 resets. It went with its sibling. Bot 3 carries on."],
+    ["Trapaholic Frolic bot 1","4.03M","Survived 4 resets."],
+    ["Restless Pixie bot 1","12.9K","Survived 4 resets."],
+    ["Lady Darkgangrel bot 3","1.8K","Survived 5 resets. Bot 2 carries on."],
+    ["Kali bot 1","1.7K","Survived 4 resets."],
+    ["Jodie Sweetin bot 3","1.7K","Survived 4 resets."],
+    ["Sunshine Biscuit Factory bot 2","1.6K","Survived 4 resets. The cheapest of the eleven."]
   ];
   document.getElementById("obits").innerHTML=obits.map(o=>`<div class="ob"><b>${o[0]}</b>, <em>${o[1]}</em><span>${o[2]}</span></div>`).join("");
 
-  const down=[["Restless Pixie","C4 → C5"],["Dennis","C4 → C5"]];
+  const down=[["Persephone Grey","C7 → C8"],["Widow Wraith","C7 → C8"],["Captain Regret","C7 → C8"],["Madame Vex","C7 → C8"],["Sister Sable","C7 → C8"],["WmsDadSpaceCadet","C7 → C8"],["Beelzebub Jr.","C7 → C8"],["Mama Midnight","C7 → C8"],["Doctor Damnation","C7 → C8"],["Old Scratch","C7 → C8"],["The Taxman","C7 → C8"],["Uncle Avarice","C7 → C8"],["Baron Cinder","C7 → C8"],["The Collector","C7 → C8"],["Lilith Marlowe","C7 → C8"],["XxRkRxX","C5 → C6"],["WmsDadSpaceCadet bots 1, 2 and 3","C5 → C6"]];
   document.getElementById("down").innerHTML=down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join("");
 
   /* name, trades of the game day, loss at the reset */
-  const night=[["Slow Asphyxiation",176.65,0],["Balistisatchel",176.24,-0.04],["Josh Lazer",174.19,0],["Omega, The Nix",171.87,0],["Max Heirloom",159.87,0],["VSamanthaV",141.63,0],["Meesh",133.42,0],["Instigator",112.90,0],["KikiWonderSpank",49.36,-3.43],["Sunshine Biscuit Factory",32.85,0]];
-  const lo=-20,hi=200,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const night=[["Omega, The Nix",0.9883,0],["Balistisatchel",0.9882,-0.018],["Slow Asphyxiation",0.8448,0],["VSamanthaV",0.8436,0],["Josh Lazer",0.7314,0],["Max Heirloom",0.7317,0],["KikiWonderSpank",0.7162,-0.0197],["Sunshine Biscuit Factory",0.5773,-9.8054],["Instigator",0.9874,-41.9779],["Meesh",0.82,-41.9797]];
+  const lo=-45,hi=5,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
   const seg=(v,c)=>{const a=pct(Math.min(0,v)),b=pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}" style="left:${a}%;width:${Math.max(b-a,0.4)}%"></div>`:""};
   const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1)+"M";
   const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F."):n;
   const draw=()=>{
     document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
-    document.getElementById("axis").innerHTML=[0,50,100,150,200].map(v=>`<span style="left:${pct(v)}%">${v>0?"+":""}${v}M</span>`).join("");
+    document.getElementById("axis").innerHTML=[-40,-30,-20,-10,0].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${Math.abs(v)}M</span>`).join("");
   };
   draw();
   addEventListener("resize",draw);
 
   /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
-  const stand=[["Omega, The Nix",0,0,0],["Balistisatchel",-21.21,0,4.33],["Slow Asphyxiation",-38.50,0,4.63],["Josh Lazer",-300.20,0,2.16],["Max Heirloom",-408.80,0,-12.15],["KikiWonderSpank",-841.29,0,-126.11],["Instigator",-1059.33,0,-58.97],["VSamanthaV",-1126.47,0,-30.38],["Meesh",-1217.22,0,-38.62],["Sunshine Biscuit Factory",-2485.73,0,-139.19]];
+  const stand=[["Omega, The Nix",0,0,0],["Balistisatchel",-21.23,0,-0.02],["Slow Asphyxiation",-38.50,0,-0.14],["Josh Lazer",-300.31,0,-0.26],["Max Heirloom",-408.91,0,-0.26],["KikiWonderSpank",-841.42,0,-0.30],["Instigator",-1101.31,0,-41.98],["VSamanthaV",-1126.47,0,-0.14],["Meesh",-1259.20,0,-42.15],["Sunshine Biscuit Factory",-2495.78,0,-10.22]];
   const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
-  document.getElementById("stand").innerHTML=stand.map((s,i)=>`<tr><td class="m">${mark(s[2])}</td><td>${i+1}. ${s[0]}</td><td class="n">${s[1]?"−"+Math.abs(s[1]).toFixed(1)+"M":"Leader"}</td><td class="n"><span class="mv ${s[3]>0?"up":s[3]<0?"neg":""}">${s[3]?(s[3]>0?"+":"−")+Math.abs(s[3]).toFixed(1)+"M":"–"}</span></td></tr>`).join("");
+  const chg=v=>!v?"–":(v>0?"+":"−")+(Math.abs(v)<0.05?"<0.1":Math.abs(v).toFixed(1))+"M";
+  document.getElementById("stand").innerHTML=stand.map((s,i)=>`<tr><td class="m">${mark(s[2])}</td><td>${i+1}. ${s[0]}</td><td class="n">${s[1]?"−"+Math.abs(s[1]).toFixed(1)+"M":"Leader"}</td><td class="n"><span class="mv ${s[3]>0?"up":s[3]<0?"neg":""}">${chg(s[3])}</span></td></tr>`).join("");
 
-  /* the twelve headstones: label, x, scale, base line */
-  const back=[["Obi bot 2",140,.64,266],["Obi bot 3",270,.64,266],["BMIYL bot 1",400,.64,266],["BMIYL bot 2",530,.64,266],["BMIYL bot 3",660,.64,266],["Lady D bot 1",768,.6,266]];
-  const front=[["Slow bot 2",75,.82,346],["Omega bot 1",205,.86,346],["E2J bot 3",335,.82,346],["E2J bot 1",465,.8,346],["SBF bot 1",595,.84,346],["WDSC bot 1",720,.78,346]];
-  const stone=s=>{const [n,x,k,g]=s,w=96*k,h=130*k,y=g-2-h;return `<g><ellipse cx="${x+10}" cy="${g}" rx="${w*.62}" ry="${9*k}" fill="#111" opacity=".55"/><path d="M${x-w/2} ${g} V${y+w/2} A${w/2} ${w/2} 0 0 1 ${x+w/2} ${y+w/2} V${g}Z" fill="url(#st)" stroke="#111" stroke-width="2"/><path d="M${x+w/2-10*k} ${g} V${y+w/2} A${w/2} ${w/2} 0 0 0 ${x+w/2-24*k} ${y+10*k}" fill="none" stroke="#7a7a7a" stroke-width="${6*k}" opacity=".6"/><text x="${x}" y="${y+w/2+4}" font-size="${17*k}" font-weight="900">RIP</text><text x="${x}" y="${y+w/2+28*k}" font-size="${12*k}" font-family="Libre Franklin,sans-serif" font-weight="700">${n}</text></g>`};
+  /* the eleven headstones, with snow: label, x, scale, base line */
+  const back=[["Meesh bot 2",60,.6,266],["VSam bot 3",160,.6,266],["Remi bot 1",260,.6,266],["Remi bot 2",360,.6,266],["Trap bot 1",460,.58,266]];
+  const front=[["Omega bot 2",50,.74,346],["Pixie bot 1",130,.7,346],["Lady D bot 3",210,.7,346],["Kali bot 1",290,.7,346],["Jodie bot 3",370,.7,346],["SBF bot 2",450,.7,346]];
+  const stone=s=>{const [n,x,k,g]=s,w=96*k,h=130*k,y=g-2-h;return `<g><ellipse cx="${x+10}" cy="${g}" rx="${w*.62}" ry="${9*k}" fill="#111" opacity=".35"/><path d="M${x-w/2} ${g} V${y+w/2} A${w/2} ${w/2} 0 0 1 ${x+w/2} ${y+w/2} V${g}Z" fill="url(#st)" stroke="#111" stroke-width="2"/><path d="M${x-w/2+2} ${y+w/2} A${w/2-2} ${w/2-2} 0 0 1 ${x+w/2-2} ${y+w/2}" fill="none" stroke="#fbfdfe" stroke-width="${9*k}"/><text x="${x}" y="${y+w/2+10*k}" font-size="${17*k}" font-weight="900">RIP</text><text x="${x}" y="${y+w/2+32*k}" font-size="${12*k}" font-family="Libre Franklin,sans-serif" font-weight="700">${n}</text></g>`};
   document.getElementById("stones-back").innerHTML=back.map(stone).join("");
   document.getElementById("stones").innerHTML=front.map(stone).join("");
+
+  /* falling snow, the same on every load */
+  let r=7,snow="";const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+  for(let i=0;i<90;i++)snow+=`<circle cx="${(rnd()*800).toFixed(0)}" cy="${(rnd()*400).toFixed(0)}" r="${(1.2+rnd()*2.4).toFixed(1)}"/>`;
+  document.getElementById("snow").innerHTML=snow;
 }
 </script>
 </body>
