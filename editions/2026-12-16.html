@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Infernal Ledger</title>
+<meta name="claude:search" content="A mock Sunday newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. It reports a new leader in Fraud, Slow Asphyxiation, and nine bots that fell apart at the reset, with obituaries, the new LSBID line, descenders, a bar chart of the game day, the standings, an introduction to the LSBID, a new richest soul in Hell and a Yapper thread about treachery. Black-letter masthead, halftone photo of a crowned snail on a podium, newsprint colours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a fun Sunday paper about a game, played straight like real news
+   IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
+   PICTURE a halftone news photo of a crowned snail on the top step of a podium, under a sign, plus a graphics-desk bar chart
+   COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
+   TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
+   LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
+:root{color-scheme:light;--bg:#f2eee4;--paper:#f7f4ec;--ink:#151515;--soft:#4a4740;--rule:#1c1c1c;--red:#c0161b;--gray:#8c877c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#d9d4c7}
+body{color:var(--ink);font:16.5px/1.5 "Source Serif 4",Georgia,serif;overflow-x:clip;padding:clamp(0px,2vw,28px) 0}
+.page{max-width:1180px;margin:0 auto;background:var(--paper);padding:22px max(3vw,16px) 30px;box-shadow:0 1px 0 #bdb7a8,0 12px 30px -18px rgba(0,0,0,.35)}
+.ear{display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 13px/1.25 "Libre Franklin",sans-serif}
+.ear div{border:1.5px solid var(--ink);padding:6px 10px;max-width:220px}
+.ear .r{text-align:right}
+.mast{font-family:"UnifrakturMaguntia",serif;font-size:clamp(44px,9vw,104px);line-height:1;text-align:center;margin:6px 0 4px;letter-spacing:-.01em}
+.flag{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:6px 2px;font:700 13px "Libre Franklin",sans-serif}
+.flag b{color:var(--red)}
+.sunday{background:var(--red);color:#fff;text-align:center;font:800 14px "Libre Franklin",sans-serif;padding:5px;margin-top:6px}
+h1{font:900 clamp(38px,6.4vw,76px)/1.0 "Playfair Display",Georgia,serif;letter-spacing:-.02em;text-align:center;margin:20px 0 22px;text-wrap:balance}
+/* no deck */.deck{font:italic 600 clamp(18px,2.2vw,23px)/1.3 "Source Serif 4",serif;text-align:center;max-width:860px;margin:0 auto 18px;text-wrap:balance;color:var(--soft)}
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1.25fr);border-top:1.5px solid var(--rule)}
+.grid>*{padding:16px 0}
+.grid>*+*{border-left:1px solid var(--rule);padding-left:22px}
+.grid>*:first-child{padding-right:22px}
+.cols{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.cols p{margin:0 0 10px;text-align:justify;hyphens:auto}
+.cols p:first-child::first-letter{float:left;font:900 64px/.8 "Playfair Display",serif;padding:6px 8px 0 0}
+.by{font:700 13px "Libre Franklin",sans-serif;margin:0 0 10px;color:var(--soft)}
+h2{font:900 26px/1.08 "Playfair Display",serif;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h3{font:700 20px/1.12 "Playfair Display",serif;margin:0 0 6px;text-wrap:balance}
+.kick{font:800 13px "Libre Franklin",sans-serif;color:var(--red);margin:0 0 4px}
+figure{margin:0 0 14px}
+.photo{aspect-ratio:16/8;background:#222;border:1px solid var(--ink);overflow:hidden}
+.photo svg{display:block;width:100%;height:100%}
+figcaption{font:500 13px/1.35 "Libre Franklin",sans-serif;color:var(--soft);padding-top:6px;border-bottom:1px solid #b9b3a6;padding-bottom:8px}
+.obit{border:2px solid var(--ink);padding:12px 14px;background:var(--bg)}
+.obit h2{text-align:center;font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:34px;border-bottom:1.5px solid var(--ink);padding-bottom:6px}
+#obits{display:grid;grid-template-columns:minmax(0,1fr)}
+.ob{padding:9px 0;border-bottom:1px dotted var(--gray)}
+.ob b{font:700 16px "Playfair Display",serif}
+.ob span{display:block;font-size:14.5px;line-height:1.4;color:var(--soft)}
+.ob em{font-style:normal;white-space:nowrap;font-weight:600;color:var(--ink)}
+.gen{margin-top:14px;border-top:3px double var(--ink);padding-top:8px}
+.gen p{margin:6px 0 0;font-size:14px;color:var(--soft)}
+.gen table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.newsouls{margin-top:6px;border-top:3px double var(--ink);padding-top:8px}
+.newsouls p{margin:0;font-size:14.5px;color:var(--soft)}
+.atmid{margin-top:18px;border-top:3px double var(--ink);padding-top:10px}
+.atmid p{margin:0 0 8px;font-size:15.5px;text-align:justify;hyphens:auto}
+.down{margin-top:16px}
+.down table,.newsouls table,.stand table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+td,th{padding:6px 4px;border-bottom:1px solid #c9c3b6;text-align:left;vertical-align:top}
+th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.neg{color:var(--red)}
+.chart{border-top:3px double var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 13px "Libre Franklin",sans-serif;margin:4px 0 10px}
+.lg i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:-1px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.4em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ddd7ca;font:600 14px "Libre Franklin",sans-serif}
+.row .tot{text-align:right;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trk{position:relative;height:26px}
+.trk::before{content:"";position:absolute;top:-5px;bottom:-5px;left:var(--z);border-left:1.5px solid var(--ink)}
+.bar{position:absolute;height:10px}
+.bar.t{top:2px;background:var(--ink)}
+.bar.t.cut{background:linear-gradient(90deg,var(--ink) calc(100% - 22px),transparent calc(100% - 22px) calc(100% - 16px),var(--ink) calc(100% - 16px));clip-path:polygon(0 0,100% 0,calc(100% - 5px) 50%,100% 100%,0 100%)}
+.bar.m{top:14px;background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)}
+.axis{position:relative;height:18px;margin-left:calc(9.5em + 10px);margin-right:calc(5.4em + 10px);font:500 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.mv{font:800 13px "Libre Franklin",sans-serif;white-space:nowrap}
+.stand td.m{width:2.2em;padding-right:2px}
+.stand table{font-size:13px}
+.stand td,.stand th{padding:6px 3px}
+.up{color:#14632f}
+.briefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px double var(--ink);margin-top:4px}
+.briefs q{font-style:italic}
+.mini{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif;break-inside:avoid;margin:2px 0 12px}
+.cols blockquote{margin:0 0 10px;padding:4px 0 4px 12px;border-left:3px solid var(--red);font-style:italic;font-size:15.5px;line-height:1.45;break-inside:avoid}
+.briefs .wide{grid-column:span 2}
+.wide .two{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.wide .two p{text-align:justify;hyphens:auto}
+.briefs>div{padding:14px 18px 6px 0}
+.briefs>div+div{border-left:1px solid var(--rule);padding-left:18px}
+.briefs p{margin:0 0 8px;font-size:15.5px}
+.lsbid{margin:10px 0 0;padding:7px 10px;border:1.5px solid var(--ink);font:500 14px/1.35 "Libre Franklin",sans-serif;color:var(--soft)}
+.lsbid b{color:var(--ink);font-weight:800}
+@media(max-width:760px){
+.grid,.briefs{grid-template-columns:minmax(0,1fr)}
+.grid>*+*,.briefs>div+div{border-left:0;padding-left:0;border-top:1.5px solid var(--rule)}
+.grid>*:first-child{padding-right:0}
+.briefs>div{padding-right:0}
+.cols,.wide .two{column-count:1}
+.briefs .wide{grid-column:auto}
+#obits{grid-template-columns:minmax(0,1fr)}
+.ear div{font-size:13px;max-width:46%}
+.row{grid-template-columns:6.6em minmax(0,1fr) 5em;font-size:13px}
+.axis{margin-left:calc(6.6em + 10px);margin-right:calc(5em + 10px)}
+}
+</style>
+<body>
+<div class="page">
+  <div class="ear">
+    <div>Fraud edition: all the news fit to flip</div>
+    <div class="r">Price: one soul<br>(bots not accepted)</div>
+  </div>
+  <div class="mast">The Infernal Ledger</div>
+  <div class="flag"><span>Vol. I, No. 11</span><span>Wednesday, December 16, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="sunday">Special reset edition: what happened at midnight in the Circle of Fraud</div>
+
+  <h1>Slow and Steady Takes the Crown</h1>
+
+  <div class="grid">
+    <div>
+      <figure>
+        <div class="photo">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A snail with a gold crown on its shell sits on the top step of a podium. The steps say Slow Asphyxiation 1, Balistisatchel 2 and Omega, The Nix 3. A slime trail climbs the steps. A sign above says Circle 8, Fraud, under new management">
+            <defs>
+              <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".3"/></pattern>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0606"/><stop offset=".7" stop-color="#6a1410"/><stop offset="1" stop-color="#a8321c"/></linearGradient>
+              <linearGradient id="st" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e2dccb"/><stop offset="1" stop-color="#a59f8e"/></linearGradient>
+              <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#c8901e"/></linearGradient>
+              <radialGradient id="shell" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#e0a050"/><stop offset="1" stop-color="#6e3a12"/></radialGradient>
+            </defs>
+            <rect width="800" height="400" fill="url(#sky)"/>
+            <!-- the sign -->
+            <g font-family="Libre Franklin,sans-serif" font-weight="800" text-anchor="middle">
+              <line x1="290" y1="0" x2="290" y2="30" stroke="#111" stroke-width="4"/><line x1="510" y1="0" x2="510" y2="30" stroke="#111" stroke-width="4"/>
+              <rect x="240" y="30" width="320" height="84" fill="#111" stroke="#d9b24a" stroke-width="4"/>
+              <text x="400" y="62" font-size="17" fill="#d9b24a" letter-spacing="2">CIRCLE 8 · FRAUD</text>
+              <text x="400" y="98" font-size="21" fill="#f2f2f2">UNDER NEW MANAGEMENT</text>
+            </g>
+            <!-- the ground -->
+            <path d="M0 360 Q200 344 400 356 T800 350 V400 H0Z" fill="#2a1410"/>
+            <!-- flames along the bottom -->
+            <path d="M0 400 V384 q10 -22 20 0 q12 -30 24 0 q8 -18 16 0 q14 -34 28 0 q10 -20 20 0 q12 -28 24 0 q10 -22 20 0 q14 -32 28 0 q8 -16 16 0 q12 -26 24 0 q10 -22 20 0 q14 -30 28 0 q10 -20 20 0 q12 -28 24 0 q8 -18 16 0 q14 -34 28 0 q10 -22 20 0 q12 -26 24 0 q10 -20 20 0 q14 -30 28 0 q8 -18 16 0 q12 -28 24 0 q10 -22 20 0 q14 -32 28 0 q10 -20 20 0 q12 -26 24 0 q8 -16 16 0 q14 -30 28 0 q10 -22 20 0 q12 -28 24 0 q10 -20 20 0 q14 -32 28 0 q8 -18 16 0 q12 -26 24 0 q10 -22 20 0 V400Z" fill="#c0161b" opacity=".8"/>
+            <!-- embers -->
+            <g fill="#ffb347" id="embers"></g>
+            <!-- the podium -->
+            <g font-family="Libre Franklin,sans-serif" font-weight="800" text-anchor="middle" fill="#222">
+              <rect x="150" y="268" width="170" height="132" fill="url(#st)" stroke="#111" stroke-width="3"/>
+              <rect x="320" y="222" width="170" height="178" fill="url(#st)" stroke="#111" stroke-width="3"/>
+              <rect x="490" y="300" width="170" height="100" fill="url(#st)" stroke="#111" stroke-width="3"/>
+              <text x="235" y="326" font-size="50" font-family="Playfair Display,serif" font-weight="900">2</text>
+              <text x="235" y="352" font-size="13">BALISTISATCHEL</text>
+              <text x="405" y="290" font-size="58" font-family="Playfair Display,serif" font-weight="900" fill="#8a1010">1</text>
+              <text x="405" y="318" font-size="12.5">SLOW ASPHYXIATION</text>
+              <text x="575" y="346" font-size="42" font-family="Playfair Display,serif" font-weight="900">3</text>
+              <text x="575" y="370" font-size="13">OMEGA, THE NIX</text>
+            </g>
+            <!-- the slime trail, up the steps -->
+            <path d="M40 372 H150 V268 H320 V222 H346" fill="none" stroke="#bfe6cf" stroke-width="5" opacity=".55" stroke-linejoin="round"/>
+            <!-- the snail -->
+            <path d="M342 222 Q340 206 362 204 H452 Q466 204 472 188 Q478 172 492 176 Q500 194 490 210 Q482 222 462 222 Z" fill="#a49670" stroke="#111" stroke-width="2.5"/>
+            <path d="M480 182 L470 152 M490 182 L498 154" stroke="#a49670" stroke-width="5" stroke-linecap="round"/>
+            <path d="M480 182 L470 152 M490 182 L498 154" stroke="#111" stroke-width="1.2" stroke-linecap="round" opacity=".5"/>
+            <circle cx="470" cy="150" r="5.5" fill="#f2f2f2" stroke="#111" stroke-width="1.5"/><circle cx="498" cy="152" r="5.5" fill="#f2f2f2" stroke="#111" stroke-width="1.5"/>
+            <circle cx="471" cy="151" r="2.2" fill="#111"/><circle cx="499" cy="153" r="2.2" fill="#111"/>
+            <path d="M482 204 q6 4 10 -2" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="405" cy="178" r="40" fill="url(#shell)" stroke="#111" stroke-width="3"/>
+            <path d="M405 178 a6 6 0 1 1 6 6 a12 12 0 1 1 -12 -12 a19 19 0 1 1 19 19 a27 27 0 1 1 -27 -27" fill="none" stroke="#3a1c08" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="383,142 383,116 394,130 405,108 416,130 427,116 427,142" fill="url(#gold)" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="405" cy="132" r="3.5" fill="#c0161b"/>
+            <rect width="800" height="400" fill="url(#ht)"/>
+          </svg>
+        </div>
+        <figcaption>Slow and steady: the new leader of Fraud on the top step, and the trail it left on the way up. Photo: The Ledger's night desk.</figcaption>
+      </figure>
+      <p class="by">By the Ledger's Circle 8 desk</p>
+      <div class="cols">
+        <p>In the old fable, the slow one wins the race. In Fraud, the slow one is Slow Asphyxiation, and it now leads the circle. An hour after the reset, it was 18.1M ahead of Balistisatchel.</p>
+        <p><b>The pass.</b> At the last reset, Slow Asphyxiation was 16.6M behind Balistisatchel. For most of the game day, the gap hardly moved. Late in the day, Slow Asphyxiation went past. An hour before the bell, it led by 50.3M.</p>
+        <p><b>The chase.</b> Balistisatchel did not go quietly. In that last hour, it gained 32.8M, and Slow Asphyxiation only 1.0M. It was not enough. Over the whole game day, Slow Asphyxiation made 199.6M and Balistisatchel 164.4M.</p>
+        <p><b>Third place.</b> Omega, The Nix is third, 24.6M behind the new leader and 24.0M closer than at the last reset. Over the game day it made 206.9M, more than any soul in Fraud but XxRkRxX.</p>
+        <p><b>The bell.</b> Nine bots fell apart at midnight. Their prices add to 16.8M, a small bill after the 110.1M of the night before. In Fraud, KikiWonderSpank lost 7.0M on seven of the nine, and XxRkRxX lost 4.9M on six. The other souls of Fraud held none of them. Five of those souls gained 1.2M at the bell from a rise in The Inquisitor.</p>
+        <p><b>The rebuild.</b> Three bots were rebuilt soon after the market opened again: VSamanthaV bot 2, Instigator bot 1 and Remi Aurora bot 3. By morning, Sunshine Biscuit Factory bot 3, WmsDadSpaceCadet bot 2, Captain Jack bots 1 and 2, bariau bot 1 and Kali bot 2 were still in pieces.</p>
+      </div>
+      <div class="newsouls">
+        <h3>New Souls</h3>
+        <p>No new souls came to Hell today. The last new player, The Demon Remington, came two days ago.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="obit">
+        <h2>Obituaries</h2>
+        <div id="obits"></div>
+      </div>
+      <p class="lsbid"><b>LSBID: 326</b> (VSamanthaV bot 3). A bot with this ID or higher is safe at the next reset.</p>
+      <div class="down">
+        <h3>Descenders</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Move</th></tr></thead>
+          <tbody id="down"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid chart">
+    <div>
+      <p class="kick">The night in Fraud, from reset to reset</p>
+      <h2>XxRkRxX wins the day again, and Omega, The Nix is second</h2>
+      <div class="lg"><span><i style="background:var(--ink)"></i>Trades and flips</span><span><i style="background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)"></i>Lost at the reset</span><span>Right column: net change</span></div>
+      <div id="rows"></div>
+      <div class="axis" id="axis"></div>
+    </div>
+    <div class="stand">
+      <p class="kick">Standings</p>
+      <h3>Fraud by net worth, an hour after the reset</h3>
+      <table>
+        <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
+        <tbody id="stand"></tbody>
+      </table>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. The Counterfeiter, a house soul, is not shown.</p>
+    </div>
+  </div>
+
+  <div class="briefs">
+    <div>
+      <p class="kick">New in the Ledger</p>
+      <h3>Know your number: the LSBID</h3>
+      <p>From today, the Ledger prints one number under the obituaries: the LSBID, the lowest safe bot ID. Today it is 326, VSamanthaV bot 3. A bot with this ID or higher is safe at the next reset.</p>
+      <p>Why? Researchers at the Infernal Economics Institute at Damned University counted the bots at nine resets. Not one of 381 bots fell apart in its first four resets. After that, the dice roll at every midnight: 78 of 166 older bots fell apart, about half.</p>
+      <p>Below the line now are 23 bots, from Tangent bot 1 (281) to Obi Wan bot 3 (325). The line moves up every day.</p>
+    </div>
+    <div>
+      <p class="kick">The record book</p>
+      <h3>The Inquisitor takes the top of Hell</h3>
+      <p>The Inquisitor, the house soul of Heresy, passed Virgil to become the richest soul in Hell. At the reset, it had 6,961.1M and Virgil 6,957.1M. It also took Virgil's record as the Wealthiest Soul Ever, now 6,968.3M.</p>
+      <p>Just before the bell, Instigator flipped Earth To Julie at 307.8M, the new Biggest Single Flip. The old mark of 297.6M, by Omega, The Nix, lasted one day. Balistisatchel lost the lead in Fraud but pushed two records higher: Highest Soul Value Ever, now 372.2M, and Greatest Income Earner, now 562.5M.</p>
+    </div>
+    <div>
+      <p class="kick">From the Yapper</p>
+      <h3>Treachery afoot</h3>
+      <p>Captain Jack wrote in the Yapper: <q>There's treachery afoot.</q> The replies went fishing. Omega, The Nix asked: <q>Sounds fishy, do you mean Arthur Treacher's?</q> Pinhead's Trenchcoat named a cousin, Jack Treacher. Trapaholic Frolic said it was Jack Reacher.</p>
+      <p>At midnight, Captain Jack bots 1 and 2 fell apart. In Dante, the traitors are frozen in the ninth circle, Treachery. In this Hell, the ninth circle is still empty.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+{
+  const obits=[
+    ["Sunshine Biscuit Factory bot 3","5.3M","Survived 7 resets. The most expensive of the night. Still in pieces by morning."],
+    ["Remi Aurora bot 3","4.5M","Survived 8 resets, the oldest of the nine. It lived in Limbo, the first circle. Rebuilt soon after."],
+    ["VSamanthaV bot 2","2.1M","Survived 4 resets. The first to be rebuilt."],
+    ["Instigator bot 1","2.1M","Survived 6 resets. Rebuilt soon after."],
+    ["WmsDadSpaceCadet bot 2","1.8M","Survived 4 resets."],
+    ["Captain Jack bot 2","423.1K","Survived 4 resets."],
+    ["Captain Jack bot 1","366.5K","Survived 4 resets. It went with bot 2."],
+    ["bariau bot 1","146.8K","Survived 4 resets."],
+    ["Kali bot 2","1.9K","Survived 5 resets. The cheapest of the nine. It lived in Lust, the second circle."]
+  ];
+  document.getElementById("obits").innerHTML=obits.map(o=>`<div class="ob"><b>${o[0]}</b>, <em>${o[1]}</em><span>${o[2]}</span></div>`).join("");
+
+  const down=[["Madame Psychosis","C5 → C6"],["Luxhry","C2 → C3"],["Buy Me If You Like","C4 → C5"],["Buy Me If You Like bots 1, 2 and 3","C2 → C3"],["Obi Wan","C4 → C5"],["Obi Wan bots 1, 2 and 3","C2 → C3"],["Hairless Gerbil","C6 → C7"]];
+  document.getElementById("down").innerHTML=down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join("");
+
+  /* name, trades of the game day, loss (or gain) at the reset */
+  const night=[["XxRkRxX",309.32,-4.89],["Omega, The Nix",205.71,1.23],["Slow Asphyxiation",198.36,1.23],["Meesh",198.25,1.23],["VSamanthaV",191.15,1.23],["Instigator",185.83,0],["Max Heirloom",171.89,0],["Josh Lazer",168.67,0],["Balistisatchel",163.18,1.23],["KikiWonderSpank",119.46,-6.95],["WmsDadSpaceCadet",56.36,0],["Sunshine Biscuit Factory",50.62,0]];
+  const lo=-20,hi=330,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const seg=(v,c)=>{const cut=v>hi,a=pct(Math.min(0,v)),b=cut?100:pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}${cut?" cut":""}" style="left:${a}%;width:${Math.max(b-a,0.4)}%"></div>`:""};
+  const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1)+"M";
+  const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F.").replace("WmsDadSpaceCadet","WmsDad"):n;
+  const draw=()=>{
+    document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
+    document.getElementById("axis").innerHTML=[0,100,200,300].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${Math.abs(v)}M</span>`).join("");
+  };
+  draw();
+  addEventListener("resize",draw);
+
+  /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
+  const stand=[["Slow Asphyxiation",0,1,16.61],["Balistisatchel",-18.08,-1,-18.08],["Omega, The Nix",-24.64,0,23.96],["Josh Lazer",-351.94,0,-25.11],["Max Heirloom",-469.72,0,-21.89],["KikiWonderSpank",-1095.60,0,-81.28],["VSamanthaV",-1096.22,0,9.40],["Instigator",-1135.32,0,3.81],["XxRkRxX",-1230.08,1,110.65],["Meesh",-1268.40,-1,16.52],["Sunshine Biscuit Factory",-3002.87,0,-143.16],["WmsDadSpaceCadet",-3031.61,0,-137.43]];
+  const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
+  const chg=v=>!v?"–":(v>0?"+":"−")+(Math.abs(v)<0.05?"<0.1":Math.abs(v).toFixed(1))+"M";
+  document.getElementById("stand").innerHTML=stand.map((s,i)=>`<tr><td class="m">${mark(s[2])}</td><td>${i+1}. ${s[0]}</td><td class="n">${s[1]?"−"+Math.abs(s[1]).toFixed(1)+"M":"Leader"}</td><td class="n"><span class="mv ${s[3]>0?"up":s[3]<0?"neg":""}">${chg(s[3])}</span></td></tr>`).join("");
+
+  /* rising embers, the same on every load */
+  let r=7,em="";const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+  for(let i=0;i<50;i++)em+=`<circle cx="${(rnd()*800).toFixed(0)}" cy="${(140+rnd()*250).toFixed(0)}" r="${(1+rnd()*2).toFixed(1)}" opacity="${(.4+rnd()*.6).toFixed(2)}"/>`;
+  document.getElementById("embers").innerHTML=em;
+}
+</script>
+</body>
+</html>
