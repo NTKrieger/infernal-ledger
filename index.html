@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Infernal Ledger</title>
-<meta name="claude:search" content="A mock newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. The lead calls on every soul in Hell to post ideas for the game in the Yapper. With a list of ideas on the board, obituaries for five bots, the LSBID line, a bar chart of the game day, the standings, a near descent from Heresy, new records and a word on cookies. Black-letter masthead, halftone picture of a Devil recruiting poster and an ideas box, newsprint colours.">
+<meta name="claude:search" content="A mock newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. The Christmas edition leads with the new rules of Hell and the Season 1 to come. With a table of the rules, a day with no bots lost, the LSBID line, a bar chart of the game day, the standings, the arcade Hall of Fame and the race in Heresy. Black-letter masthead, halftone picture of The Devil in a Santa hat, newsprint colours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a fun Sunday paper about a game, played straight like real news
    IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
-   PICTURE a halftone news picture of a recruiting poster of The Devil and an ideas box with souls in line, plus a graphics-desk bar chart
+   PICTURE a halftone news picture of The Devil in a Santa hat with presents by a fireplace, plus a graphics-desk bar chart
    COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
    TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
    LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
@@ -69,15 +69,15 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
 .chart{border-top:3px double var(--ink)}
 .lg{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 13px "Libre Franklin",sans-serif;margin:4px 0 10px}
 .lg i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:-1px}
-.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.8em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ddd7ca;font:600 14px "Libre Franklin",sans-serif}
+.row{display:grid;grid-template-columns:10.6em minmax(0,1fr) 5.8em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ddd7ca;font:600 14px "Libre Franklin",sans-serif}
 .row .tot{text-align:right;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
 .trk{position:relative;height:26px}
 .trk::before{content:"";position:absolute;top:-5px;bottom:-5px;left:var(--z);border-left:1.5px solid var(--ink)}
 .bar{position:absolute;height:10px}
-.bar.t{top:2px;background:var(--ink)}
+.bar.t{top:7px;height:12px;background:var(--ink)}
 .bar.t.cut{background:linear-gradient(90deg,var(--ink) calc(100% - 22px),transparent calc(100% - 22px) calc(100% - 16px),var(--ink) calc(100% - 16px));clip-path:polygon(0 0,100% 0,calc(100% - 5px) 50%,100% 100%,0 100%)}
 .bar.m{top:14px;background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)}
-.axis{position:relative;height:18px;margin-left:calc(9.5em + 10px);margin-right:calc(5.8em + 10px);font:500 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.axis{position:relative;height:18px;margin-left:calc(10.6em + 10px);margin-right:calc(5.8em + 10px);font:500 13px "Libre Franklin",sans-serif;color:var(--soft)}
 .axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
 .mv{font:800 13px "Libre Franklin",sans-serif;white-space:nowrap}
 .stand td.m{width:2.2em;padding-right:2px}
@@ -115,6 +115,7 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
 .obit .note{margin:8px 0 0;font:500 12.5px/1.35 "Libre Franklin",sans-serif;color:var(--soft)}
 #obits .ob{padding:7px 0}
 @media(min-width:761px) and (max-width:1000px){.grid.top{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.stand table,.down table,.lb{font-size:12.5px}.stand td,.stand th,.down td,.down th{padding:5px 2px}.grid.chart{grid-template-columns:minmax(0,1.6fr) minmax(0,1.4fr)}}
+#rules td:first-child{white-space:nowrap;padding-right:10px}
 </style>
 <body>
 <div class="page">
@@ -123,88 +124,85 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
     <div class="r">Price: one soul<br>(bots not accepted)</div>
   </div>
   <div class="mast">The Infernal Ledger</div>
-  <div class="flag"><span>Vol. I, No. 19</span><span>Thursday, December 24, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
-  <div class="sunday">Special civic edition: a call to every soul in Hell</div>
+  <div class="flag"><span>Vol. I, No. 20</span><span>Friday, December 25, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="sunday">Christmas edition: everybody here is on the naughty list</div>
 
-  <h1>Your Hell Needs You</h1>
+  <h1>’Tis Almost Season One</h1>
 
   <div class="grid top">
     <div>
       <figure>
         <div class="photo">
-          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A recruiting poster on a brick wall: The Devil points at the reader above the words Your ideas, or else. Next to it, three souls with sheets of paper stand in line at a box marked Ideas">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Devil in a Santa hat stands by a fireplace and holds a list marked New Rules. Next to a bare black tree there are presents: one says 12 flips, and the largest says Season 1, do not open">
             <defs>
               <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".26"/></pattern>
-              <pattern id="brick" width="80" height="40" patternUnits="userSpaceOnUse"><rect width="80" height="40" fill="#6a6a6a"/><path d="M0 0 H80 M0 20 H80 M20 0 V20 M60 20 V40" stroke="#484848" stroke-width="3"/></pattern>
+              <pattern id="brick" width="60" height="30" patternUnits="userSpaceOnUse"><rect width="60" height="30" fill="#8a8a8a"/><path d="M0 0 H60 M0 15 H60 M15 0 V15 M45 15 V30" stroke="#555" stroke-width="3"/></pattern>
             </defs>
-            <rect width="800" height="400" fill="url(#brick)"/>
-            <rect y="350" width="800" height="50" fill="#333"/>
+            <rect width="800" height="400" fill="#a9a59b"/>
+            <rect y="346" width="800" height="54" fill="#3a3a3a"/>
             <g stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-              <rect x="70" y="18" width="286" height="346" fill="#f7f4ec"/>
-              <rect x="82" y="30" width="262" height="322" fill="none" stroke="#c0161b"/>
-              <path d="M112 272 Q116 206 176 198 H250 Q312 206 316 272Z" fill="#3a3a3a"/>
-              <path d="M190 198 L213 236 L236 198Z" fill="#fff"/><path d="M213 214 L203 226 L213 262 L223 226Z" fill="#c0161b"/>
-              <path d="M166 104 Q130 92 134 48 Q154 70 186 78 M260 104 Q296 92 292 48 Q272 70 240 78" fill="#eee"/>
-              <ellipse cx="213" cy="132" rx="55" ry="64" fill="#dedede"/>
-              <path d="M172 110 L202 122 M254 110 L224 122" stroke-width="7"/>
-              <circle cx="191" cy="133" r="5" fill="#111"/><circle cx="235" cy="133" r="5" fill="#111"/>
-              <path d="M213 134 L206 154 H219" fill="none"/>
-              <path d="M184 164 Q198 156 213 164 Q228 156 242 164" fill="none" stroke-width="6"/>
-              <path d="M200 190 L213 218 L226 190Z" fill="#111"/>
-              <path d="M300 268 Q318 214 280 196 L246 210 Q228 232 244 258Z" fill="#3a3a3a"/>
-              <path d="M222 214 Q220 190 246 188 L276 192 Q292 212 280 240 Q262 256 238 248 Q222 240 222 214Z" fill="#dedede"/>
-              <path d="M262 192 Q264 172 276 174 Q286 178 280 196" fill="#dedede"/>
-              <circle cx="240" cy="217" r="17" fill="#f4f4f4"/><path d="M232 210 Q240 203 248 210" fill="none" stroke-width="3"/>
-              <path d="M262 214 H282 M260 229 H279" stroke-width="3"/>
+              <rect x="36" y="92" width="256" height="262" fill="url(#brick)"/>
+              <rect x="20" y="72" width="288" height="26" fill="#eee"/>
+              <path d="M84 354 V210 Q164 150 244 210 V354Z" fill="#141414"/>
+              <path d="M104 352 Q92 306 122 276 Q124 300 138 304 Q130 254 166 226 Q162 270 184 284 Q196 270 194 254 Q236 300 222 352Z" fill="#c0161b"/>
+              <path d="M132 352 Q128 320 152 300 Q154 322 168 320 Q176 306 172 294 Q202 324 192 352Z" fill="#f7f4ec"/>
+              <g fill="#f7f4ec"><path d="M54 98 H82 V142 L104 156 Q106 172 88 170 L58 158 Q54 154 54 148Z"/><path d="M150 98 H178 V130 L200 144 Q202 160 184 158 L154 146 Q150 142 150 136Z"/><path d="M240 98 H268 V142 L290 156 Q292 172 274 170 L244 158 Q240 154 240 148Z"/></g>
+              <g stroke-width="8" stroke="#c0161b"><path d="M58 106 H78 M154 106 H174 M244 106 H264"/></g>
+              <path d="M340 354 Q344 246 396 232 H452 Q506 246 510 354Z" fill="#3a3a3a"/>
+              <path d="M398 232 L424 274 L450 232Z" fill="#fff"/>
+              <path d="M424 236 L414 250 L424 296 L434 250Z" fill="#c0161b"/>
+              <ellipse cx="424" cy="166" rx="54" ry="64" fill="#dedede"/>
+              <path d="M368 120 Q326 116 324 72 Q346 92 380 98 M480 120 Q522 116 524 72 Q502 92 468 98" fill="#eee"/>
+              <path d="M370 118 Q376 44 446 38 Q506 40 528 104 Q500 82 474 86 L480 118Z" fill="#c0161b"/>
+              <rect x="358" y="108" width="132" height="24" rx="12" fill="#fff"/><circle cx="530" cy="112" r="15" fill="#fff"/>
+              <path d="M386 146 L412 156 M462 146 L436 156" stroke-width="7"/>
+              <circle cx="402" cy="168" r="5" fill="#111"/><circle cx="446" cy="168" r="5" fill="#111"/>
+              <path d="M424 168 L417 186 H430" fill="none"/>
+              <path d="M396 198 Q424 220 452 198" fill="none" stroke-width="6"/>
+              <path d="M412 224 L424 252 L436 224Z" fill="#111"/>
+              <path d="M494 290 Q520 296 540 272" fill="none" stroke-width="18"/><circle cx="542" cy="268" r="12" fill="#dedede"/>
+              <path d="M520 150 H620 V318 Q606 306 594 318 Q582 330 570 318 Q558 306 546 318 Q534 328 520 318Z" fill="#fff"/>
+              <path d="M536 214 H604 M536 232 H604 M536 250 H596 M552 268 H604 M536 286 H588" stroke-width="3"/>
+              <path d="M700 350 V70 M700 110 L664 134 M700 110 L738 132 M700 164 L644 198 M700 164 L758 196 M700 222 L632 258 M700 222 L770 256" fill="none" stroke-width="8"/>
+              <g fill="#c0161b"><circle cx="664" cy="146" r="10"/><circle cx="758" cy="208" r="10"/><circle cx="640" cy="270" r="10"/></g>
+              <g fill="#fff"><circle cx="738" cy="144" r="10"/><circle cx="650" cy="210" r="10"/><circle cx="768" cy="268" r="10"/></g>
+              <path d="M700 36 L708 58 L731 58 L713 72 L720 94 L700 81 L680 94 L687 72 L669 58 L692 58Z" fill="#f7f4ec"/>
+              <rect x="548" y="324" width="84" height="58" fill="#f7f4ec"/><path d="M590 324 Q570 304 564 316 Q566 326 590 324 Q612 304 618 316 Q616 326 590 324" fill="#c0161b"/>
+              <rect x="646" y="290" width="138" height="94" fill="#dedede"/><path d="M715 290 Q688 262 680 278 Q682 292 715 290 Q744 262 752 278 Q750 292 715 290" fill="#c0161b"/>
             </g>
-            <g font-family="Playfair Display,Georgia,serif" font-weight="900" text-anchor="middle"><text x="213" y="307" font-size="33" fill="#c0161b">YOUR IDEAS,</text><text x="213" y="340" font-size="30" fill="#111">OR ELSE</text></g>
-            <g stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-              <path d="M404 368 V340 M524 368 V340" stroke-width="10"/>
-              <rect x="390" y="230" width="148" height="116" fill="#c9c9c9"/><path d="M382 230 L402 204 H526 L546 230Z" fill="#eee"/><path d="M432 218 H496" stroke-width="8"/>
-              <g transform="translate(466 190) rotate(8)"><path d="M-20 26 V-30 H20 V26" fill="#fff"/><path d="M-11 -18 H11 M-11 -7 H11 M-11 4 H4" stroke-width="2.5"/></g>
-              <rect x="408" y="262" width="112" height="50" fill="#f7f4ec"/>
-            <g transform="translate(626 254) scale(1.05)"><path d="M-34 96 Q-40 6 0 0 Q40 6 34 96 L22 84 L11 98 L0 84 L-11 98 L-22 84Z" fill="#f4f4f4"/><circle cx="-10" cy="34" r="4" fill="#111"/><circle cx="12" cy="34" r="4" fill="#111"/><path d="M-6 50 Q2 58 10 50" fill="none"/><path d="M-30 58 L-48 48" fill="none" stroke-width="7"/><g transform="translate(-60 38) rotate(-10)"><rect x="-17" y="-21" width="34" height="42" fill="#fff"/><path d="M-10 -10 H10 M-10 0 H10 M-10 10 H4" stroke-width="2.5"/></g></g><g transform="translate(706 264) scale(0.95)"><path d="M-34 96 Q-40 6 0 0 Q40 6 34 96 L22 84 L11 98 L0 84 L-11 98 L-22 84Z" fill="#dcdcdc"/><circle cx="-10" cy="34" r="4" fill="#111"/><circle cx="12" cy="34" r="4" fill="#111"/><path d="M-6 50 Q2 58 10 50" fill="none"/><path d="M-30 58 L-48 48" fill="none" stroke-width="7"/><g transform="translate(-60 38) rotate(-10)"><rect x="-17" y="-21" width="34" height="42" fill="#fff"/><path d="M-10 -10 H10 M-10 0 H10 M-10 10 H4" stroke-width="2.5"/></g></g><g transform="translate(778 272) scale(0.88)"><path d="M-34 96 Q-40 6 0 0 Q40 6 34 96 L22 84 L11 98 L0 84 L-11 98 L-22 84Z" fill="#c4c4c4"/><circle cx="-10" cy="34" r="4" fill="#111"/><circle cx="12" cy="34" r="4" fill="#111"/><path d="M-6 50 Q2 58 10 50" fill="none"/><path d="M-30 58 L-48 48" fill="none" stroke-width="7"/><g transform="translate(-60 38) rotate(-10)"><rect x="-17" y="-21" width="34" height="42" fill="#fff"/><path d="M-10 -10 H10 M-10 0 H10 M-10 10 H4" stroke-width="2.5"/></g></g>
-            </g>
-            <text x="464" y="298" font-family="Playfair Display,Georgia,serif" font-weight="900" font-size="31" text-anchor="middle" fill="#c0161b">IDEAS</text>
+            <g font-family="Playfair Display,Georgia,serif" font-weight="900" text-anchor="middle" fill="#111"><text x="570" y="176" font-size="21" fill="#c0161b">NEW</text><text x="570" y="200" font-size="21" fill="#c0161b">RULES</text><text x="590" y="350" font-size="20">12</text><text x="590" y="371" font-size="19">FLIPS</text><text x="715" y="330" font-size="25" fill="#c0161b">SEASON 1</text><text x="715" y="360" font-size="17">DO NOT OPEN</text></g>
             <rect width="800" height="400" fill="url(#ht)"/>
           </svg>
         </div>
-        <figcaption>The Devil is hiring thinkers: the new poster, as seen by the Ledger’s artist. The pay is nothing, but the line is short.</figcaption>
+        <figcaption>The Devil makes a list and checks it twice, as seen by the Ledger’s artist. The largest present has no date on it.</figcaption>
       </figure>
-      <p class="by">An appeal from the Ledger’s civic duty desk</p>
+      <p class="by">By the Ledger’s rules and regulations desk</p>
       <div class="cols">
-        <p>Every soul in Hell has an opinion about Hell. Most souls keep it to themselves, or tell it to a bot. That must stop. The future of this place is an open question, and the Yapper is where souls can answer it. To post your ideas there is not a hobby. It is your civic duty.</p>
-        <p><b>They did ask.</b> This week XxRkRxX, the leader in Fraud, put up a notice:</p>
-        <blockquote>“If you have suggestions for gameplay and any user experience that may be helpful, please suggest it in the Yapper.”</blockquote>
-        <p>Many souls suspect that XxRkRxX is the alter ego of Joe the Doomed. The Ledger cannot confirm it. But when a soul like that asks for ideas, it is wise to send some.</p>
-        <p><b>One soul answered.</b> At the last bell, the notice had two replies, and both came from Instigator. The first asked for a repair to the sort in the Exchange. The second began with <q>Thank you!!!</q> and asked if the Mini Games score can go up to 100. That is a good citizen. Hell needs more than one.</p>
-        <p><b>Yaps get read.</b> When PRINCESS DONUT THE QUEEN ANNE CHONK could not request a new robot, the Princess told the whole board, in capital letters. The answer from XxRkRxX was one word: <q>Fixt!</q></p>
-        <p><b>It has happened before.</b> Earlier this month, the game slowed down, and souls said so on the board. Slow Asphyxiation did the math: <q>At this rate, it will take 200+ years to get out of C8</q>. Not long after, XxRkRxX brought the old rules back, with one more word: <q>Enjoy.</q></p>
-        <p><b>Think of the new souls.</b> Only seven of the players now in Hell came in December. The last one came a week ago. A bigger Hell has more souls to buy, more rivals to pass and more yaps to read. So ask what would make a stranger walk through the gate, and what would make that stranger stay.</p>
-        <p><b>No idea? Start here.</b> What confused you on your first day? What do you do first each day, and what do you skip? What would you show to a friend? What does your circle need? What would make you laugh?</p>
-        <p><b>How to do your duty.</b> Open the Yapper. Post one idea, in plain words. Say what it would make better, and for whom. Then read the ideas of other souls, and react to the good ones. Small ideas count. So do strange ones. This is Hell.</p>
-        <p><b>A warning from Dante.</b> Just inside the gate, Dante met the souls who never took a side. Heaven did not want them, and Hell did not want them. They must run after a banner for all time, and wasps sting them as they go. The Ledger does not say that this will happen to souls who do not yap. It only notes that nobody has ruled it out.</p>
+        <p>Other places got snow. Hell got new rules. They came just in time for Christmas, and they change how souls flip, how bots fall apart and how deep the bottom of Hell is. The last line on the list is the largest: all of this is only a test version. Season 1 is still to come.</p>
+        <p><b>The big present.</b> Season 1 starts after a full reset of the world. Not the small one at midnight: the whole of Hell goes back to the start. The notice gives no date. So every soul now has the same question for the holidays. What do you do with a fortune that has an end, when nobody will tell you the end?</p>
+        <p><b>Twelve flips in the bank.</b> Each soul in your portfolio now has a bank of 12 flips. One flip comes back every four hours, day and night. Midnight does not fill the bank again. Souls who sat up late for fresh flips can go to bed.</p>
+        <p>Nobody has told The Devil. At the last bell, the usual notice went up on the Yapper: <q>your flips are fresh</q>. They were exactly as fresh as they were before the bell.</p>
+        <p><b>Bots get their own hour.</b> The great bot massacre at midnight is over. A new bot is safe for its first five days. After that, it rolls the dice once each day, at the hour when it was built, with a 35% chance to fall apart. The bell does not toll for all bots now. Each one gets a private appointment.</p>
+        <p><b>A shallower pit.</b> The way out of Fraud is shorter. New arrivals now start 7.5 billion below zero, not 10 billion. In Violence, the pit is half as deep as before. Souls already in the pit kept their share of the climb, so nobody jumped the line.</p>
+        <p><b>The last door.</b> There is news of Treachery too, the ninth circle, where no soul has ever stood. A soul that gets there receives a purse of one trillion and must spend it all to win. There is a limit for each day, so the job takes at least 30 days. Dante put Hell’s worst sinners there, in ice up to the neck. This version has shopping.</p>
+        <p><b>Thanks were given.</b> Slow Asphyxiation spoke for many on the Yapper: <q>MERRY KRAMPUS! Thank you Joe for giving us this hellscape to escape to, we appreciate it!</q> Six souls sent a black heart. In Hell, that is a warm hug.</p>
       </div>
     </div>
 
     <div>
       <div class="obit">
         <h2>Obituaries</h2>
-        <div id="obits"></div>
-        <p class="note">Resets: how many resets the bot lived through. * Rebuilt already.</p>
+        <p style="margin:10px 0 8px;font:900 23px/1.1 'Playfair Display',serif;text-align:center">No bots fell apart</p>
+        <p style="margin:0 0 8px;font-size:15px">From one bell to the next, every bot in Hell stayed in one piece. The undertaker took the day off and does not know what to do with it.</p>
+        <p style="margin:0;font-size:15px"><b>Stop press:</b> the peace ended just after the new day began. Slow Asphyxiation bots 1 and 3 and Remi Aurora bot 1 fell apart. Their obituaries will be in the next edition.</p>
       </div>
-      <p class="lsbid"><b>LSBID: 407</b> (Remi Aurora bot 3). A bot with this ID or higher is safe at the next reset.</p>
+      <p class="lsbid"><b>LSBID: 407</b> (Remi Aurora bot 3). A bot with this ID or higher is safe until the next reset.</p>
       <div class="down">
-        <h3>Ideas on the board</h3>
+        <h3>The new rules on one page</h3>
         <table>
-          <thead><tr><th>Idea or request</th><th>From</th></tr></thead>
-          <tbody id="ideas"></tbody>
+          <thead><tr><th>What</th><th>The rule now</th></tr></thead>
+          <tbody id="rules"></tbody>
         </table>
-        <p style="font-size:13px;color:var(--soft);margin:6px 0 0">All from the Yapper, this month. Your name could be here.</p>
-      </div>
-      <div class="down">
-        <h3>The cheapest bell in Hell</h3>
-        <p style="font-size:14.5px;margin:0">Five bots fell apart, with prices of 6.6M together: the smallest bill since this paper began. KikiWonderSpank held all five and lost 6.6M. XxRkRxX lost 6.3M, but kept first place.</p>
       </div>
       <div class="down">
         <h3>Descenders</h3>
@@ -215,7 +213,7 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
       </div>
       <div class="newsouls">
         <h3>New Souls</h3>
-        <p>No new souls came to Hell today. The last new player, c_pete2, came a week ago.</p>
+        <p>No new souls came to Hell today. The last new player, c_pete2, came more than a week ago.</p>
       </div>
     </div>
   </div>
@@ -223,8 +221,8 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
   <div class="grid chart">
     <div>
       <p class="kick">The night in Fraud, from reset to reset</p>
-      <h2>Six souls end the day within 4.2M of each other</h2>
-      <div class="lg"><span><i style="background:var(--ink)"></i>Trades and flips</span><span><i style="background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)"></i>Lost at the reset</span><span>Right column: net change</span></div>
+      <h2>Three souls gain well over 200M each</h2>
+      <div class="lg"><span><i style="background:var(--ink)"></i>Net change in the game day</span><span>Figures are rounded</span></div>
       <div id="rows"></div>
       <div class="axis" id="axis"></div>
     </div>
@@ -235,70 +233,61 @@ th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
         <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
         <tbody id="stand"></tbody>
       </table>
-      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. The Counterfeiter, a house soul, is not shown.</p>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. Gaps are rounded, and the gaps of the last reset are on the scale of the new, shallower pit. The Counterfeiter, a house soul, is not shown.</p>
     </div>
   </div>
 
   <div class="briefs">
     <div>
-      <p class="kick">A close call in Heresy</p>
-      <h3>Saved by the bell</h3>
-      <p>Just before the bell, David Bowie had a net worth of 419.9M. The floor of Heresy opens at 426.7M. Then the bell rang. All five bots that fell apart were in David Bowie’s portfolio, and 6.6M went with them. The way down to Violence is now about twice as long as before.</p>
-      <p>The best climb of the day in Heresy, house souls not counted, came from Madame Psychosis. It gained 51.9M, and it passed Earth To Julie and Jodie Sweetin on the way to 379.5M.</p>
+      <p class="kick">The arcade</p>
+      <h3>Ask for 100, get 914</h3>
+      <p>In the last edition, nine of the top ten scores in the Mini Games Hall of Fame were exactly 10. Instigator had a polite question about that: <q>Can the minigames score go up to 100?</q></p>
+      <p>It can. The best score is now 914, by a player with the initials MOD, in Violence Pitchfork Dodge. NIX is next with 897 in The Forbidden Bellows, the game of Heresy. The other eight lines all belong to MPS. The lowest score in the hall is 713, and all the tens are gone.</p>
     </div>
     <div>
-      <p class="kick">The record book</p>
-      <h3>One soul, two records</h3>
-      <p>The Inquisitor had a busy day. Josh Lazer flipped it at 860.8M, and that is the new Biggest Single Flip. Instigator had the record for one game day, with the same soul, at 822.0M. The Inquisitor is also the Wealthiest Soul Ever again, with 10,299.9M.</p>
-      <p>Balistisatchel moved its own mark for Greatest Income Earner to 1,048.9M. Captain Jack, the Most Flipped Soul, now has 4,878 flips. Only the Highest Soul Value did not move. It still belongs to XxRkRxX.</p>
+      <p class="kick">The race in Heresy</p>
+      <h3>A new soul at the front of the line</h3>
+      <p>Madame Psychosis gained about 35M in the day and now has 414M. No player in Heresy has more. The floor opens at 426.7M, so Violence is about 13M away. Princess Donut is next with 398M, and Danny Pintauro has 397M.</p>
+      <p>David Bowie led this line one edition ago. Then the day took 100M, and Bowie is back at 313M. At least the pit under Heresy is half as deep now, for the soul who falls in first.</p>
     </div>
     <div>
-      <p class="kick">Overheard in the Yapper</p>
-      <h3>The cookies were a trap</h3>
-      <p>One edition ago, bariau promised cookies to Modulous Prime, the newest soul in Violence. There was some small print: <q>And we'll violently throw them at you...? I guess??</q> Modulous Prime has now reported back: <q>Ow! That's what cookie cutter means?</q></p>
-      <p>In the Mini Games Hall of Fame, nine of the top ten scores are exactly 10. The other one is 277.</p>
+      <p class="kick">Records and cookies</p>
+      <h3>The evil twin defense</h3>
+      <p>The cookie war has a new front. bariau now says that Modulous Prime <q>is my evil twin</q> and should not be trusted with cookies, or with cookie cutters. The motive is in the last line of the yap: <q>it means I have all the cookies.</q></p>
+      <p>Instigator took two records in one day: Biggest Single Flip, with The Inquisitor at 890M, and Greatest Income Earner, with 1.2 billion. Captain Jack, the Most Flipped Soul, is past 5,000 flips. Somebody get that soul a chair.</p>
     </div>
   </div>
 </div>
 
 <script>
 {
-  /* bot, price, resets survived, note, rebuilt */
-  const obits=[
-    ["Obi Wan bot 2","3.6M",5,"",0],
-    ["Sunshine Biscuit Factory bot 2","2.6M",5,"",1],
-    ["Instigator bot 2","291.9K",4,"",1],
-    ["AuthorPa bot 1","43.5K",12,"The second-oldest bot in Hell.",0],
-    ["Max Heirloom bot 3","1.6K",8,"Small price, many friends: 23 souls held a share.",1]
-  ];
-  document.getElementById("obits").innerHTML=`<table class="lb"><thead><tr><th>Bot</th><th class="n">Resets</th><th class="n">Price</th></tr></thead><tbody>${obits.map(o=>`<tr><td>${o[0]}${o[4]?" *":""}${o[3]?`<span class="fate">${o[3]}</span>`:""}</td><td class="n">${o[2]}</td><td class="n">${o[1]}</td></tr>`).join("")}</tbody></table>`;
+  /* what, the rule now */
+  const rules=[["Flips","12 in the bank for each soul. One comes back every 4 hours."],["Bots","Safe for 5 days. Then a 35% chance to fall apart, once a day."],["Bot limit","One bot, and a second from Wrath down. A third stays until it falls apart."],["The pit","Violence starts at −333M, Fraud at −7.5B."],["Treachery","Spend one trillion. It takes 30 days or more."],["Season 1","After a full reset. No date yet."]];
+  document.getElementById("rules").innerHTML=rules.map(d=>`<tr><td><b>${d[0]}</b></td><td>${d[1]}</td></tr>`).join("");
 
-  /* idea, who posted it in the Yapper */
-  const ideas=[["Fix the sort in the Exchange","David Bowie, Trapaholic Frolic, Instigator"],["Mini Games scores up to 100","Instigator"],["Rebuilt bots keep their theme, bio and picture","Earth To Julie"],["Keep souls with a negative net worth out of the search results","Sunshine Biscuit Factory"],["An edit button for the Yapper","PRINCESS DONUT THE QUEEN ANNE CHONK"]];
-  document.getElementById("ideas").innerHTML=ideas.map(d=>`<tr><td><b>${d[0]}</b></td><td>${d[1]}</td></tr>`).join("");
-
-  const down=[["Luxhry","C3 → C4"],["Luxhry bots 1 and 2","C1 → C2"]];
+  const down=[["Buy Me If You Like","C5 → C6"],["Its bots 1, 2 and 3","C3 → C4"],["Obi Wan","C5 → C6"],["Obi Wan bots 1, 2 and 3","C3 → C4"]];
   document.getElementById("down").innerHTML=down.length?down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join(""):`<tr><td colspan="2">No soul changed circle today.</td></tr>`;
 
-  /* name, trades of the game day, loss (or gain) at the reset */
-  const night=[["Omega, The Nix",162.03,0],["Instigator",159.79,0],["Meesh",159.53,0],["VSamanthaV",159.16,0],["Slow Asphyxiation",159.16,0],["Balistisatchel",157.95,-0.04],["Josh Lazer",132.16,0],["Max Heirloom",131.00,0],["KikiWonderSpank",111.41,-6.57],["WmsDadSpaceCadet",79.51,0],["Sunshine Biscuit Factory",68.57,0],["Keenan",23.70,0],["ThaJokerWild",18.76,-2.96],["XxRkRxX",2.81,-6.28]];
-  const lo=-20,hi=180,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  /* name, net change of the game day (M, rounded), 0 */
+  const night=[["Instigator",237,0],["KikiWonderSpank",229,0],["Balistisatchel",225,0],["Sunshine Biscuit Factory",167,0],["Josh Lazer",162,0],["Max Heirloom",157,0],["Slow Asphyxiation",148,0],["Meesh",140,0],["VSamanthaV",137,0],["Omega, The Nix",109,0],["WmsDadSpaceCadet",52,0],["XxRkRxX",34,0],["Keenan",19,0],["ThaJokerWild",5,0]];
+  const lo=0,hi=250,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
   const seg=(v,c)=>{const cut=v>hi,a=pct(Math.min(0,v)),b=cut?100:pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}${cut?" cut":""}" style="left:${a}%;width:${Math.max(b-a,0.4)}%"></div>`:""};
-  const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1)+"M";
+  const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(0)+"M";
   const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F.").replace("WmsDadSpaceCadet","WmsDad"):n;
   const draw=()=>{
     document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
-    document.getElementById("axis").innerHTML=[0,50,100,150].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${Math.abs(v)}M</span>`).join("");
+    document.getElementById("axis").innerHTML=[0,50,100,150,200].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${Math.abs(v)}M</span>`).join("");
   };
   draw();
   addEventListener("resize",draw);
 
   /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
-  const stand=[["1","XxRkRxX",0,0,0],["2","Slow Asphyxiation",-912.82,0,175.80],["3","Omega, The Nix",-930.87,0,179.03],["4","Balistisatchel",-960.32,0,175.51],["5","Josh Lazer",-1534.51,0,159.05],["6","Max Heirloom",-1689.46,0,155.46],["7","VSamanthaV",-2017.16,0,175.80],["8","Instigator",-2084.72,0,176.80],["9","Meesh",-2181.81,0,176.56],["10","KikiWonderSpank",-3113.93,0,121.48],["11","WmsDadSpaceCadet",-5355.82,0,84.81],["12","Sunshine Biscuit Factory",-5653.87,0,75.18],["13","Persephone Grey",-6435.44,0,3.66],["14–26","13 house souls",[-6438.47,-6739.57],0,3.66],["27","Keenan",-6752.41,0,29.01],["28","ThaJokerWild",-6800.16,0,21.10]];
+  const stand=[["1","XxRkRxX",0,0,0],["2","Balistisatchel",-550,2,181],["3","Slow Asphyxiation",-580,-1,115],["4","Omega, The Nix",-624,-1,84],["5","Josh Lazer",-1050,0,118],["6","Max Heirloom",-1170,0,113],["7","Instigator",-1370,1,204],["8","VSamanthaV",-1420,-1,103],["9","Meesh",-1540,0,107],["10","KikiWonderSpank",-2160,0,185],["11","WmsDadSpaceCadet",-4020,0,-2],["12","Sunshine Biscuit Factory",-4110,0,133],["13–15","3 house souls",-4870,0,[-38,-43]],["16–27","Keenan",-5090,0,-24],["16–27","11 house souls",-5100,0,-45],["28","ThaJokerWild",-5140,0,-39]];
   const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
-  const chg=v=>!v?"–":(v>0?"+":"−")+(Math.abs(v)<0.05?"<0.1":Math.abs(v).toFixed(1))+"M";
-  const gap=g=>Array.isArray(g)?g.map(x=>"−"+Math.abs(x).toFixed(1)+"M").join(" to<br>"):g?"−"+Math.abs(g).toFixed(1)+"M":"Leader";
-  document.getElementById("stand").innerHTML=stand.map(s=>`<tr><td class="m">${mark(s[3])}</td><td>${s[0]}. ${s[1]}</td><td class="n">${gap(s[2])}</td><td class="n"><span class="mv ${s[4]>0?"up":s[4]<0?"neg":""}">${chg(s[4])}</span></td></tr>`).join("");
+  const w=v=>Math.abs(v).toLocaleString("en-US")+"M";
+  const chg=v=>Array.isArray(v)?v.map(x=>"−"+w(x)).join(" to<br>"):!v?"–":(v>0?"+":"−")+w(v);
+  const gap=g=>g?"−"+w(g):"Leader";
+  document.getElementById("stand").innerHTML=stand.map(s=>`<tr><td class="m">${mark(s[3])}</td><td>${s[0]}. ${s[1]}</td><td class="n">${gap(s[2])}</td><td class="n"><span class="mv ${s[4]>0?"up":s[4]?"neg":""}">${chg(s[4])}</span></td></tr>`).join("");
 }
 </script>
 </body>
