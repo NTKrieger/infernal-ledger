@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Infernal Ledger</title>
+<meta name="claude:search" content="A mock newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. No. 24: the LSBID, the lowest safe bot ID, retires after 13 editions because the game gives the numbers of fallen bots to new bots. With a table of the reused numbers, nine obituaries, a bar chart of the game day, the standings, a famous Yapper post, new members of the Billion Club and a record flip. Black-letter masthead, halftone picture of The Devil at a headstone, newsprint colours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a fun Sunday paper about a game, played straight like real news
+   IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
+   PICTURE a halftone news picture of The Devil in tears at the headstone of the LSBID, with two bots that have the same number, plus a graphics-desk bar chart
+   COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
+   TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
+   LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
+:root{color-scheme:light;--bg:#f2eee4;--paper:#f7f4ec;--ink:#151515;--soft:#4a4740;--rule:#1c1c1c;--red:#c0161b;--gray:#8c877c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#d9d4c7}
+body{color:var(--ink);font:16.5px/1.5 "Source Serif 4",Georgia,serif;overflow-x:clip;padding:clamp(0px,2vw,28px) 0}
+.page{max-width:1180px;margin:0 auto;background:var(--paper);padding:22px max(3vw,16px) 30px;box-shadow:0 1px 0 #bdb7a8,0 12px 30px -18px rgba(0,0,0,.35)}
+.ear{display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 13px/1.25 "Libre Franklin",sans-serif}
+.ear div{border:1.5px solid var(--ink);padding:6px 10px;max-width:220px}
+.ear .r{text-align:right}
+.mast{font-family:"UnifrakturMaguntia",serif;font-size:clamp(44px,9vw,104px);line-height:1;text-align:center;margin:6px 0 4px;letter-spacing:-.01em}
+.flag{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:6px 2px;font:700 13px "Libre Franklin",sans-serif}
+.flag b{color:var(--red)}
+.sunday{background:var(--red);color:#fff;text-align:center;font:800 14px "Libre Franklin",sans-serif;padding:5px;margin-top:6px}
+h1{font:900 clamp(38px,6.4vw,76px)/1.0 "Playfair Display",Georgia,serif;letter-spacing:-.02em;text-align:center;margin:20px 0 22px;text-wrap:balance}
+/* no deck */.deck{font:italic 600 clamp(18px,2.2vw,23px)/1.3 "Source Serif 4",serif;text-align:center;max-width:860px;margin:0 auto 18px;text-wrap:balance;color:var(--soft)}
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1.25fr);border-top:1.5px solid var(--rule)}
+.grid.top{grid-template-columns:minmax(0,1.68fr) minmax(0,1fr)}
+.grid>*{padding:16px 0}
+.grid>*+*{border-left:1px solid var(--rule);padding-left:22px}
+.grid>*:first-child{padding-right:22px}
+.cols{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.cols p{margin:0 0 10px;text-align:justify;hyphens:auto}
+.cols p:first-child::first-letter{float:left;font:900 64px/.8 "Playfair Display",serif;padding:6px 8px 0 0}
+.by{font:700 13px "Libre Franklin",sans-serif;margin:0 0 10px;color:var(--soft)}
+h2{font:900 26px/1.08 "Playfair Display",serif;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h3{font:700 20px/1.12 "Playfair Display",serif;margin:0 0 6px;text-wrap:balance}
+.kick{font:800 13px "Libre Franklin",sans-serif;color:var(--red);margin:0 0 4px}
+figure{margin:0 0 14px}
+.photo{aspect-ratio:16/8;background:#222;border:1px solid var(--ink);overflow:hidden}
+.photo svg{display:block;width:100%;height:100%}
+figcaption{font:500 13px/1.35 "Libre Franklin",sans-serif;color:var(--soft);padding-top:6px;border-bottom:1px solid #b9b3a6;padding-bottom:8px}
+.obit{border:2px solid var(--ink);padding:12px 14px;background:var(--bg)}
+.obit h2{text-align:center;font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:34px;border-bottom:1.5px solid var(--ink);padding-bottom:6px}
+#obits{display:grid;grid-template-columns:minmax(0,1fr)}
+.ob{padding:9px 0;border-bottom:1px dotted var(--gray)}
+.ob b{font:700 16px "Playfair Display",serif}
+.ob span{display:block;font-size:14.5px;line-height:1.4;color:var(--soft)}
+.ob em{font-style:normal;white-space:nowrap;font-weight:600;color:var(--ink)}
+.gen{margin-top:14px;border-top:3px double var(--ink);padding-top:8px}
+.gen p{margin:6px 0 0;font-size:14px;color:var(--soft)}
+.gen table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.newsouls{margin-top:6px;border-top:3px double var(--ink);padding-top:8px}
+.newsouls p{margin:0;font-size:14.5px;color:var(--soft)}
+.atmid{margin-top:18px;border-top:3px double var(--ink);padding-top:10px}
+.atmid p{margin:0 0 8px;font-size:15.5px;text-align:justify;hyphens:auto}
+.down{margin-top:16px}
+.grid.top .newsouls{margin-top:16px}
+.down table,.newsouls table,.stand table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+td,th{padding:6px 4px;border-bottom:1px solid #c9c3b6;text-align:left;vertical-align:top}
+th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.neg{color:var(--red)}
+.chart{border-top:3px double var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 13px "Libre Franklin",sans-serif;margin:4px 0 10px}
+.lg i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:-1px}
+.row{display:grid;grid-template-columns:10.6em minmax(0,1fr) 5.8em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ddd7ca;font:600 14px "Libre Franklin",sans-serif}
+.row .tot{text-align:right;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trk{position:relative;height:26px}
+.trk::before{content:"";position:absolute;top:-5px;bottom:-5px;left:var(--z);border-left:1.5px solid var(--ink)}
+.bar{position:absolute;height:10px}
+.bar.t{top:7px;height:12px;background:var(--ink)}
+.bar.t.cut{background:linear-gradient(90deg,var(--ink) calc(100% - 22px),transparent calc(100% - 22px) calc(100% - 16px),var(--ink) calc(100% - 16px));clip-path:polygon(0 0,100% 0,calc(100% - 5px) 50%,100% 100%,0 100%)}
+.bar.m{top:14px;background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)}
+.axis{position:relative;height:18px;margin-left:calc(10.6em + 10px);margin-right:calc(5.8em + 10px);font:500 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.mv{font:800 13px "Libre Franklin",sans-serif;white-space:nowrap}
+.stand td.m{width:2.2em;padding-right:2px}
+.stand table{font-size:13px}
+.stand td,.stand th{padding:6px 3px}
+.up{color:#14632f}
+.briefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px double var(--ink);margin-top:4px}
+.briefs q{font-style:italic}
+.mini{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif;break-inside:avoid;margin:2px 0 12px}
+.mini{margin:4px 0 4px}
+.cols blockquote{margin:0 0 10px;padding:4px 0 4px 12px;border-left:3px solid var(--red);font-style:italic;font-size:15.5px;line-height:1.45;break-inside:avoid}
+.briefs .wide{grid-column:span 2}
+.wide .two{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.wide .two p{text-align:justify;hyphens:auto}
+.briefs>div{padding:14px 18px 6px 0}
+.briefs>div+div{border-left:1px solid var(--rule);padding-left:18px}
+.briefs p{margin:0 0 8px;font-size:15.5px}
+.lsbid{margin:10px 0 0;padding:7px 10px;border:1.5px solid var(--ink);font:500 14px/1.35 "Libre Franklin",sans-serif;color:var(--soft)}
+.lsbid b{color:var(--ink);font-weight:800}
+@media(max-width:760px){
+.grid,.grid.top,.briefs{grid-template-columns:minmax(0,1fr)}
+.grid>*+*,.briefs>div+div{border-left:0;padding-left:0;border-top:1.5px solid var(--rule)}
+.grid>*:first-child{padding-right:0}
+.briefs>div{padding-right:0}
+.cols,.wide .two{column-count:1}
+.briefs .wide{grid-column:auto}
+#obits{grid-template-columns:minmax(0,1fr)}
+.ear div{font-size:13px;max-width:46%}
+.row{grid-template-columns:6.6em minmax(0,1fr) 5em;font-size:13px}
+.axis{margin-left:calc(6.6em + 10px);margin-right:calc(5em + 10px)}
+}
+.lb td:first-child{font-weight:700}
+.lb{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.lb .fate{display:block;font-weight:500;font-size:12.5px;color:var(--soft)}
+.obit .note{margin:8px 0 0;font:500 12.5px/1.35 "Libre Franklin",sans-serif;color:var(--soft)}
+#obits .ob{padding:7px 0}
+@media(min-width:761px) and (max-width:1000px){.grid.top{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.stand table,.down table,.lb{font-size:12.5px}.stand td,.stand th,.down td,.down th{padding:5px 2px}.grid.chart{grid-template-columns:minmax(0,1.6fr) minmax(0,1.4fr)}}
+#obits .ob{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 8px;padding:6px 0}
+#obits .ob b{font-size:15.5px}
+#obits .ob em{font-size:13.5px}
+#obits .ob span{flex:1 0 100%;font-size:14px;line-height:1.35}
+@media(min-width:761px) and (max-width:1000px){.mini{font-size:12px;table-layout:fixed;overflow-wrap:anywhere}.mini th:last-child,.mini td:last-child{width:4.2em;white-space:normal}.mini td,.mini th{padding:5px 2px}}
+@media(min-width:1001px){.grid.top{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}}
+/* SoulBux symbol (the Cool S): in text, <data>+<i class="sb"></i>43.2M</data>; in the script, SB. It takes the colour and size of the text. */
+data{white-space:nowrap}
+.sb{display:inline-block;width:.64em;height:1.02em;margin-right:.09em;vertical-align:-.17em;background:currentColor;-webkit-mask:var(--sb) center/contain no-repeat;mask:var(--sb) center/contain no-repeat}
+:root{--sb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -40 600 960'%3E%3Cpath d='M70 125L300 10L530 125M70 125L70 380L300 496L300 689M300 143L300 380L530 496L530 750M530 125L530 380L420 436M203 440L70 496L70 750M70 750L300 870L530 750' fill='none' stroke='%23000' stroke-width='70' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.club{margin-top:16px;border-top:3px double var(--ink);padding-top:8px}
+.club p{margin:8px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
+.club table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.club .q td{color:var(--soft)}
+@media(max-width:1000px){.club table{font-size:12.5px}.club td,.club th{padding:5px 2px;overflow-wrap:anywhere}} .club td:first-child{white-space:nowrap;overflow-wrap:normal!important}
+</style>
+<body>
+<div class="page">
+  <div class="ear">
+    <div>Fraud edition: all the news fit to flip</div>
+    <div class="r">Price: one soul<br>(used numbers accepted)</div>
+  </div>
+  <div class="mast">The Infernal Ledger</div>
+  <div class="flag"><span>Vol. I, No. 24</span><span>Tuesday, December 29, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="sunday">In memory of a number: LSBID, No. 11 to No. 23</div>
+
+  <h1>The End Of An Era</h1>
+
+  <div class="grid top">
+    <div>
+      <figure>
+        <div class="photo">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Devil, in a black suit, dries a tear at a large headstone for the LSBID, No. 11 to No. 23, never wrong. Two small bots with the same number, 428, stand on the other side and look at each other">
+            <defs><pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".26"/></pattern></defs>
+            <rect width="800" height="400" fill="#a39f94"/>
+            <circle cx="690" cy="66" r="34" fill="#e4e0d4"/>
+            <path d="M0 250Q120 200 250 236T520 226T800 214V400H0Z" fill="#7d796f"/>
+            <path d="M0 336Q200 312 400 330T800 326V400H0Z" fill="#3a3a3a"/>
+            <g stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+              <g fill="none" stroke-width="7"><path d="M36 330V120M36 200L8 160M36 170L72 120M36 146L20 104"/></g>
+              <path d="M262 346V122Q262 34 380 34Q498 34 498 122V346Z" fill="#dedbd0" stroke-width="6"/><path d="M280 330V126Q280 52 380 52Q480 52 480 126V330" fill="none" stroke="#8c877c" stroke-width="3"/>
+              <path d="M240 346H520V366H240Z" fill="#c9c5ba"/>
+              <path d="M88 352Q84 206 136 192H174Q226 206 222 352Z" fill="#1c1c1c"/><path d="M134 192L155 262L176 192Z" fill="#fff"/><path d="M155 204L146 214L155 256L164 214Z" fill="#111"/>
+              <path d="M118 124Q94 114 96 82Q112 100 130 104M192 124Q216 114 214 82Q198 100 180 104" fill="#eee"/>
+              <ellipse cx="155" cy="148" rx="40" ry="47" fill="#dedede"/><path d="M128 134L146 128M182 134L164 128" stroke-width="5"/><path d="M134 148Q141 154 148 148M164 148Q171 154 178 148" fill="none"/><path d="M140 180Q155 168 170 180" fill="none"/>
+              <path d="M139 160Q132 172 139 176Q146 172 139 160Z" fill="#fff" stroke-width="2.5"/>
+              <path d="M212 232Q246 214 196 170" fill="none" stroke-width="15"/><path d="M176 150L204 146L210 178L184 182Z" fill="#fff"/>
+              <path d="M100 232Q78 262 92 292" fill="none" stroke-width="15"/><path d="M92 292L74 270M92 292L96 262M92 292L112 268" stroke-width="3"/><circle cx="74" cy="266" r="9" fill="#c0161b"/><circle cx="96" cy="256" r="9" fill="#c0161b"/><circle cx="114" cy="264" r="9" fill="#c0161b"/>
+              <g transform="translate(590 0)"><path d="M-22 322V350M22 322V350" stroke-width="13"/><path d="M-44 262Q-64 276 -58 304M44 262Q64 276 58 304" fill="none" stroke-width="10"/><rect x="-44" y="244" width="88" height="82" rx="8" fill="#f7f4ec"/><rect x="-38" y="176" width="76" height="60" rx="8" fill="#f7f4ec"/><path d="M0 176V156"/><circle cx="0" cy="150" r="7" fill="#c0161b"/><circle cx="-16" cy="202" r="7" fill="#111"/><circle cx="16" cy="202" r="7" fill="#111"/><path d="M-12 222H14" fill="none"/><rect x="-34" y="264" width="68" height="34" rx="3" fill="#1c1c1c"/><text x="0" y="291" font-family="Libre Franklin,Arial,sans-serif" font-weight="800" font-size="28" text-anchor="middle" fill="#f7f4ec" stroke="none">428</text></g>
+              <g transform="translate(720 0)"><path d="M-22 322V350M22 322V350" stroke-width="13"/><path d="M-44 262Q-64 276 -58 304M44 262Q64 276 58 304" fill="none" stroke-width="10"/><rect x="-44" y="244" width="88" height="82" rx="8" fill="#f7f4ec"/><rect x="-38" y="176" width="76" height="60" rx="8" fill="#f7f4ec"/><path d="M0 176V156"/><circle cx="0" cy="150" r="7" fill="#c0161b"/><circle cx="-16" cy="202" r="7" fill="#111"/><circle cx="16" cy="202" r="7" fill="#111"/><path d="M-13 224Q0 214 13 224" fill="none"/><path d="M-34 176Q-30 150 0 150Q30 150 34 176Z" fill="#4c4a45"/><path d="M-46 176H46" stroke-width="7"/><rect x="-34" y="264" width="68" height="34" rx="3" fill="#1c1c1c"/><text x="0" y="291" font-family="Libre Franklin,Arial,sans-serif" font-weight="800" font-size="28" text-anchor="middle" fill="#f7f4ec" stroke="none">428</text></g>
+            </g>
+            <g text-anchor="middle" fill="#1c1c1c"><text x="380" y="106" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="24">Here lies</text><text x="380" y="164" font-family="Playfair Display,Georgia,serif" font-weight="900" font-size="54">LSBID</text><text x="380" y="198" font-family="Source Serif 4,Georgia,serif" font-size="20">Lowest Safe Bot ID</text><text x="380" y="240" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="24">No. 11 – No. 23</text><path d="M330 258H430" stroke="#1c1c1c" stroke-width="2"/><text x="380" y="292" font-family="Playfair Display,Georgia,serif" font-weight="700" font-style="italic" font-size="26">Never wrong</text></g>
+            <rect width="800" height="400" fill="url(#ht)"/>
+          </svg>
+        </div>
+        <figcaption>The Devil says goodbye. At right, 428 and 428, who have not met before. Drawing: the Ledger’s funeral artist.</figcaption>
+      </figure>
+      <p class="by">By the Ledger’s numbers desk, which now has free time</p>
+      <div class="cols">
+        <p>This paper has lost a friend. The LSBID, the lowest safe bot ID, came to our front page in No. 11 and stayed for 13 editions. It had one line, one number and one job. Today the line is empty, and the number has retired.</p>
+        <p><b>What it did.</b> The idea was simple. Every new bot got a higher number than the last one, so a high number was a young bot. A bot does not roll the dice in its first five days. So one number was enough: at this ID or higher, your bot was safe until the next reset.</p>
+        <p><b>What happened.</b> Hell has started to use its numbers again. When a bot falls apart, its number goes back in the drawer, and a new bot can get it. It is good housekeeping. It is also the end of the line, because a low number is now an old bot, or a very new bot with a used name tag.</p>
+        <p><b>The case of number 428.</b> It was on Omega, The Nix bot 2, which rolled for the first time and fell apart. The same day, Meesh bot 1 was built, and it wears 428 now. Omega’s bot was rebuilt too. It got 424, which came from Luxhry bot 1. Please keep your receipts.</p>
+        <p><b>Nine tags, two owners each.</b> See the full list on this page. One bot came back to its own number: WmsDadSpaceCadet bot 2. All the others wear a stranger’s coat, still warm.</p>
+        <p><b>The record.</b> We looked back at all 13 numbers. The first was 326 and the last was 432. Not one bot at or above the line fell apart before its time. Below the line, 92 did. In a circle called Fraud, the only thing that never lied was a number at the bottom of the obituaries.</p>
+        <p><b>Why stop, then?</b> The number is still true, but it is not useful. Today it would be 438. Nine bots with a lower number are just as safe, and the line cannot see them. A guide that hides nine safe bots is not a guide. It is a doorman.</p>
+        <p><b>What to do now.</b> Do not look at the number. Look at the date when the bot was built. For five days, it is safe. After that, it rolls one time each day, and you are on your own.</p>
+        <p><b>A voice from the crowd.</b> Madame Psychosis saw the problem before the funeral. “It would be great to be able to sort by create date, or at least soul ID, in the port and exchange,” said the post in the Yapper. Then came the prayer: “Pretty please.” Omega, The Nix answered: “I believe that the default sort is soul ID.” It was a perfect answer until two editions ago.</p>
+        <p><b>The service.</b> Charon carried the number across at no charge. Minos wrapped his tail around himself, counted the turns, and asked if they were in the correct order. They were not.</p>
+        <p><b>Also in the day:</b> twenty-eight bots rolled the dice. Nineteen stood and nine fell apart. Six rolled for the first time, and only three of them stood. The nine had prices of <data><i class="sb"></i>21.3M</data> in all. But eleven new bots were built, so Hell went from 42 bots to 44. Five of the eleven had a used number.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="obit">
+        <h2>Obituaries</h2>
+        <div id="obits"><div class="ob"><b>VSamanthaV bot 2</b><em>Heresy · <data><i class="sb"></i>3.9M</data> · 10 holders</em><span>Twelve days old. It missed our last edition by a breath, and it wanted us to know.</span></div><div class="ob"><b>Keenan bot 2</b><em>Heresy · <data><i class="sb"></i>1.5K</data> · 33 holders</em><span>The cheapest on the page, and again the most mourners. *</span></div><div class="ob"><b>Omega, The Nix bot 2</b><em>Heresy · <data><i class="sb"></i>3.4M</data> · 20 holders</em><span>It fell at its first roll. Its number was in use again before the flowers came. *</span></div><div class="ob"><b>Tangent bot 1</b><em>Lust · <data><i class="sb"></i>3.6M</data> · 13 holders</em><span>First roll, last roll. It went off on one.</span></div><div class="ob"><b>VSamanthaV bot 1</b><em>Heresy · <data><i class="sb"></i>2.8M</data> · 10 holders</em><span>It followed bot 2 on the same day. Bot 3 has asked for a quiet room. *</span></div><div class="ob"><b>Buy Me If You Like bot 3</b><em>Greed · <data><i class="sb"></i>4.1M</data> · 9 holders</em><span>Nine souls did like. The most expensive loss of the day.</span></div><div class="ob"><b>bariau bot 1</b><em>Wrath · <data><i class="sb"></i>1.2M</data> · 21 holders</em><span>Twelve days in the swamp. The swamp won.</span></div><div class="ob"><b>WmsDadSpaceCadet bot 1</b><em>Heresy · <data><i class="sb"></i>2.1M</data> · 18 holders</em><span>It fell at its first roll. Houston has stopped answering. *</span></div><div class="ob"><b>Luxhry bot 2</b><em>Lust · <data><i class="sb"></i>214K</data> · 22 holders</em><span>Yesterday it stood when its twin fell. Now they can talk about it.</span></div></div>
+        <p class="note">* Rebuilt already.</p>
+        <p style="margin:8px 0 0;font-size:14.5px;line-height:1.4"><b>Stop press:</b> eight more bots fell apart after the new day began. The undertaker asks for one day to catch up.</p>
+      </div>
+      <div class="club">
+        <h3>Same number, new bot</h3>
+        <table>
+          <thead><tr><th>ID</th><th>It was</th><th>It is now</th></tr></thead>
+          <tbody><tr><td>421</td><td>WmsDad bot 2</td><td>WmsDad bot 2</td></tr><tr><td>423</td><td>Princess Donut bot 2</td><td>Instigator bot 1</td></tr><tr><td>424</td><td>Luxhry bot 1</td><td>Omega, The Nix bot 2</td></tr><tr><td>425</td><td>Luxhry bot 2</td><td>Modulous Prime bot 2</td></tr><tr><td>426</td><td>Sunshine B. F. bot 1</td><td>Instigator bot 2</td></tr><tr><td>428</td><td>Omega, The Nix bot 2</td><td>Meesh bot 1</td></tr><tr><td>429</td><td>Tangent bot 1</td><td>Meesh bot 2</td></tr><tr><td>430</td><td>WmsDad bot 1</td><td>XxRkRxX bot 1</td></tr><tr><td>433</td><td>Instigator bot 2</td><td>Max Heirloom bot 1</td></tr></tbody>
+        </table>
+      </div>
+      <div class="down">
+        <h3>Descenders</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Move</th></tr></thead>
+          <tbody id="down"></tbody>
+        </table>
+      </div>
+      <div class="newsouls">
+        <h3>New Souls</h3>
+        <p>No new souls came to Hell today. The last new player, c_pete2, came more than a week ago.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid chart">
+    <div>
+      <p class="kick">The night in Fraud, from reset to reset</p>
+      <h2>Slow Asphyxiation wakes up and has the biggest day</h2>
+      <div class="lg"><span><i style="background:var(--ink)"></i>Net change in the game day</span><span>Figures are rounded</span></div>
+      <div id="rows"></div>
+      <div class="axis" id="axis"></div>
+    </div>
+    <div class="stand">
+      <p class="kick">Standings</p>
+      <h3>Fraud by net worth, an hour after the reset</h3>
+      <table>
+        <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
+        <tbody id="stand"></tbody>
+      </table>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. Gaps are rounded, and 17= means too close to call. The Counterfeiter, a house soul, is not shown.</p>
+    </div>
+  </div>
+
+  <div class="briefs">
+    <div>
+      <p class="kick">The Yapper</p>
+      <h3>An advertisement that told the truth</h3>
+      <p>Trapaholic Frolic had a bot to sell, and Hell had time to read. Trapaholic Frolic bot 1 “costs less than 1k and will flip in 3 hours,” said the post. Five black hearts followed.</p><p>The bot was at <data><i class="sb"></i>855</data>. Then the party started, with 39 holders in the room, and the price went over <data><i class="sb"></i>2 million</data> before the ice melted.</p><p>“Did this happen??” asked Sunshine Biscuit Factory, who had arrived with the cake. “It did!” said Trapaholic Frolic. “I went up to 2.4mil.” Truth in advertising is not normal in Hell. The Taxman wants a word.</p>
+    </div>
+    <div>
+      <p class="kick">The Billion Club</p>
+      <h3>The doorman needs a bigger room</h3>
+      <p>Yesterday we wrote that Slow Asphyxiation was asleep at the rope. Slow Asphyxiation read the paper. The price went from <data><i class="sb"></i>924M</data> to <data><i class="sb"></i>1,079M</data>, the biggest climb in Hell that day, and the rope went up.</p><p>Meesh came in right behind, at <data><i class="sb"></i>1,034M</data>. After the bell, Josh Lazer got a chair too, at <data><i class="sb"></i>1,044M</data>. That makes seven players and one house soul with a price over a billion.</p><p>Max Heirloom is alone at the rope now, and needs <data><i class="sb"></i>21M</data>. We are not saying that Max Heirloom is asleep. We learned that lesson.</p>
+    </div>
+    <div>
+      <p class="kick">Around Heresy</p>
+      <h3>One flip, ten digits</h3>
+      <p>The Hall of Fame has a new record for the Biggest Single Flip. Instigator flipped The Inquisitor at <data><i class="sb"></i>1,020M</data>. The old record was <data><i class="sb"></i>979M</data>, so this is the first flip in the book above a billion. The wrist is said to be fine.</p><p>In the same circle, Obi Wan went from a price of <data><i class="sb"></i>1.9M</data> to <data><i class="sb"></i>14.6M</data> in one game day. That is almost eight times higher. The Force was not available for comment.</p><p>The souls of Heresy live in burning tombs. The rent is going up.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+  const SB='<i class="sb"></i>'; // the SoulBux symbol: put it before each amount, after the sign
+
+  const down=[];
+  document.getElementById("down").innerHTML=down.length?down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join(""):`<tr><td colspan="2">No soul changed circle today.</td></tr>`;
+
+  /* name, net change of the game day (M, rounded), 0 */
+  const night=[["Slow Asphyxiation",260,0],["Instigator",200,0],["Meesh",200,0],["Omega, The Nix",199,0],["WmsDadSpaceCadet",180,0],["Balistisatchel",140,0],["KikiWonderSpank",120,0],["VSamanthaV",100,0],["Max Heirloom",80,0],["Josh Lazer",70,0],["Sunshine Biscuit Factory",50,0],["XxRkRxX",40,0],["ThaJokerWild",30,0],["Keenan",20,0]];
+  const lo=0,hi=270,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const seg=(v,c)=>{const cut=v>hi,a=pct(Math.min(0,v)),b=cut?100:pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}${cut?" cut":""}" style="left:${a}%;width:${Math.max(b-a,0.4)}%"></div>`:""};
+  const fmt=v=>(v>0?"+":v<0?"−":"")+SB+Math.abs(v).toFixed(0)+"M";
+  const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F.").replace("WmsDadSpaceCadet","WmsDad"):n;
+  const draw=()=>{
+    document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
+    document.getElementById("axis").innerHTML=[0,200].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${SB}${Math.abs(v)}M</span>`).join("");
+  };
+  draw();
+  addEventListener("resize",draw);
+
+  /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
+  const stand=[["1","XxRkRxX",0,0,0],["2","Omega, The Nix",-201,0,174],["3","Balistisatchel",-280,0,110],["4","Slow Asphyxiation",-380,0,230],["5","Josh Lazer",-960,0,30],["6","Instigator",-1110,1,180],["7","Max Heirloom",-1140,-1,40],["8","Meesh",-1240,0,170],["9","VSamanthaV",-1350,0,70],["10","KikiWonderSpank",-2090,0,80],["11","WmsDadSpaceCadet",-3780,0,140],["12","Sunshine Biscuit Factory",-4190,0,0],["13–15","3 house souls",-5040,0,-50],["16","Keenan",-5220,0,-30],["17=","11 house souls",-5270,0,-50],["17=","ThaJokerWild",-5270,0,-30]];
+  const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
+  const w=v=>SB+Math.abs(v).toLocaleString("en-US")+"M";
+  const chg=v=>Array.isArray(v)?v.map(x=>"−"+w(x)).join(" to<br>"):!v?"–":(v>0?"+":"−")+w(v);
+  const gap=g=>g?"−"+w(g):"Leader";
+  document.getElementById("stand").innerHTML=stand.map(s=>`<tr><td class="m">${mark(s[3])}</td><td>${s[0]}${s[0].endsWith("=")?"":"."} ${s[1]}</td><td class="n">${gap(s[2])}</td><td class="n"><span class="mv ${s[4]>0?"up":s[4]?"neg":""}">${chg(s[4])}</span></td></tr>`).join("");
+}
+</script>
+</body>
+</html>

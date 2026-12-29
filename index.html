@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Infernal Ledger</title>
-<meta name="claude:search" content="A mock newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. No. 23: Instigator’s soul price goes over one billion and joins a very small club, and seven bots fall apart. With a table of the club, obituaries, the LSBID line, a bar chart of the game day, the standings, a silent Yapper, a price rally in Violence and a new leader in Wrath. Black-letter masthead, halftone picture of The Devil as the doorman of a club, newsprint colours.">
+<meta name="claude:search" content="A mock newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. No. 24: the LSBID, the lowest safe bot ID, retires after 13 editions because the game gives the numbers of fallen bots to new bots. With a table of the reused numbers, nine obituaries, a bar chart of the game day, the standings, a famous Yapper post, new members of the Billion Club and a record flip. Black-letter masthead, halftone picture of The Devil at a headstone, newsprint colours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a fun Sunday paper about a game, played straight like real news
    IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
-   PICTURE a halftone news picture of The Devil as the doorman of the Billion Club, with a queue at the rope, plus a graphics-desk bar chart
+   PICTURE a halftone news picture of The Devil in tears at the headstone of the LSBID, with two bots that have the same number, plus a graphics-desk bar chart
    COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
    TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
    LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
@@ -129,85 +129,78 @@ data{white-space:nowrap}
 .club p{margin:8px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
 .club table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
 .club .q td{color:var(--soft)}
+@media(max-width:1000px){.club table{font-size:12.5px}.club td,.club th{padding:5px 2px;overflow-wrap:anywhere}} .club td:first-child{white-space:nowrap;overflow-wrap:normal!important}
 </style>
 <body>
 <div class="page">
   <div class="ear">
     <div>Fraud edition: all the news fit to flip</div>
-    <div class="r">Price: one soul<br>(bots not accepted)</div>
+    <div class="r">Price: one soul<br>(used numbers accepted)</div>
   </div>
   <div class="mast">The Infernal Ledger</div>
-  <div class="flag"><span>Vol. I, No. 23</span><span>Monday, December 28, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
-  <div class="sunday">Society pages: who is in, who is at the rope, who fell apart</div>
+  <div class="flag"><span>Vol. I, No. 24</span><span>Tuesday, December 29, 2026</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="sunday">In memory of a number: LSBID, No. 11 to No. 23</div>
 
-  <h1>Instigator Joins the Billion Club</h1>
+  <h1>The End Of An Era</h1>
 
   <div class="grid top">
     <div>
       <figure>
         <div class="photo">
-          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Devil, in a dinner jacket, stands as the doorman at the open door of the Billion Club. A happy soul in a top hat walks in. Two souls and a small robot wait behind a rope">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Devil, in a black suit, dries a tear at a large headstone for the LSBID, No. 11 to No. 23, never wrong. Two small bots with the same number, 428, stand on the other side and look at each other">
             <defs><pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".26"/></pattern></defs>
-            <rect width="800" height="400" fill="#8f8b81"/>
-            <path d="M0 60H800M0 120H800M0 180H800M0 240H800M0 300H800M70 0V60M210 0V60M610 0V60M740 0V60M20 60V120M160 60V120M560 60V120M700 60V120M480 120V180M620 120V180M760 120V180M540 180V240M690 180V240M480 240V300M620 240V300M750 240V300" stroke="#726e65" stroke-width="3" fill="none"/>
-            <rect y="344" width="800" height="56" fill="#3a3a3a"/>
+            <rect width="800" height="400" fill="#a39f94"/>
+            <circle cx="690" cy="66" r="34" fill="#e4e0d4"/>
+            <path d="M0 250Q120 200 250 236T520 226T800 214V400H0Z" fill="#7d796f"/>
+            <path d="M0 336Q200 312 400 330T800 326V400H0Z" fill="#3a3a3a"/>
             <g stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-              <path d="M44 346V150Q44 92 130 92Q216 92 216 150V346Z" fill="#1c1c1c" stroke-width="8"/>
-              <path d="M62 346V156Q62 108 130 108Q198 108 198 156V346Z" fill="#f7e7b0" stroke="none"/>
-              <path d="M130 108V132M108 132H152L144 150H116Z" fill="#fff"/><path d="M116 156L104 196M144 156L156 196M130 156V204" stroke="#c9a94a" stroke-width="3"/>
-              <path d="M150 400L190 346H70L20 400Z" fill="#c0161b"/>
-              <rect x="22" y="14" width="430" height="66" rx="6" fill="#1c1c1c"/><rect x="31" y="23" width="412" height="48" rx="3" fill="none" stroke="#f7f4ec" stroke-width="2.5"/>
-              <g transform="translate(142 214)"><path d="M-30 128 Q-34 44 0 40 Q34 44 30 128Z" fill="#f7f4ec"/><circle cx="0" cy="14" r="25" fill="#eee"/><circle cx="-15" cy="10" r="3" fill="#111"/><circle cx="0" cy="10" r="3" fill="#111"/><path d="M-18 20Q-8 30 4 20" fill="none"/><path d="M-19 -8V-46H19V-8M-32 -8H32" fill="#1c1c1c"/><path d="M-18 -16H18" stroke="#c0161b" stroke-width="6"/><path d="M-26 70Q-52 62 -58 40" fill="none" stroke-width="9"/></g>
-              <path d="M262 350Q256 206 310 192H348Q402 206 396 350Z" fill="#1c1c1c"/><path d="M308 192L329 268L350 192Z" fill="#fff"/><path d="M314 202L344 220V202L314 220Z" fill="#c0161b"/>
-              <path d="M388 226Q440 240 452 284" fill="none" stroke-width="15"/><path d="M272 226Q240 246 226 284" fill="none" stroke-width="15"/>
-              <path d="M292 122Q268 112 270 80Q286 98 304 102M366 122Q390 112 388 80Q372 98 354 102" fill="#eee"/>
-              <ellipse cx="329" cy="148" rx="40" ry="48" fill="#dedede"/><path d="M302 136L322 142M356 136L336 142" stroke-width="6"/><circle cx="314" cy="150" r="4" fill="#111"/><circle cx="344" cy="150" r="4" fill="#111"/><path d="M312 172Q330 180 348 168" fill="none"/><path d="M322 196L329 212L336 196" fill="#1c1c1c"/>
-              <path d="M458 262h48l-4 62h-48z" fill="#f7f4ec"/><path d="M466 276h28M465 288h28M464 300h18" stroke-width="3"/><path d="M465 276l28 0" stroke="#c0161b" stroke-width="4"/>
-              <path d="M470 350V330M470 330Q560 384 650 312M650 350V306M650 312Q720 372 800 318" fill="none" stroke="#c0161b" stroke-width="9"/>
-              <g transform="translate(560 200)"><path d="M-30 128 Q-34 44 0 40 Q34 44 30 128Z" fill="#c9c5ba"/><circle cx="0" cy="14" r="25" fill="#eee"/><circle cx="-15" cy="10" r="3" fill="#111"/><circle cx="-2" cy="10" r="3" fill="#111"/><path d="M-16 24H0" fill="none"/><path d="M-24 4Q-20 -20 2 -20Q26 -18 24 6" fill="#4c4a45"/><path d="M-27 74Q-46 82 -44 98" fill="none" stroke-width="9"/><rect x="-62" y="96" width="38" height="26" rx="3" fill="#f7f4ec"/></g>
-              <g transform="translate(646 206)"><path d="M-30 128 Q-34 44 0 40 Q34 44 30 128Z" fill="#726e65"/><circle cx="0" cy="14" r="25" fill="#eee"/><circle cx="-15" cy="10" r="3" fill="#111"/><circle cx="-2" cy="10" r="3" fill="#111"/><path d="M-16 25Q-9 18 0 25" fill="none"/><path d="M-30 -6H30L18 -30H-18Z" fill="#c9c5ba"/></g>
-              <g transform="translate(732 0)"><path d="M-14 326V350M14 326V350" stroke-width="10"/><rect x="-28" y="272" width="56" height="56" rx="6" fill="#f7f4ec"/><rect x="-26" y="226" width="52" height="40" rx="6" fill="#f7f4ec"/><path d="M0 226V212"/><circle cx="0" cy="208" r="5" fill="#c0161b"/><circle cx="-13" cy="243" r="5" fill="#111"/><circle cx="7" cy="243" r="5" fill="#111"/><path d="M-14 256H8M-16 290H14"/></g>
-              <path d="M470 350H470M650 350H650" stroke-width="22"/>
+              <g fill="none" stroke-width="7"><path d="M36 330V120M36 200L8 160M36 170L72 120M36 146L20 104"/></g>
+              <path d="M262 346V122Q262 34 380 34Q498 34 498 122V346Z" fill="#dedbd0" stroke-width="6"/><path d="M280 330V126Q280 52 380 52Q480 52 480 126V330" fill="none" stroke="#8c877c" stroke-width="3"/>
+              <path d="M240 346H520V366H240Z" fill="#c9c5ba"/>
+              <path d="M88 352Q84 206 136 192H174Q226 206 222 352Z" fill="#1c1c1c"/><path d="M134 192L155 262L176 192Z" fill="#fff"/><path d="M155 204L146 214L155 256L164 214Z" fill="#111"/>
+              <path d="M118 124Q94 114 96 82Q112 100 130 104M192 124Q216 114 214 82Q198 100 180 104" fill="#eee"/>
+              <ellipse cx="155" cy="148" rx="40" ry="47" fill="#dedede"/><path d="M128 134L146 128M182 134L164 128" stroke-width="5"/><path d="M134 148Q141 154 148 148M164 148Q171 154 178 148" fill="none"/><path d="M140 180Q155 168 170 180" fill="none"/>
+              <path d="M139 160Q132 172 139 176Q146 172 139 160Z" fill="#fff" stroke-width="2.5"/>
+              <path d="M212 232Q246 214 196 170" fill="none" stroke-width="15"/><path d="M176 150L204 146L210 178L184 182Z" fill="#fff"/>
+              <path d="M100 232Q78 262 92 292" fill="none" stroke-width="15"/><path d="M92 292L74 270M92 292L96 262M92 292L112 268" stroke-width="3"/><circle cx="74" cy="266" r="9" fill="#c0161b"/><circle cx="96" cy="256" r="9" fill="#c0161b"/><circle cx="114" cy="264" r="9" fill="#c0161b"/>
+              <g transform="translate(590 0)"><path d="M-22 322V350M22 322V350" stroke-width="13"/><path d="M-44 262Q-64 276 -58 304M44 262Q64 276 58 304" fill="none" stroke-width="10"/><rect x="-44" y="244" width="88" height="82" rx="8" fill="#f7f4ec"/><rect x="-38" y="176" width="76" height="60" rx="8" fill="#f7f4ec"/><path d="M0 176V156"/><circle cx="0" cy="150" r="7" fill="#c0161b"/><circle cx="-16" cy="202" r="7" fill="#111"/><circle cx="16" cy="202" r="7" fill="#111"/><path d="M-12 222H14" fill="none"/><rect x="-34" y="264" width="68" height="34" rx="3" fill="#1c1c1c"/><text x="0" y="291" font-family="Libre Franklin,Arial,sans-serif" font-weight="800" font-size="28" text-anchor="middle" fill="#f7f4ec" stroke="none">428</text></g>
+              <g transform="translate(720 0)"><path d="M-22 322V350M22 322V350" stroke-width="13"/><path d="M-44 262Q-64 276 -58 304M44 262Q64 276 58 304" fill="none" stroke-width="10"/><rect x="-44" y="244" width="88" height="82" rx="8" fill="#f7f4ec"/><rect x="-38" y="176" width="76" height="60" rx="8" fill="#f7f4ec"/><path d="M0 176V156"/><circle cx="0" cy="150" r="7" fill="#c0161b"/><circle cx="-16" cy="202" r="7" fill="#111"/><circle cx="16" cy="202" r="7" fill="#111"/><path d="M-13 224Q0 214 13 224" fill="none"/><path d="M-34 176Q-30 150 0 150Q30 150 34 176Z" fill="#4c4a45"/><path d="M-46 176H46" stroke-width="7"/><rect x="-34" y="264" width="68" height="34" rx="3" fill="#1c1c1c"/><text x="0" y="291" font-family="Libre Franklin,Arial,sans-serif" font-weight="800" font-size="28" text-anchor="middle" fill="#f7f4ec" stroke="none">428</text></g>
             </g>
-            <g transform="translate(46 25) scale(.05 .05)" fill="none" stroke="#ff8a8a" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"><path d="M70 125L300 10L530 125M70 125L70 380L300 496L300 689M300 143L300 380L530 496L530 750M530 125L530 380L420 436M203 440L70 496L70 750M70 750L300 870L530 750"/></g>
-            <text x="268" y="60" font-family="Playfair Display,Georgia,serif" font-weight="900" font-size="32" text-anchor="middle" fill="#f7f4ec">THE BILLION CLUB</text>
+            <g text-anchor="middle" fill="#1c1c1c"><text x="380" y="106" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="24">Here lies</text><text x="380" y="164" font-family="Playfair Display,Georgia,serif" font-weight="900" font-size="54">LSBID</text><text x="380" y="198" font-family="Source Serif 4,Georgia,serif" font-size="20">Lowest Safe Bot ID</text><text x="380" y="240" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="24">No. 11 – No. 23</text><path d="M330 258H430" stroke="#1c1c1c" stroke-width="2"/><text x="380" y="292" font-family="Playfair Display,Georgia,serif" font-weight="700" font-style="italic" font-size="26">Never wrong</text></g>
             <rect width="800" height="400" fill="url(#ht)"/>
           </svg>
         </div>
-        <figcaption>The doorman checks the list. The bot at the back is not on it. Drawing: the Ledger’s society artist.</figcaption>
+        <figcaption>The Devil says goodbye. At right, 428 and 428, who have not met before. Drawing: the Ledger’s funeral artist.</figcaption>
       </figure>
-      <p class="by">By the Ledger’s society desk</p>
+      <p class="by">By the Ledger’s numbers desk, which now has free time</p>
       <div class="cols">
-        <p>There is a door in Hell that opens at a price of one billion. For most of the game day, three souls were behind it. Then, just before the bell, Instigator came up the stairs with a price of <data><i class="sb"></i>952M</data>, flipped a few souls, and walked in at <data><i class="sb"></i>1,025M</data>. A little later it was <data><i class="sb"></i>1,054M</data>. The doorman did not have time to ask for a name.</p>
-        <p><b>A small room.</b> XxRkRxX was the first member and had the place alone for days. Balistisatchel came just before Christmas, and Omega, The Nix came the day after it. With Instigator, the club has four players. All four live in Fraud. The neighbors are not surprised.</p>
-        <p><b>The big chair.</b> Members are equal, but not very. XxRkRxX has a price of <data><i class="sb"></i>4.2 billion</data>. That is more than the other three players together, with a lot of room for coats.</p>
-        <p><b>Read the small print.</b> A price of a billion does not make a rich soul. Each of the four players has a net worth of more than <data><i class="sb"></i>2 billion</data> below zero. Instigator is about <data><i class="sb"></i>3.5 billion</data> down. In other circles, that is a disaster. In Fraud, it is a membership card.</p>
-        <p><b>House rules.</b> After the bell, a fifth member sat down: The Inquisitor, the house soul of Heresy, at <data><i class="sb"></i>1,017M</data>. It is also the only member with money: a net worth of <data><i class="sb"></i>10.5 billion</data>. Everybody hopes that it will pay for the drinks.</p>
-        <p><b>At the rope.</b> Josh Lazer is next in line and needs only <data><i class="sb"></i>26M</data> more. In the last game day, its price went up by <data><i class="sb"></i>27M</data>. Meesh needs <data><i class="sb"></i>61M</data> and has just made <data><i class="sb"></i>58M</data>. Slow Asphyxiation and Max Heirloom are in the line too, but their prices did not move all day. The doorman thinks they are asleep.</p>
-        <p><b>What a billion buys.</b> A new bot costs about <data><i class="sb"></i>500</data>. So for the price of one club member, you can have two million bots. After five safe days, they all roll the dice. Please do not do this. The undertaker has a family.</p>
-        <p><b>The guide book.</b> Dante gave Fraud ten ditches, and he put the flatterers and the thieves in two of them. He did not see a club. He was possibly not on the list.</p>
-        <p><b>Also in the day:</b> thirty bots rolled the dice. Twenty-three stood and seven fell apart. That is a much better score than the last one, and the dice want a second look at the video.</p>
-        <p><b>The dice in short.</b> Eleven bots had their first roll. Seven stood and four fell. The seven bots on the page to the right had prices of <data><i class="sb"></i>19.6M</data> in all, which is not enough to stand near the club door. Hell started the day with 46 bots and ended it with 42. Trapaholic Frolic bot 3, the champion, rolled again and stood again. At <data><i class="sb"></i>4.8M</data>, it is still the most expensive bot in Hell, and still <data><i class="sb"></i>995M</data> short of a membership.</p>
+        <p>This paper has lost a friend. The LSBID, the lowest safe bot ID, came to our front page in No. 11 and stayed for 13 editions. It had one line, one number and one job. Today the line is empty, and the number has retired.</p>
+        <p><b>What it did.</b> The idea was simple. Every new bot got a higher number than the last one, so a high number was a young bot. A bot does not roll the dice in its first five days. So one number was enough: at this ID or higher, your bot was safe until the next reset.</p>
+        <p><b>What happened.</b> Hell has started to use its numbers again. When a bot falls apart, its number goes back in the drawer, and a new bot can get it. It is good housekeeping. It is also the end of the line, because a low number is now an old bot, or a very new bot with a used name tag.</p>
+        <p><b>The case of number 428.</b> It was on Omega, The Nix bot 2, which rolled for the first time and fell apart. The same day, Meesh bot 1 was built, and it wears 428 now. Omega’s bot was rebuilt too. It got 424, which came from Luxhry bot 1. Please keep your receipts.</p>
+        <p><b>Nine tags, two owners each.</b> See the full list on this page. One bot came back to its own number: WmsDadSpaceCadet bot 2. All the others wear a stranger’s coat, still warm.</p>
+        <p><b>The record.</b> We looked back at all 13 numbers. The first was 326 and the last was 432. Not one bot at or above the line fell apart before its time. Below the line, 92 did. In a circle called Fraud, the only thing that never lied was a number at the bottom of the obituaries.</p>
+        <p><b>Why stop, then?</b> The number is still true, but it is not useful. Today it would be 438. Nine bots with a lower number are just as safe, and the line cannot see them. A guide that hides nine safe bots is not a guide. It is a doorman.</p>
+        <p><b>What to do now.</b> Do not look at the number. Look at the date when the bot was built. For five days, it is safe. After that, it rolls one time each day, and you are on your own.</p>
+        <p><b>A voice from the crowd.</b> Madame Psychosis saw the problem before the funeral. “It would be great to be able to sort by create date, or at least soul ID, in the port and exchange,” said the post in the Yapper. Then came the prayer: “Pretty please.” Omega, The Nix answered: “I believe that the default sort is soul ID.” It was a perfect answer until two editions ago.</p>
+        <p><b>The service.</b> Charon carried the number across at no charge. Minos wrapped his tail around himself, counted the turns, and asked if they were in the correct order. They were not.</p>
+        <p><b>Also in the day:</b> twenty-eight bots rolled the dice. Nineteen stood and nine fell apart. Six rolled for the first time, and only three of them stood. The nine had prices of <data><i class="sb"></i>21.3M</data> in all. But eleven new bots were built, so Hell went from 42 bots to 44. Five of the eleven had a used number.</p>
       </div>
     </div>
 
     <div>
       <div class="obit">
         <h2>Obituaries</h2>
-        <div id="obits"><div class="ob"><b>Josh Lazer bot 2</b><em>Heresy · <data><i class="sb"></i>1.6K</data> · 29 holders</em><span>Seven days old. The cheapest bot on this page had the most mourners.</span></div><div class="ob"><b>Trapaholic Frolic bot 2</b><em>Greed · <data><i class="sb"></i>4.2M</data> · 11 holders</em><span>It fell at its first roll. The champion next door is still up. *</span></div><div class="ob"><b>WmsDadSpaceCadet bot 3</b><em>Heresy · <data><i class="sb"></i>3.9M</data> · 9 holders</em><span>Seven days old. Houston, we have two problems.</span></div><div class="ob"><b>WmsDadSpaceCadet bot 2</b><em>Heresy · <data><i class="sb"></i>3.9M</data> · 12 holders</em><span>The second problem. It followed bot 3 almost at once. *</span></div><div class="ob"><b>Princess Donut bot 2</b><em>Greed · <data><i class="sb"></i>3.2M</data> · 12 holders</em><span>It had the castle to itself for one edition. The castle is now empty.</span></div><div class="ob"><b>Luxhry bot 1</b><em>Lust · <data><i class="sb"></i>213K</data> · 27 holders</em><span>Its twin, bot 2, rolled next and stood. They will not talk about it.</span></div><div class="ob"><b>Meesh bot 1</b><em>Heresy · <data><i class="sb"></i>4.2M</data> · 7 holders</em><span>Ten days old, the oldest of the seven. It fell on the stroke of midnight, for the drama.</span></div></div>
+        <div id="obits"><div class="ob"><b>VSamanthaV bot 2</b><em>Heresy · <data><i class="sb"></i>3.9M</data> · 10 holders</em><span>Twelve days old. It missed our last edition by a breath, and it wanted us to know.</span></div><div class="ob"><b>Keenan bot 2</b><em>Heresy · <data><i class="sb"></i>1.5K</data> · 33 holders</em><span>The cheapest on the page, and again the most mourners. *</span></div><div class="ob"><b>Omega, The Nix bot 2</b><em>Heresy · <data><i class="sb"></i>3.4M</data> · 20 holders</em><span>It fell at its first roll. Its number was in use again before the flowers came. *</span></div><div class="ob"><b>Tangent bot 1</b><em>Lust · <data><i class="sb"></i>3.6M</data> · 13 holders</em><span>First roll, last roll. It went off on one.</span></div><div class="ob"><b>VSamanthaV bot 1</b><em>Heresy · <data><i class="sb"></i>2.8M</data> · 10 holders</em><span>It followed bot 2 on the same day. Bot 3 has asked for a quiet room. *</span></div><div class="ob"><b>Buy Me If You Like bot 3</b><em>Greed · <data><i class="sb"></i>4.1M</data> · 9 holders</em><span>Nine souls did like. The most expensive loss of the day.</span></div><div class="ob"><b>bariau bot 1</b><em>Wrath · <data><i class="sb"></i>1.2M</data> · 21 holders</em><span>Twelve days in the swamp. The swamp won.</span></div><div class="ob"><b>WmsDadSpaceCadet bot 1</b><em>Heresy · <data><i class="sb"></i>2.1M</data> · 18 holders</em><span>It fell at its first roll. Houston has stopped answering. *</span></div><div class="ob"><b>Luxhry bot 2</b><em>Lust · <data><i class="sb"></i>214K</data> · 22 holders</em><span>Yesterday it stood when its twin fell. Now they can talk about it.</span></div></div>
         <p class="note">* Rebuilt already.</p>
-        <p style="margin:8px 0 0;font-size:14.5px;line-height:1.4"><b>Stop press:</b> VSamanthaV bot 2 fell apart just after the new day began. Its obituary will be in the next edition.</p>
+        <p style="margin:8px 0 0;font-size:14.5px;line-height:1.4"><b>Stop press:</b> eight more bots fell apart after the new day began. The undertaker asks for one day to catch up.</p>
       </div>
-      <p class="lsbid"><b>LSBID: 432</b> (Sunshine Biscuit Factory bot 2). A bot with this ID or higher is safe until the next reset.</p>
       <div class="club">
-        <h3>The Billion Club</h3>
+        <h3>Same number, new bot</h3>
         <table>
-          <thead><tr><th>Member</th><th>Came in</th><th class="n">Price</th></tr></thead>
-          <tbody><tr><td>XxRkRxX</td><td>More than a week ago</td><td class="n"><data><i class="sb"></i>4,156M</data></td></tr><tr><td>Balistisatchel</td><td>Just before Christmas</td><td class="n"><data><i class="sb"></i>1,193M</data></td></tr><tr><td>Omega, The Nix</td><td>The day after Christmas</td><td class="n"><data><i class="sb"></i>1,094M</data></td></tr><tr><td>Instigator</td><td>Just before the bell</td><td class="n"><data><i class="sb"></i>1,054M</data></td></tr><tr><td>The Inquisitor</td><td>After the bell</td><td class="n"><data><i class="sb"></i>1,017M</data></td></tr></tbody>
-          <thead><tr><th>At the rope</th><th></th><th class="n">Price</th></tr></thead>
-          <tbody class="q"><tr><td>Josh Lazer</td><td>Needs <data><i class="sb"></i>26M</data></td><td class="n"><data><i class="sb"></i>974M</data></td></tr><tr><td>Meesh</td><td>Needs <data><i class="sb"></i>61M</data></td><td class="n"><data><i class="sb"></i>939M</data></td></tr><tr><td>Slow Asphyxiation</td><td>Needs <data><i class="sb"></i>76M</data></td><td class="n"><data><i class="sb"></i>924M</data></td></tr><tr><td>Max Heirloom</td><td>Needs <data><i class="sb"></i>107M</data></td><td class="n"><data><i class="sb"></i>893M</data></td></tr></tbody>
+          <thead><tr><th>ID</th><th>It was</th><th>It is now</th></tr></thead>
+          <tbody><tr><td>421</td><td>WmsDad bot 2</td><td>WmsDad bot 2</td></tr><tr><td>423</td><td>Princess Donut bot 2</td><td>Instigator bot 1</td></tr><tr><td>424</td><td>Luxhry bot 1</td><td>Omega, The Nix bot 2</td></tr><tr><td>425</td><td>Luxhry bot 2</td><td>Modulous Prime bot 2</td></tr><tr><td>426</td><td>Sunshine B. F. bot 1</td><td>Instigator bot 2</td></tr><tr><td>428</td><td>Omega, The Nix bot 2</td><td>Meesh bot 1</td></tr><tr><td>429</td><td>Tangent bot 1</td><td>Meesh bot 2</td></tr><tr><td>430</td><td>WmsDad bot 1</td><td>XxRkRxX bot 1</td></tr><tr><td>433</td><td>Instigator bot 2</td><td>Max Heirloom bot 1</td></tr></tbody>
         </table>
-        <p>Prices as this paper went to press.</p>
       </div>
       <div class="down">
         <h3>Descenders</h3>
@@ -226,7 +219,7 @@ data{white-space:nowrap}
   <div class="grid chart">
     <div>
       <p class="kick">The night in Fraud, from reset to reset</p>
-      <h2>Balistisatchel has the biggest day, ahead of Omega, The Nix and Instigator</h2>
+      <h2>Slow Asphyxiation wakes up and has the biggest day</h2>
       <div class="lg"><span><i style="background:var(--ink)"></i>Net change in the game day</span><span>Figures are rounded</span></div>
       <div id="rows"></div>
       <div class="axis" id="axis"></div>
@@ -238,31 +231,25 @@ data{white-space:nowrap}
         <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
         <tbody id="stand"></tbody>
       </table>
-      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. Gaps are rounded, and 8= means too close to call. The Counterfeiter, a house soul, is not shown.</p>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. Gaps are rounded, and 17= means too close to call. The Counterfeiter, a house soul, is not shown.</p>
     </div>
   </div>
 
   <div class="briefs">
     <div>
       <p class="kick">The Yapper</p>
-      <h3>Nobody said a word</h3>
-      <p>In the whole game day, the Yapper had three posts. Two were the usual notices of The Devil about the bell. The other one was the link to this newspaper. No day in the last two weeks was so quiet.</p>
-      <p>Madame Psychosis gave the paper a flame. We thank our reader.</p>
-      <p>The noise was in the arcade. MOD and MPS now hold five of the ten best scores in the Mini Games Hall of Fame. OKC had six and now has four. MPS made one of its two with the Boulder of the Damned: 957. Sisyphus asks for a recount.</p>
+      <h3>An advertisement that told the truth</h3>
+      <p>Trapaholic Frolic had a bot to sell, and Hell had time to read. Trapaholic Frolic bot 1 “costs less than 1k and will flip in 3 hours,” said the post. Five black hearts followed.</p><p>The bot was at <data><i class="sb"></i>855</data>. Then the party started, with 39 holders in the room, and the price went over <data><i class="sb"></i>2 million</data> before the ice melted.</p><p>“Did this happen??” asked Sunshine Biscuit Factory, who had arrived with the cake. “It did!” said Trapaholic Frolic. “I went up to 2.4mil.” Truth in advertising is not normal in Hell. The Taxman wants a word.</p>
     </div>
     <div>
-      <p class="kick">A tour of Violence</p>
-      <h3>The new neighbor has expensive taste</h3>
-      <p>Madame Psychosis fell into Violence only two editions ago. The manners are still good, and now the price is too. It went from <data><i class="sb"></i>1.6M</data> to <data><i class="sb"></i>10.7M</data> in one game day, more than six times higher.</p>
-      <p>The street is awake. bariau went from <data><i class="sb"></i>3.3M</data> to <data><i class="sb"></i>6.3M</data>, and the evil twin, Modulous Prime, from <data><i class="sb"></i>1.9M</data> to <data><i class="sb"></i>2.8M</data>. The twin has the goatee question. bariau has the better price.</p>
-      <p>Hairless Gerbil has the highest price of all the players there, <data><i class="sb"></i>25.8M</data>. Dante’s river of blood still boils, but the houses on it sell well.</p>
+      <p class="kick">The Billion Club</p>
+      <h3>The doorman needs a bigger room</h3>
+      <p>Yesterday we wrote that Slow Asphyxiation was asleep at the rope. Slow Asphyxiation read the paper. The price went from <data><i class="sb"></i>924M</data> to <data><i class="sb"></i>1,079M</data>, the biggest climb in Hell that day, and the rope went up.</p><p>Meesh came in right behind, at <data><i class="sb"></i>1,034M</data>. After the bell, Josh Lazer got a chair too, at <data><i class="sb"></i>1,044M</data>. That makes seven players and one house soul with a price over a billion.</p><p>Max Heirloom is alone at the rope now, and needs <data><i class="sb"></i>21M</data>. We are not saying that Max Heirloom is asleep. We learned that lesson.</p>
     </div>
     <div>
-      <p class="kick">The race in Wrath</p>
-      <h3>The swamp loses its best shoes</h3>
-      <p>Dante’s Wrath is a swamp, so The Devil Wears Crocs had the correct shoes. It also had <data><i class="sb"></i>314M</data> at the start of the game day, more than two times the net worth of any other player in the circle.</p>
-      <p>Then the floor opened, and the crocs went down to Heresy. There, the souls lie in burning tombs. Rubber is not recommended.</p>
-      <p>Wrath has a new leader now: Satan’s Side Piece, with <data><i class="sb"></i>134M</data>. Tiffani Amber Thiessen is next, with <data><i class="sb"></i>108M</data>. The floor opens at <data><i class="sb"></i>320M</data>, so nobody has to pack yet.</p>
+      <p class="kick">Around Heresy</p>
+      <h3>One flip, ten digits</h3>
+      <p>The Hall of Fame has a new record for the Biggest Single Flip. Instigator flipped The Inquisitor at <data><i class="sb"></i>1,020M</data>. The old record was <data><i class="sb"></i>979M</data>, so this is the first flip in the book above a billion. The wrist is said to be fine.</p><p>In the same circle, Obi Wan went from a price of <data><i class="sb"></i>1.9M</data> to <data><i class="sb"></i>14.6M</data> in one game day. That is almost eight times higher. The Force was not available for comment.</p><p>The souls of Heresy live in burning tombs. The rent is going up.</p>
     </div>
   </div>
 </div>
@@ -271,24 +258,24 @@ data{white-space:nowrap}
 {
   const SB='<i class="sb"></i>'; // the SoulBux symbol: put it before each amount, after the sign
 
-  const down=[["The Devil Wears Crocs","Wrath → Heresy"]];
+  const down=[];
   document.getElementById("down").innerHTML=down.length?down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join(""):`<tr><td colspan="2">No soul changed circle today.</td></tr>`;
 
   /* name, net change of the game day (M, rounded), 0 */
-  const night=[["Balistisatchel",170,0],["Omega, The Nix",154,0],["Instigator",140,0],["KikiWonderSpank",100,0],["Meesh",100,0],["Josh Lazer",70,0],["Slow Asphyxiation",50,0],["VSamanthaV",50,0],["XxRkRxX",50,0],["Max Heirloom",40,0],["Sunshine Biscuit Factory",20,0],["Keenan",0,0],["ThaJokerWild",0,0],["WmsDadSpaceCadet",-10,0]];
-  const lo=-20,hi=180,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const night=[["Slow Asphyxiation",260,0],["Instigator",200,0],["Meesh",200,0],["Omega, The Nix",199,0],["WmsDadSpaceCadet",180,0],["Balistisatchel",140,0],["KikiWonderSpank",120,0],["VSamanthaV",100,0],["Max Heirloom",80,0],["Josh Lazer",70,0],["Sunshine Biscuit Factory",50,0],["XxRkRxX",40,0],["ThaJokerWild",30,0],["Keenan",20,0]];
+  const lo=0,hi=270,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
   const seg=(v,c)=>{const cut=v>hi,a=pct(Math.min(0,v)),b=cut?100:pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}${cut?" cut":""}" style="left:${a}%;width:${Math.max(b-a,0.4)}%"></div>`:""};
   const fmt=v=>(v>0?"+":v<0?"−":"")+SB+Math.abs(v).toFixed(0)+"M";
   const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F.").replace("WmsDadSpaceCadet","WmsDad"):n;
   const draw=()=>{
     document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
-    document.getElementById("axis").innerHTML=[0,100].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${SB}${Math.abs(v)}M</span>`).join("");
+    document.getElementById("axis").innerHTML=[0,200].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${SB}${Math.abs(v)}M</span>`).join("");
   };
   draw();
   addEventListener("resize",draw);
 
   /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
-  const stand=[["1","XxRkRxX",0,0,0],["2","Omega, The Nix",-377,0,102],["3","Balistisatchel",-390,0,120],["4","Slow Asphyxiation",-610,0,0],["5","Josh Lazer",-1000,0,10],["6","Max Heirloom",-1190,0,-20],["7","Instigator",-1290,0,90],["8=","Meesh",-1410,0,50],["8=","VSamanthaV",-1420,0,0],["10","KikiWonderSpank",-2180,0,40],["11","WmsDadSpaceCadet",-3950,0,-90],["12","Sunshine Biscuit Factory",-4210,0,-50],["13–15","3 house souls",-5010,0,-70],["16","Keenan",-5210,0,-70],["17–27","11 house souls",-5240,0,-70],["28","ThaJokerWild",-5260,0,-70]];
+  const stand=[["1","XxRkRxX",0,0,0],["2","Omega, The Nix",-201,0,174],["3","Balistisatchel",-280,0,110],["4","Slow Asphyxiation",-380,0,230],["5","Josh Lazer",-960,0,30],["6","Instigator",-1110,1,180],["7","Max Heirloom",-1140,-1,40],["8","Meesh",-1240,0,170],["9","VSamanthaV",-1350,0,70],["10","KikiWonderSpank",-2090,0,80],["11","WmsDadSpaceCadet",-3780,0,140],["12","Sunshine Biscuit Factory",-4190,0,0],["13–15","3 house souls",-5040,0,-50],["16","Keenan",-5220,0,-30],["17=","11 house souls",-5270,0,-50],["17=","ThaJokerWild",-5270,0,-30]];
   const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
   const w=v=>SB+Math.abs(v).toLocaleString("en-US")+"M";
   const chg=v=>Array.isArray(v)?v.map(x=>"−"+w(x)).join(" to<br>"):!v?"–":(v>0?"+":"−")+w(v);
