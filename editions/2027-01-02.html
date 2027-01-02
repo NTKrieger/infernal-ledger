@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Infernal Ledger</title>
+<meta name="claude:search" content="A mock newspaper front page for the soul-trading game SoulXchange, about the Circle of Fraud. No. 28: WmsDadSpaceCadet almost doubles its price in one game day, and five bots fall apart when the dice come back to midnight. With obituaries, the Billion Club, a bar chart of the game day, the standings, an angry note from Dear Diablo, Max Heirloom awake and a raver roll call.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a fun Sunday paper about a game, played straight like real news
+   IDEA the front page of a broadsheet Sunday edition for Circle 8 (Fraud)
+   PICTURE a halftone news picture of a rocket that leaves Hell above five headstones, while The Devil waves, plus a graphics-desk bar chart
+   COLOUR newsprint ground, black ink, one Sunday red for losses and the masthead rule
+   TYPE UnifrakturMaguntia masthead, Playfair Display headlines, Source Serif 4 body, Libre Franklin labels
+   LAYOUT masthead, full-width headline, 3 ruled columns; one column under 760px */
+:root{color-scheme:light;--bg:#f2eee4;--paper:#f7f4ec;--ink:#151515;--soft:#4a4740;--rule:#1c1c1c;--red:#c0161b;--gray:#8c877c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#d9d4c7}
+body{color:var(--ink);font:16.5px/1.5 "Source Serif 4",Georgia,serif;overflow-x:clip;padding:clamp(0px,2vw,28px) 0}
+.page{max-width:1180px;margin:0 auto;background:var(--paper);padding:22px max(3vw,16px) 30px;box-shadow:0 1px 0 #bdb7a8,0 12px 30px -18px rgba(0,0,0,.35)}
+.ear{display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 13px/1.25 "Libre Franklin",sans-serif}
+.ear div{border:1.5px solid var(--ink);padding:6px 10px;max-width:220px}
+.ear .r{text-align:right}
+.mast{font-family:"UnifrakturMaguntia",serif;font-size:clamp(44px,9vw,104px);line-height:1;text-align:center;margin:6px 0 4px;letter-spacing:-.01em}
+.flag{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:6px 2px;font:700 13px "Libre Franklin",sans-serif}
+.flag b{color:var(--red)}
+.sunday{background:var(--red);color:#fff;text-align:center;font:800 14px "Libre Franklin",sans-serif;padding:5px;margin-top:6px}
+h1{font:900 clamp(38px,6.4vw,76px)/1.0 "Playfair Display",Georgia,serif;letter-spacing:-.02em;text-align:center;margin:20px 0 22px;text-wrap:balance}
+/* no deck */.deck{font:italic 600 clamp(18px,2.2vw,23px)/1.3 "Source Serif 4",serif;text-align:center;max-width:860px;margin:0 auto 18px;text-wrap:balance;color:var(--soft)}
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1.25fr);border-top:1.5px solid var(--rule)}
+.grid.top{grid-template-columns:minmax(0,1.68fr) minmax(0,1fr)}
+.grid>*{padding:16px 0}
+.grid>*+*{border-left:1px solid var(--rule);padding-left:22px}
+.grid>*:first-child{padding-right:22px}
+.cols{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.cols p{margin:0 0 10px;text-align:justify;hyphens:auto}
+.cols p:first-child::first-letter{float:left;font:900 64px/.8 "Playfair Display",serif;padding:6px 8px 0 0}
+.by{font:700 13px "Libre Franklin",sans-serif;margin:0 0 10px;color:var(--soft)}
+h2{font:900 26px/1.08 "Playfair Display",serif;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h3{font:700 20px/1.12 "Playfair Display",serif;margin:0 0 6px;text-wrap:balance}
+.kick{font:800 13px "Libre Franklin",sans-serif;color:var(--red);margin:0 0 4px}
+figure{margin:0 0 14px}
+.photo{aspect-ratio:16/8;background:#222;border:1px solid var(--ink);overflow:hidden}
+.photo svg{display:block;width:100%;height:100%}
+figcaption{font:500 13px/1.35 "Libre Franklin",sans-serif;color:var(--soft);padding-top:6px;border-bottom:1px solid #b9b3a6;padding-bottom:8px}
+.obit{border:2px solid var(--ink);padding:12px 14px;background:var(--bg)}
+.obit h2{text-align:center;font-family:"UnifrakturMaguntia",serif;font-weight:400;font-size:34px;border-bottom:1.5px solid var(--ink);padding-bottom:6px}
+#obits{display:grid;grid-template-columns:minmax(0,1fr)}
+.ob{padding:9px 0;border-bottom:1px dotted var(--gray)}
+.ob b{font:700 16px "Playfair Display",serif}
+.ob span{display:block;font-size:14.5px;line-height:1.4;color:var(--soft)}
+.ob em{font-style:normal;white-space:nowrap;font-weight:600;color:var(--ink)}
+.gen{margin-top:14px;border-top:3px double var(--ink);padding-top:8px}
+.gen p{margin:6px 0 0;font-size:14px;color:var(--soft)}
+.gen table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.newsouls{margin-top:6px;border-top:3px double var(--ink);padding-top:8px}
+.newsouls p{margin:0;font-size:14.5px;color:var(--soft)}
+.atmid{margin-top:18px;border-top:3px double var(--ink);padding-top:10px}
+.atmid p{margin:0 0 8px;font-size:15.5px;text-align:justify;hyphens:auto}
+.down{margin-top:16px}
+.grid.top .newsouls{margin-top:16px}
+.down table,.newsouls table,.stand table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+td,th{padding:6px 4px;border-bottom:1px solid #c9c3b6;text-align:left;vertical-align:top}
+th{font-weight:800;font-size:13px;border-bottom:1.5px solid var(--ink)}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.neg{color:var(--red)}
+.chart{border-top:3px double var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 13px "Libre Franklin",sans-serif;margin:4px 0 10px}
+.lg i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:-1px}
+.row{display:grid;grid-template-columns:10.6em minmax(0,1fr) 5.8em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ddd7ca;font:600 14px "Libre Franklin",sans-serif}
+.row .tot{text-align:right;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trk{position:relative;height:26px}
+.trk::before{content:"";position:absolute;top:-5px;bottom:-5px;left:var(--z);border-left:1.5px solid var(--ink)}
+.bar{position:absolute;height:10px}
+.bar.t{top:7px;height:12px;background:var(--ink)}
+.bar.t.cut{background:linear-gradient(90deg,var(--ink) calc(100% - 22px),transparent calc(100% - 22px) calc(100% - 16px),var(--ink) calc(100% - 16px));clip-path:polygon(0 0,100% 0,calc(100% - 5px) 50%,100% 100%,0 100%)}
+.bar.m{top:14px;background:repeating-linear-gradient(135deg,var(--red) 0 3px,#e8a3a3 3px 5px)}
+.axis{position:relative;height:18px;margin-left:calc(10.6em + 10px);margin-right:calc(5.8em + 10px);font:500 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.mv{font:800 13px "Libre Franklin",sans-serif;white-space:nowrap}
+.stand td.m{width:2.2em;padding-right:2px}
+.stand table{font-size:13px}
+.stand td,.stand th{padding:6px 3px}
+.up{color:#14632f}
+.briefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px double var(--ink);margin-top:4px}
+.briefs q{font-style:italic}
+.mini{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif;break-inside:avoid;margin:2px 0 12px}
+.mini{margin:4px 0 4px}
+.cols blockquote{margin:0 0 10px;padding:4px 0 4px 12px;border-left:3px solid var(--red);font-style:italic;font-size:15.5px;line-height:1.45;break-inside:avoid}
+.briefs .wide{grid-column:span 2}
+.wide .two{column-count:2;column-gap:22px;column-rule:1px solid #b9b3a6}
+.wide .two p{text-align:justify;hyphens:auto}
+.briefs>div{padding:14px 18px 6px 0}
+.briefs>div+div{border-left:1px solid var(--rule);padding-left:18px}
+.briefs p{margin:0 0 8px;font-size:15.5px}
+.lsbid{margin:10px 0 0;padding:7px 10px;border:1.5px solid var(--ink);font:500 14px/1.35 "Libre Franklin",sans-serif;color:var(--soft)}
+.lsbid b{color:var(--ink);font-weight:800}
+@media(max-width:760px){
+.grid,.grid.top,.briefs{grid-template-columns:minmax(0,1fr)}
+.grid>*+*,.briefs>div+div{border-left:0;padding-left:0;border-top:1.5px solid var(--rule)}
+.grid>*:first-child{padding-right:0}
+.briefs>div{padding-right:0}
+.cols,.wide .two{column-count:1}
+.briefs .wide{grid-column:auto}
+#obits{grid-template-columns:minmax(0,1fr)}
+.ear div{font-size:13px;max-width:46%}
+.row{grid-template-columns:6.6em minmax(0,1fr) 5em;font-size:13px}
+.axis{margin-left:calc(6.6em + 10px);margin-right:calc(5em + 10px)}
+}
+.lb td:first-child{font-weight:700}
+.lb{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.lb .fate{display:block;font-weight:500;font-size:12.5px;color:var(--soft)}
+.obit .note{margin:8px 0 0;font:500 12.5px/1.35 "Libre Franklin",sans-serif;color:var(--soft)}
+#obits .ob{padding:7px 0}
+@media(min-width:761px) and (max-width:1000px){.grid.top{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.stand table,.down table,.lb{font-size:12.5px}.stand td,.stand th,.down td,.down th{padding:5px 2px}.grid.chart{grid-template-columns:minmax(0,1.6fr) minmax(0,1.4fr)}}
+#obits .ob{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 8px;padding:6px 0}
+#obits .ob b{font-size:15.5px}
+#obits .ob em{font-size:13.5px}
+#obits .ob span{flex:1 0 100%;font-size:14px;line-height:1.35}
+@media(min-width:761px) and (max-width:1000px){.mini{font-size:12px;table-layout:fixed;overflow-wrap:anywhere}.mini th:last-child,.mini td:last-child{width:4.2em;white-space:normal}.mini td,.mini th{padding:5px 2px}}
+@media(min-width:1001px){.grid.top{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
+/* SoulBux symbol (the Cool S): in text, <data>+<i class="sb"></i>43.2M</data>; in the script, SB. It takes the colour and size of the text. */
+data{white-space:nowrap}
+.sb{display:inline-block;width:.64em;height:1.02em;margin-right:.09em;vertical-align:-.17em;background:currentColor;-webkit-mask:var(--sb) center/contain no-repeat;mask:var(--sb) center/contain no-repeat}
+:root{--sb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -40 600 960'%3E%3Cpath d='M70 125L300 10L530 125M70 125L70 380L300 496L300 689M300 143L300 380L530 496L530 750M530 125L530 380L420 436M203 440L70 496L70 750M70 750L300 870L530 750' fill='none' stroke='%23000' stroke-width='70' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.club{margin-top:16px;border-top:3px double var(--ink);padding-top:8px}
+.club p{margin:8px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
+.club table{width:100%;border-collapse:collapse;font:500 14px/1.3 "Libre Franklin",sans-serif}
+.club .q td{color:var(--soft)}
+@media(max-width:1000px){.club table{font-size:12.5px}.club td,.club th{padding:5px 2px;overflow-wrap:anywhere}} .club td:first-child{white-space:nowrap;overflow-wrap:normal!important}
+.ad{border:3px double var(--ink);background:var(--bg);padding:12px 14px 6px;text-align:center}
+.ad h3{font:400 38px/1.1 "UnifrakturMaguntia",serif;color:var(--red);border-bottom:1.5px solid var(--ink);padding-bottom:8px;margin-bottom:10px}
+@media(min-width:761px){.briefs{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr)}}
+.diablo{text-align:left;padding:12px 16px 8px}
+.diablo .kick,.diablo h3,.diablo .sig,.diablo .tr{text-align:center}
+.diablo .ask{font-style:italic;border-bottom:1px dotted var(--gray);padding-bottom:8px}
+.diablo .ask b{display:block;font-style:normal;text-align:right}
+.diablo .sig{font:400 26px/1 "UnifrakturMaguntia",serif;color:var(--red);font-variant:normal}
+.diablo .tr{font-size:14px}
+</style>
+<body>
+<div class="page">
+  <div class="ear">
+    <div>Fraud edition: all the news fit to flip</div>
+    <div class="r">Price: one soul<br>(helmet not included)</div>
+  </div>
+  <div class="mast">The Infernal Ledger</div>
+  <div class="flag"><span>Vol. I, No. 28</span><span>Saturday, January 2, 2027</span><span>Circle 8 · <b>Late city final</b></span></div>
+  <div class="sunday">Saturday edition: one soul up, five bots down</div>
+
+  <h1>Space Cadet Lifts Off</h1>
+
+  <div class="grid top">
+    <div>
+      <figure>
+        <div class="photo">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A rocket with a soul in the window climbs into a dark sky on a red flame. The Devil stands at the left and waves a handkerchief. Five headstones, one for each bot that fell apart, stand under the smoke">
+            <defs><pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#000" opacity=".26"/></pattern></defs>
+            <rect width="800" height="400" fill="#57534b"/><g fill="#f7f4ec"><circle cx="595" cy="218" r="1.2"/><circle cx="504" cy="203" r="1.8"/><circle cx="45" cy="8" r="1.2"/><circle cx="686" cy="158" r="1.8"/><circle cx="785" cy="196" r="1.8"/><circle cx="335" cy="205" r="1.2"/><circle cx="287" cy="133" r="1.2"/><circle cx="755" cy="113" r="2.4"/><circle cx="560" cy="182" r="1.2"/><circle cx="205" cy="152" r="2.4"/><circle cx="724" cy="214" r="2.4"/><circle cx="279" cy="177" r="2.4"/><circle cx="710" cy="30" r="1.8"/><circle cx="351" cy="31" r="1.8"/><circle cx="427" cy="214" r="1.8"/><circle cx="463" cy="187" r="1.2"/><circle cx="781" cy="58" r="2.4"/><circle cx="658" cy="211" r="1.8"/><circle cx="107" cy="19" r="2.4"/><circle cx="213" cy="219" r="2.4"/><circle cx="377" cy="132" r="1.2"/><circle cx="535" cy="155" r="2.4"/><circle cx="722" cy="214" r="2.4"/><circle cx="37" cy="170" r="1.8"/><circle cx="258" cy="162" r="1.8"/><circle cx="319" cy="99" r="2.4"/><circle cx="130" cy="30" r="2.4"/><circle cx="702" cy="142" r="1.2"/><circle cx="127" cy="163" r="2.4"/><circle cx="282" cy="87" r="2.4"/><circle cx="208" cy="105" r="1.8"/><circle cx="236" cy="43" r="2.4"/><circle cx="222" cy="221" r="2.4"/><circle cx="542" cy="11" r="1.2"/><circle cx="181" cy="12" r="2.4"/><circle cx="348" cy="150" r="2.4"/><circle cx="643" cy="166" r="1.8"/><circle cx="391" cy="104" r="2.4"/><circle cx="406" cy="82" r="1.2"/><circle cx="703" cy="133" r="1.2"/><circle cx="197" cy="116" r="2.4"/><circle cx="772" cy="109" r="1.2"/><circle cx="459" cy="70" r="1.2"/><circle cx="625" cy="179" r="1.8"/><circle cx="465" cy="208" r="1.8"/><circle cx="86" cy="140" r="1.8"/><circle cx="490" cy="85" r="2.4"/><circle cx="426" cy="29" r="1.2"/><circle cx="772" cy="182" r="1.8"/><circle cx="470" cy="132" r="2.4"/><circle cx="184" cy="12" r="1.2"/><circle cx="558" cy="39" r="1.8"/><circle cx="611" cy="213" r="1.8"/><circle cx="200" cy="73" r="2.4"/><circle cx="470" cy="92" r="2.4"/><circle cx="268" cy="113" r="1.8"/><circle cx="634" cy="132" r="1.8"/><circle cx="624" cy="129" r="2.4"/><circle cx="498" cy="133" r="1.2"/><circle cx="746" cy="104" r="1.8"/></g>
+            <path d="M0 268L70 222L130 258L210 206L300 262L400 236L500 266L600 214L690 256L800 210V400H0Z" fill="#3b3833"/><rect y="366" width="800" height="34" fill="#1d1c1a"/>
+            <g fill="#cfcabd" stroke="#111" stroke-width="3"><circle cx="420" cy="276" r="34"/><circle cx="470" cy="290" r="40"/><circle cx="530" cy="284" r="42"/><circle cx="590" cy="292" r="34"/></g><g fill="#e4dfd2"><circle cx="455" cy="262" r="30"/><circle cx="505" cy="250" r="34"/><circle cx="552" cy="262" r="28"/></g>
+            <g transform="translate(540 118) rotate(18)" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M-26 62Q-34 112 0 158Q34 112 26 62Z" fill="#c0161b"/><path d="M-12 64Q-16 92 0 120Q16 92 12 64Z" fill="#f7f4ec" stroke="none"/>
+              <path d="M-34 20L-64 66L-30 58ZM34 20L64 66L30 58Z" fill="#c0161b"/>
+              <path d="M0 -104Q44 -60 38 20L28 62H-28L-38 20Q-44 -60 0 -104Z" fill="#f7f4ec"/><path d="M0 -104Q24 -80 33 -48H-33Q-24 -80 0 -104Z" fill="#c0161b"/>
+              <circle cy="-8" r="23" fill="#a39f94"/><circle cy="-4" r="14" fill="#f7f4ec" stroke-width="3"/><path d="M-6 -7V-5M6 -7V-5M-6 3Q0 8 6 3" fill="none" stroke-width="3"/>
+              <path d="M-16 40H16" stroke-width="3"/>
+            </g>
+            <g transform="translate(238 292)"><path d="M0 84V26Q0 0 44 0Q88 0 88 26V84Z" fill="#8f8b81" stroke="#111" stroke-width="3"/><g text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="900" fill="#151515"><text x="44" y="28" font-size="17">RIP</text><text x="44" y="48" font-size="12.5">Tangent</text><text x="44" y="66" font-size="13">bot 3</text></g></g><g transform="translate(350 292)"><path d="M0 84V26Q0 0 44 0Q88 0 88 26V84Z" fill="#8f8b81" stroke="#111" stroke-width="3"/><g text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="900" fill="#151515"><text x="44" y="28" font-size="17">RIP</text><text x="44" y="48" font-size="12.5">Slow A.</text><text x="44" y="66" font-size="13">bot 2</text></g></g><g transform="translate(462 292)"><path d="M0 84V26Q0 0 44 0Q88 0 88 26V84Z" fill="#8f8b81" stroke="#111" stroke-width="3"/><g text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="900" fill="#151515"><text x="44" y="28" font-size="17">RIP</text><text x="44" y="48" font-size="12.5">Sunshine</text><text x="44" y="66" font-size="13">bot 2</text></g></g><g transform="translate(574 292)"><path d="M0 84V26Q0 0 44 0Q88 0 88 26V84Z" fill="#8f8b81" stroke="#111" stroke-width="3"/><g text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="900" fill="#151515"><text x="44" y="28" font-size="17">RIP</text><text x="44" y="48" font-size="12.5">Heirloom</text><text x="44" y="66" font-size="13">bot 3</text></g></g><g transform="translate(686 292)"><path d="M0 84V26Q0 0 44 0Q88 0 88 26V84Z" fill="#8f8b81" stroke="#111" stroke-width="3"/><g text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="900" fill="#151515"><text x="44" y="28" font-size="17">RIP</text><text x="44" y="48" font-size="12.5">J. Lazer</text><text x="44" y="66" font-size="13">bot 1</text></g></g>
+            <g stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="translate(-36 32)">
+              <path d="M88 366Q84 220 136 206H174Q226 220 222 366Z" fill="#1c1c1c"/><path d="M134 206L155 276L176 206Z" fill="#fff"/><path d="M155 218L146 228L155 270L164 228Z" fill="#c0161b"/>
+              <path d="M118 138Q94 128 96 96Q112 114 130 118M192 138Q216 128 214 96Q198 114 180 118" fill="#eee"/><ellipse cx="155" cy="162" rx="40" ry="47" fill="#dedede"/>
+              <path d="M128 142L146 146M182 142L164 146" stroke-width="5"/><path d="M134 158Q141 152 148 158M164 158Q171 152 178 158M140 188Q155 178 172 188" fill="none"/><path d="M181 166Q188 178 181 182Q174 178 181 166Z" fill="#f7f4ec" stroke-width="2"/>
+              <path d="M210 246Q246 220 252 166" fill="none" stroke-width="15"/><path d="M252 164Q276 126 306 142Q296 158 308 172Q280 168 252 172Z" fill="#f7f4ec"/><path d="M100 246Q74 280 84 318" fill="none" stroke-width="15"/>
+            </g>
+            <rect width="800" height="400" fill="url(#ht)"/>
+          </svg>
+        </div>
+        <figcaption>WmsDadSpaceCadet leaves the launch pad. The Devil has something in his eye. Drawing: the Ledger’s space desk.</figcaption>
+      </figure>
+      <p class="by">By the Ledger’s space desk, which opened this morning</p>
+      <div class="cols">
+        <p>Dante gave Hell nine circles and no launch pad. WmsDadSpaceCadet did not wait for one. In one game day, the price of this soul went from <data><i class="sb"></i>817M</data> to <data><i class="sb"></i>1,582M</data>. That is almost double, and it is the biggest day in Fraud by a wide margin.</p>
+        <p><b>The countdown.</b> There was no warning. WmsDadSpaceCadet does not talk much. The last post of this soul in the Yapper came more than two weeks ago: “Hey Joe, what happened to the game?” We can now answer that. WmsDadSpaceCadet happened to the game.</p>
+        <p><b>The launch.</b> It went up in three big burns. The first took the price from <data><i class="sb"></i>838M</data> to <data><i class="sb"></i>1,060M</data>, over the billion and through the roof of the Billion Club. The second ended at <data><i class="sb"></i>1,350M</data>. The third ended at <data><i class="sb"></i>1,544M</data>. After that it coasted upward to the bell, with the seat back.</p>
+        <p><b>The souvenir.</b> During the second burn, WmsDadSpaceCadet also took the record for the biggest single flip: <data><i class="sb"></i>1,180M</data>, for The Inquisitor. KikiWonderSpank took it away later the same day. Astronauts are not permitted to keep heavy objects in the cabin.</p>
+        <p><b>The view.</b> Two editions ago, this soul stood in the line outside the Billion Club at <data><i class="sb"></i>687M</data>, and we said to bring a book. We are sorry about the book. The price is now the third highest of all players in Fraud. Only XxRkRxX and Balistisatchel are higher, and Balistisatchel is higher by <data><i class="sb"></i>14M</data>. Less than three weeks ago, you could buy this soul for less than <data><i class="sb"></i>1M</data>.</p>
+        <p><b>The gravity.</b> Now look at the standings. WmsDadSpaceCadet gained about <data><i class="sb"></i>800M</data> of net worth, about twice as much as any other soul in Fraud. It started the day in eleventh place. It finished the day in eleventh place. That is how deep the hole is. But the next soul up, KikiWonderSpank, was about <data><i class="sb"></i>1,770M</data> away, and now it is about <data><i class="sb"></i>1,130M</data>. Two more days like this one, and Kiki must look down.</p>
+        <p><b>The other direction.</b> Not everything went up. The dice are back on the night shift, and at midnight they proved that they still work. Sixteen bots rolled. Eleven stood, and five fell apart. Nobody can say now that the dice were still in the box.</p>
+        <p>Heresy lost four bots, which is normal for a circle of burning tombs: the beds are already made. Lust lost one, Tangent bot 3, the most expensive of the night at <data><i class="sb"></i>4.2M</data>. The five together had a last price of <data><i class="sb"></i>12.4M</data>. Nobody has rebuilt one of them so far. Hell went from 44 bots to 39.</p>
+        <p><b>The cathedral.</b> Trapaholic Frolic bot 3, the oldest bot in Hell, rolled too. It stood. It is more than three weeks old and costs <data><i class="sb"></i>4.8M</data>. Yesterday we called it a cathedral. Today we ask you to take off your hat.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="obit">
+        <h2>Obituaries</h2>
+        <div id="obits"><div class="ob"><b>Tangent bot 3</b><em>Lust · <data><i class="sb"></i>4.2M</data> · 10 holders</em><span>Three days ago it was “rolling their face off”. Now the face is off. Eleven days old. The storm in Lust plays one slow song.</span></div><div class="ob"><b>Slow Asphyxiation bot 2</b><em>Heresy · <data><i class="sb"></i>3.7M</data> · 9 holders</em><span>Fifteen days old, the oldest of the five. It did everything slowly, except this.</span></div><div class="ob"><b>Sunshine Biscuit Factory bot 2</b><em>Heresy · <data><i class="sb"></i>3.1M</data> · 22 holders</em><span>Nine days old. That is how the cookie crumbles. Bot 3 rolled beside it and is still on the plate.</span></div><div class="ob"><b>Max Heirloom bot 3</b><em>Heresy · <data><i class="sb"></i>1.4M</data> · 16 holders</em><span>Nine days is short for an heirloom. Sixteen holders have asked about the will.</span></div><div class="ob"><b>Josh Lazer bot 1</b><em>Heresy · <data><i class="sb"></i>2.1K</data> · 34 holders</em><span>The cheapest of the night, with the biggest funeral. Most of the guests came for the sandwiches.</span></div></div>
+        <p style="margin:8px 0 0;font-size:14.5px;line-height:1.4"><b>At the dice:</b> sixteen bots rolled at midnight. Eleven stood and five fell apart.</p>
+      </div>
+      <div class="club">
+        <h3>The Billion Club at the bell</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Price</th><th class="n">Day</th></tr></thead>
+          <tbody><tr><td>XxRkRxX</td><td class="n"><data><i class="sb"></i>5,419M</data></td><td class="n">+<data><i class="sb"></i>340M</data></td></tr><tr><td>Balistisatchel</td><td class="n"><data><i class="sb"></i>1,596M</data></td><td class="n">+<data><i class="sb"></i>83M</data></td></tr><tr><td>WmsDadSpaceCadet</td><td class="n"><data><i class="sb"></i>1,582M</data></td><td class="n">+<data><i class="sb"></i>764M</data></td></tr><tr><td>Slow Asphyxiation</td><td class="n"><data><i class="sb"></i>1,441M</data></td><td class="n">+<data><i class="sb"></i>86M</data></td></tr><tr><td>Omega, The Nix</td><td class="n"><data><i class="sb"></i>1,439M</data></td><td class="n">+<data><i class="sb"></i>13M</data></td></tr><tr><td>Meesh</td><td class="n"><data><i class="sb"></i>1,376M</data></td><td class="n">+<data><i class="sb"></i>133M</data></td></tr><tr><td>Instigator</td><td class="n"><data><i class="sb"></i>1,331M</data></td><td class="n">+<data><i class="sb"></i>29M</data></td></tr><tr><td>VSamanthaV</td><td class="n"><data><i class="sb"></i>1,276M</data></td><td class="n">+<data><i class="sb"></i>87M</data></td></tr><tr><td>Josh Lazer</td><td class="n"><data><i class="sb"></i>1,044M</data></td><td class="n">–</td></tr></tbody>
+        </table>
+        <p>Players in Fraud with a price over a billion. Day is the change in the game day. For the tenth chair, see the back page.</p>
+      </div>
+      <div class="down">
+        <h3>Descenders</h3>
+        <table>
+          <thead><tr><th>Soul</th><th class="n">Move</th></tr></thead>
+          <tbody id="down"></tbody>
+        </table>
+      </div>
+      <div class="newsouls">
+        <h3>New Souls</h3>
+        <p>No new souls came to Hell today. The last new player, c_pete2, came about two weeks ago.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid chart">
+    <div>
+      <p class="kick">The night in Fraud, from reset to reset</p>
+      <h2>The longest bar belongs to eleventh place</h2>
+      <div class="lg"><span><i style="background:var(--ink)"></i>Net change in the game day</span><span>Figures are rounded</span></div>
+      <div id="rows"></div>
+      <div class="axis" id="axis"></div>
+    </div>
+    <div class="stand">
+      <p class="kick">Standings</p>
+      <h3>Fraud by net worth, an hour after the reset</h3>
+      <table>
+        <thead><tr><th></th><th>Soul</th><th class="n">Gap</th><th class="n">Change</th></tr></thead>
+        <tbody id="stand"></tbody>
+      </table>
+      <p style="font-size:14px;color:var(--soft);margin:8px 0 0">Gap is the distance behind the leader. Change is how much the gap moved since the last reset: green is closer to the leader, red is farther. The arrows show the change in place since the last reset. Gaps are rounded. The Counterfeiter, a house soul, is not shown.</p>
+    </div>
+  </div>
+
+  <div class="briefs">
+    <div><div class="ad diablo">
+      <p class="kick">Advice</p>
+      <h3>Dear Diablo</h3>
+      <p class="ask" style="text-align:center">Today’s question: none. Nobody wrote.</p>
+      <p>WHO DARETH WAKE THE LORD OF TERROR? NOBODY! I have sat beside my mailbox since the bell! It is EMPTY! A bat liveth in it now!</p>
+      <p>Unriddle me this, worms: What hath a great mouth, and nothing to say? MY MAILBOX! And ye ALSO, and ye have not even a little flag!</p>
+      <p>Lo, even my three-headed hound hath asked me, Who is a good boy? It is a FOOLISH question! It hath THREE answers! And I answered it UNTIL DAWN!</p>
+      <p>Write therefore unto me, ere I loose the four horsemen upon your gardens, and turn your bathwater into blood, and your towels also.</p>
+      <p>Short notes are welcome.</p>
+      <p class="sig">DIABLO</p>
+      <p class="tr"><i>The Ledger’s translator writes: “No question is too small. Please write.”</i></p>
+      <p class="tr">Dare to ask: post your question in the Yapper with <b>#DearDiablo</b>.</p>
+    </div></div>
+    <div>
+      <p class="kick">The Billion Club</p>
+      <h3>Max Heirloom is awake</h3>
+      <p>For three editions in a row, the price of Max Heirloom was <data><i class="sb"></i>979M</data>. It did not move up. It did not move down. The soul stood outside the Billion Club, <data><i class="sb"></i>21M</data> short, and we said that we were not saying that Max Heirloom was asleep.</p>
+      <p>Then WmsDadSpaceCadet came from behind in the line, went over the rope and took a chair. That can wake a soul.</p>
+      <p>After the bell, Max Heirloom went in. There was no small step to <data><i class="sb"></i>1,000M</data>. The price jumped straight to <data><i class="sb"></i>1,146M</data>, as if somebody had shouted “breakfast”. The doorman did not have time to ask for a name.</p>
+      <p>So the club now has ten players. KikiWonderSpank is the next in the line, at <data><i class="sb"></i>710M</data>. This time we will not say a word about books.</p>
+    </div>
+    <div>
+      <p class="kick">At the dice</p>
+      <h3>Raver roll call: two still on the floor</h3>
+      <p>Three bots have been called in the #raverrollcall so far. Last night all three were on the same dance floor for the first time. Here is the count.</p>
+      <p><b>Tangent bot 3:</b> down. Please see the obituaries, and please leave the glow sticks at the door.</p>
+      <p><b>Earth To Julie bot 1:</b> standing, at <data><i class="sb"></i>2.3M</data>.</p>
+      <p><b>Keenan bot 1:</b> standing, and what a night. It started the game day at <data><i class="sb"></i>0.1M</data>. It came to the dice at <data><i class="sb"></i>1.7M</data>, about 17 times higher, and then it did not fall. Keenan bot 2 went from <data><i class="sb"></i>0.07M</data> to <data><i class="sb"></i>0.5M</data> and did not have to roll at all.</p>
+      <p>Each bot that is still standing goes back to the floor tonight. Drink some water. It is in the Styx, so maybe do not.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+  const SB='<i class="sb"></i>'; // the SoulBux symbol: put it before each amount, after the sign
+
+  const down=[];
+  document.getElementById("down").innerHTML=down.length?down.map(d=>`<tr><td>${d[0]}</td><td class="n">${d[1]}</td></tr>`).join(""):`<tr><td colspan="2">No soul changed circle today.</td></tr>`;
+
+  /* name, net change of the game day (M, rounded), 0 */
+  const night=[["WmsDadSpaceCadet",800,0],["XxRkRxX",400,0],["Meesh",220,0],["Slow Asphyxiation",180,0],["Balistisatchel",170,0],["VSamanthaV",170,0],["KikiWonderSpank",140,0],["Instigator",110,0],["Omega, The Nix",100,0],["Sunshine Biscuit Factory",100,0],["Josh Lazer",80,0],["Max Heirloom",70,0],["Keenan",20,0],["ThaJokerWild",0,0]];
+  const lo=0,hi=850,pct=v=>(v-lo)/(hi-lo)*100,z=pct(0);
+  const seg=(v,c)=>{const cut=v>hi,a=pct(Math.min(0,v)),b=cut?100:pct(Math.max(0,v));return v<0||v>0.05?`<div class="bar ${c}${cut?" cut":""}" style="left:${a}%;width:${Math.max(b-a,0.4)}%"></div>`:""};
+  const fmt=v=>(v>0?"+":v<0?"−":"")+SB+Math.abs(v).toFixed(0)+"M";
+  const short=n=>window.innerWidth<520?n.replace("Slow Asphyxiation","Slow Asphyx.").replace("KikiWonderSpank","Kiki").replace("Balistisatchel","Balistis.").replace("Omega, The Nix","Omega").replace("Sunshine Biscuit Factory","Sunshine B. F.").replace("WmsDadSpaceCadet","WmsDad"):n;
+  const draw=()=>{
+    document.getElementById("rows").innerHTML=night.map(r=>{const t=r[1]+r[2];return `<div class="row"><span>${short(r[0])}</span><div class="trk" style="--z:${z}%">${seg(r[1],"t")}${r[2]<0?seg(r[2],"m"):""}</div><span class="tot ${t<0?"neg":""}">${fmt(t)}</span></div>`}).join("");
+    document.getElementById("axis").innerHTML=[0,500].map(v=>`<span style="left:${pct(v)}%">${v<0?"−":""}${SB}${Math.abs(v)}M</span>`).join("");
+  };
+  draw();
+  addEventListener("resize",draw);
+
+  /* name, gap an hour after the reset (M), place change since the last reset ("new" = new in Fraud), gap change since the last reset (M, + = closer to the leader) */
+  const stand=[["1","XxRkRxX",0,0,0],["2","Omega, The Nix",-1070,0,-300],["3","Balistisatchel",-1090,0,-230],["4","Slow Asphyxiation",-1170,0,-220],["5","Meesh",-2040,2,-180],["6","Josh Lazer",-2060,-1,-310],["7=","VSamanthaV",-2080,0,-230],["7=","Instigator",-2080,-1,-280],["9","Max Heirloom",-2270,0,-320],["10","KikiWonderSpank",-3030,0,-260],["11","WmsDadSpaceCadet",-4160,0,380],["12","Sunshine Biscuit Factory",-5490,0,-320],["13–15","3 house souls",-6540,0,-420],["16","Keenan",-6640,0,-400],["17","ThaJokerWild",-6750,0,-420],["18–28","11 house souls",-6770,0,-420]];
+  const mark=p=>p==="new"?`<span class="mv">new</span>`:`<span class="mv ${p>0?"up":p<0?"neg":""}">${p>0?"▲"+p:p<0?"▼"+(-p):"–"}</span>`;
+  const w=v=>SB+Math.abs(v).toLocaleString("en-US")+"M";
+  const chg=v=>Array.isArray(v)?v.map(x=>"−"+w(x)).join(" to<br>"):!v?"–":(v>0?"+":"−")+w(v);
+  const gap=g=>g?"−"+w(g):"Leader";
+  document.getElementById("stand").innerHTML=stand.map(s=>`<tr><td class="m">${mark(s[3])}</td><td>${s[0]}${s[0].endsWith("=")?"":"."} ${s[1]}</td><td class="n">${gap(s[2])}</td><td class="n"><span class="mv ${s[4]>0?"up":s[4]?"neg":""}">${chg(s[4])}</span></td></tr>`).join("");
+}
+</script>
+</body>
+</html>
